@@ -1,0 +1,4 @@
+Aucun jeu manquant dans la gamelist fournie.
+
+Entrées classées « pas un jeu » dans la gamelist et sans logo :
+3DO Interactive Cover Disc One (Europe).cue

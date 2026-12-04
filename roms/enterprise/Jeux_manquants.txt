@@ -1,11 +1,10 @@
-﻿3D Wanderer.zip
+Jeux sans logo : 427
+
+3D Wanderer.zip
 4-es jÃ¡tÃ©k 2.zip
 4-es jÃ¡tÃ©k.zip
 4x4 Offroad race.zip
 8 jÃ¡tÃ©k.zip
-11-a-side soccer.zip
-19.zip
-720.zip
 A bestiÃ¡k mestere.zip
 Ã‰letjÃ¡tÃ©k.zip
 Ã‰szaki.zip
@@ -21,17 +20,14 @@ AkasztÃ³fa.zip
 Akasztott ember (Wordhang HUN).zip
 AknamezÃ¶.zip
 Alex.zip
-Alien.zip
 Alkatraz.zip
 ÃœrhajÃ³.zip
 Ãœrkukac.zip
-Archon 1.zip
 Arkanoid 2 TRN.zip
 Arnhem HUN.zip
 Artax.zip
 A-Team 2.zip
 ATF TRN.zip
-ATF.zip
 AutÃ³steszt.zip
 Awari-3.zip
 Az utolsÃ³ kaland.zip
@@ -39,7 +35,6 @@ BÃ©kafogÃ³.zip
 Bad Jack.zip
 BaltazÃ¡r.zip
 Bamflipper.zip
-Barbarian 1.zip
 Barbarian 3.zip
 Barkohba.zip
 Basketball 2.zip
@@ -49,14 +44,12 @@ Batman 1 TRN.zip
 Batman 1.zip
 Batman 2 - A bird in the hand.zip
 Batman 2 - A fete worse than death.zip
-Batman 3.zip
 Battle of Britain.zip
 Battleb.zip
 Beach buggy.zip
 Benny Hill.zip
 BetÃ¼jÃ¡tÃ©k 2.zip
 BetÃ¼jÃ¡tÃ©k.zip
-Bignose in the USA.zip
 Billy the kid.zip
 Bioritmus 1.zip
 Bioritmus 2.zip
@@ -64,7 +57,6 @@ Birds and bees 1.zip
 Birds and bees 2.zip
 Bit-Guy.zip
 Black Max.zip
-Blob the cop.zip
 Blood captain HUN.zip
 Blue angel.zip
 Bobsback.zip
@@ -81,7 +73,6 @@ Cannibals.zip
 Carrier TRN.zip
 Chains.zip
 Character-poker.zip
-Chase HQ 2.zip
 Chequered flag.zip
 Chip-tÃ¡madÃ¡s.zip
 Choy Lee Fut.zip
@@ -132,7 +123,6 @@ Enter-orgona.zip
 Enterstack.zip
 Exploding fist1.zip
 Exploding fist2.zip
-F-16 Fighting falcon.zip
 Fairlight TRN.zip
 FalazÃ³.zip
 Falcon 2.zip
@@ -152,10 +142,8 @@ Freez.zip
 Frost byte 99 Ã©let.zip
 Fruit machine 2.zip
 Game of life HUN.zip
-Game of life.zip
 Game over 1 TRN.zip
 Game over 1.zip
-Games (Reversi-AmÃ¶ba-Mastermind).zip
 Ghost busters 1.zip
 Gigantic.zip
 Gladiator.zip
@@ -186,7 +174,6 @@ Highway encounter 1.zip
 Highway encounter 2.zip
 Holdland.zip
 Hopeless game.zip
-Hulk.zip
 Human.zip
 Hungaroring.zip
 I, ball 1.zip
@@ -272,7 +259,6 @@ Miki.zip
 Miner.zip
 Mirror world.zip
 Missile commando.zip
-Monty.zip
 Mordons quest.zip
 Motos 2 TRN.zip
 Motos 2.zip
@@ -281,7 +267,6 @@ Mutan zone 2.zip
 Myth TAP.zip
 Myth.zip
 Nautilus TRN.zip
-Nautilus.zip
 Navy seals 2 VTR.zip
 Nebulus TRN.zip
 Nemezis.zip
@@ -290,7 +275,6 @@ Nicholson basketball.zip
 NIM.zip
 Olli & Lissa 1 TRN.zip
 Olli & Lissa 1.zip
-Olli & Lissa 3.zip
 OrszÃ¡g-vÃ¡ros.zip
 Ostrom.zip
 Otello.zip
@@ -301,7 +285,6 @@ Packrat.zip
 PasziÃ¡nsz 2.zip
 Penetrator 1.zip
 Penetrator 2 TRN.zip
-Phantomas 2.zip
 Pingvin.zip
 Pithagoras.zip
 Planeta 1.zip
@@ -309,14 +292,11 @@ Playground.zip
 Poker.zip
 Priseball.zip
 Queen HUN.zip
-Queen.zip
 Questprobe 1 (The Hulk).zip
 Questprobe 3 (Human torch).zip
 RablÃ³-zsÃ¡kmÃ¡ny.zip
 Rakparti trap-party.zip
-Rambo 3.zip
 Rambo TRN.zip
-Rambo.zip
 Rasputin 2.zip
 Rasputin.zip
 Red heat TRN.zip
@@ -343,7 +323,6 @@ Savage 2.zip
 Savage 3 VTR.zip
 Sceptre of Baghdad VTR.zip
 Scooby & Scrappy Doo VTR.zip
-Scrabble.zip
 Senda 1.zip
 Senda 2.zip
 Shoot 'em up.zip
@@ -356,7 +335,6 @@ Snooker EXT.zip
 Snooker HUN.zip
 Snooker.zip
 Solnegro 2.zip
-Soundtracker.zip
 Space pirate.zip
 Special delivery HUN.zip
 Special delivery VTR.zip
@@ -399,7 +377,6 @@ Thunderbirds 2.zip
 Thunderbirds 4 TRN.zip
 Thunderbirds 4.zip
 Tictactoe.zip
-Time gate.zip
 Titanic 1 TRN.zip
 Titanic 1.zip
 Titanic 2 TRN.zip
@@ -411,7 +388,6 @@ Toi acid 3.zip
 Tombs of doom (2).zip
 Tombs of doom EXT.zip
 Tombs of doom TRN.zip
-Tombs of doom.zip
 Tomcat 48.zip
 Top cat.zip
 TorpedÃ³ 1.zip
@@ -434,7 +410,6 @@ VÃ¡ndorka.zip
 VadÃ¡szat.zip
 Varjatek.zip
 Villany Vili.zip
-Viz.zip
 War 1 TRN.zip
 War 1.zip
 War 2.zip
@@ -445,7 +420,6 @@ Wild street.zip
 Windsurf.zip
 Winter events.zip
 Winter games 2.zip
-Wizard.zip
 Wordhang.zip
 Yogi bear TRN.zip
 Zaxial.zip
@@ -453,3 +427,16 @@ Zeppelin's World soccer.zip
 Zombie.zip
 ZsÃ­rozÃ¡s.zip
 ZX bioritmus.zip
+
+Entrées classées « pas un jeu » dans la gamelist et sans logo :
+Alien.zip
+Games (Reversi-AmÃ¶ba-Mastermind).zip
+Hulk.zip
+Monty.zip
+Nautilus.zip
+Queen.zip
+Rambo 3.zip
+Rambo.zip
+Scrabble.zip
+Soundtracker.zip
+Wizard.zip

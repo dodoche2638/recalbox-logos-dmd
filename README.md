@@ -1,8 +1,10 @@
 # Logos de jeux pour Recalbox
 
-30 056 GIF de 128 × 32 pixels pour afficheur DMD  répartis entre 36 systèmes. Ouvre un système pour parcourir ses logos. Les fichiers portent les noms des ROM correspondantes.
+30 073 GIF de 128 × 32 pixels pour afficheur DMD répartis entre 36 systèmes. Ouvre un système pour parcourir ses logos. Les fichiers portent les noms des ROM correspondantes.
 
-[Télécharger le pack complet](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v1.0/Recalbox_logos_DMD_depot.zip)
+Chaque dossier contient aussi la liste des jeux sans logo dans `Jeux_manquants.txt`.
+
+[Télécharger le pack complet](https://github.com/dodoche2638/recalbox-logos-dmd/archive/refs/heads/main.zip)
 
 | Système | Dossier Recalbox | GIF |
 |---|---|---:|
@@ -29,7 +31,7 @@
 | [Daphne](roms/daphne/) | `daphne` | 19 |
 | [Dragon 32/64](roms/dragon/) | `dragon` | 293 |
 | [Emerson Arcadia 2001](roms/arcadia2001/) | `arcadia2001` | 73 |
-| [Enterprise 64/128](roms/enterprise/) | `enterprise` | 691 |
+| [Enterprise 64/128](roms/enterprise/) | `enterprise` | 708 |
 | [Exelvision EXL 100](roms/exl100/) | `exl100` | 42 |
 | [Fairchild Channel F](roms/channelf/) | `channelf` | 34 |
 | [FinalBurn Neo](roms/fbneo/) | `fbneo` | 15476 |
