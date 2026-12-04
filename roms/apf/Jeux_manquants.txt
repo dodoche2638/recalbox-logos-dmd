@@ -1,0 +1,10 @@
+﻿Liste des ROMs sans logo fourni
+Total : 7 sur 12
+
+apf1013a | apf1013a.bin
+brickdown_80 | brickdown_80.bin
+casino_80 | casino_80.bin
+catena_mg1001-1002 | catena_mg1001-1002.bin
+hangman_80 | hangman_80.bin
+mg1004 | mg1004.bin
+ufo_80 | ufo_80.bin

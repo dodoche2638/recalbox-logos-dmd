@@ -1,0 +1,790 @@
+﻿Logos sans correspondance confirmée pour cette ROM (787)
+
+Jeu | ROM
+Akumajou Dracula II: Noroi no Fuuin | fds/dracuii.zip
+ZZZ(notgame):[BIOS] Nintendo Famicom Disk System | fds/fdsbios.zip
+fdsirqtest | fds/fdsirqtest.zip
+Hikari Shinwa : Palthena no Kagami | fds/hikarshi.zip
+SD Gundam World : Gachapon Senshi, Scramble Wars | fds/sdgunworgacsescwa.zip
+sdgunworgacsescwac | fds/sdgunworgacsescwac.zip
+Silviana : Ai Ippai no Little Angel | fds/silvi.zip
+supermarbro2 | fds/supermarbro2.zip
+Wakusei Aton Gaiden | fds/wakusatogai.zip
+Dangerous Demolition | gamegear/dangdem.zip
+GG Turrican | gamegear/ggtrcn.zip
+Puzzle & Action : Ichidant-R | gamegear/ichirgg.zip
+Madou Monogatari II : Arle 16-Sai | gamegear/madoumn2e.zip
+Shining Force II : The Sword of Hajya | gamegear/shinfrc2.zip
+Shining Force II : The Sword of Hajya | gamegear/shinfrc2p1.zip
+Shining Force II : The Sword of Hajya | gamegear/shinfrc2p2.zip
+Shining Force II : The Sword of Hajya | gamegear/shinfrc2p3.zip
+Shining Force II : The Sword of Hajya | gamegear/shinfrc2p4.zip
+Star Trek - The Next Generation | gamegear/stng.zip
+12 in 1 | megadrive/12in1.zip
+2psymmac | megadrive/2psymmac.zip
+ZZZ(notgame):3-in-1 Flashback - World Champ. Soccer - Tecmo World Cup 92 | megadrive/3in1fwt.zip
+4 in 1 | megadrive/4in1pb.zip
+ZZZ(notgame):Action Replay | megadrive/ar.zip
+ZZZ(notgame):Sega Art Tool | megadrive/arttool.zip
+Dragon's Lair - The Adventure Continues | megadrive/asscreed.zip
+ZZZ(notgame):Demos | megadrive/badapple.zip
+Deathsword PC | megadrive/barbarianpc.zip
+bcdverifier | megadrive/bcdverifier.zip
+bk3pro | megadrive/bk3pro.zip
+Tecmo Cup | megadrive/bsteam3.zip
+NBA Pro Basketball : Bulls vs Lakers | megadrive/bullvslaj.zip
+Cadash | megadrive/cadashac.zip
+Soldiers of Fortune | megadrive/chaosengcs.zip
+Chuck Rock II | megadrive/chukrck2j.zip
+Counter-strike 2d | megadrive/cstrike.zip
+Sagaia | megadrive/darius2ec.zip
+ZZZ(notgame):pas un jeu | megadrive/diablo.zip
+The Disney Collection : QuackShot + Castle of Illu | megadrive/disneycl.zip
+espnnflp | megadrive/espnnflp.zip
+Euro2004 | megadrive/Euro2004.zip
+Fast And Furious 5 - Fast Five | megadrive/fastfur5.zip
+Fifa Road To World Cup 98 | megadrive/fifa2k10.zip
+World Championship Soccer II | megadrive/fifa2k2.zip
+ZZZ(notgame):##Bios## | megadrive/gameto.zip
+ZZZ(notgame):Sega Gems Driver V2.8 | megadrive/gems.zip
+ZZZ(notgame):Game Genie | megadrive/ggenie.zip
+ZZZ(notgame):Game Genie | megadrive/ggenie1.zip
+ZZZ(notgame):Golden 10 | megadrive/golden10.zip
+Golden Axe II | megadrive/goldnax2ec.zip
+Golden Axe III | megadrive/goldnax3nc.zip
+ZZZ(notgame):Hercules | megadrive/hercules.zip
+Harry Potter | megadrive/hpotter2.zip
+Chuck Rock | megadrive/iceage3.zip
+Chuck Rock | megadrive/iceage4.zip
+The Tick | megadrive/incredib.zip
+Rick Dangerous | megadrive/indyrus.zip
+inktober | megadrive/inktober.zip
+issdxrne | megadrive/issdxrne.zip
+Brutal : Paws of Fury | megadrive/kfpanda2.zip
+Agent Hugo - Environment At Risk | megadrive/kuzyaeo.zip
+Agent Hugo - In The World Of Dinosaurs | megadrive/kuzyamd.zip
+langris2c | megadrive/langris2c.zip
+Lego Batman | megadrive/legobatman.zip
+Madagascar - Operation Penguin | megadrive/madagopp.zip
+A Dinosaur's Tale | megadrive/madagsc3.zip
+ZZZ(notgame):Topepi! | megadrive/magist16.zip
+ZZZ(notgame):#NONGAME | megadrive/masiaka.zip
+ZZZ(notgame):Meganet | megadrive/meganet.zip
+Mega Xmas '89 | megadrive/megaxmas.zip
+Crack Down | megadrive/mgs.zip
+mk3m | megadrive/mk3m.zip
+mkr | megadrive/mkr.zip
+Monsters, Inc. | megadrive/monstinc.zip
+mworld4f | megadrive/mworld4f.zip
+Narnia 3 | megadrive/narnia3.zip
+3 Ninjas Kick Back | megadrive/naruto.zip
+NBA Live 95 | megadrive/nba2k.zip
+nba2k5 | megadrive/nba2k5.zip
+NHLPA Hockey 93 | megadrive/nhlpa2k3.zip
+Rolo to the Rescue | megadrive/opensea.zip
+Rolo to the Rescue | megadrive/opensea3.zip
+ZZZ(notgame):Pro Action Replay | megadrive/par.zip
+ZZZ(notgame):Pro Action Replay | megadrive/par2.zip
+ZZZ(notgame):Pro Action Replay | megadrive/par2a.zip
+Uncharted Waters | megadrive/pcarib.zip
+Pirates Of The Caribbean 4 - On Stranger Tides | megadrive/pcarib2.zip
+Prince of Persia 2 : The Shadow and the Flame | megadrive/ppersia2r.zip
+ZZZ(notgame):Radicasf | megadrive/radicasf.zip
+radicav1 | megadrive/radicav1.zip
+Ragnacenty | megadrive/ragnacenk.zip
+NHLPA Hockey 93 | megadrive/rhl2k7.zip
+Super 15 In 1 | megadrive/s15in1.zip
+ZZZ(notgame):Super 19-in-1 | megadrive/s19in1.zip
+Sonic 2 Recreation | megadrive/s2rpt1.zip
+Sonic 2 Smtp | megadrive/s2smtp.zip
+Sonic 3 Complete | megadrive/s3comp.zip
+sbash | megadrive/sbash.zip
+ZZZ(notgame):Sega Channel Demo Cartridge #4 | megadrive/segachd.zip
+ZZZ(notgame):Sega Channel Demo Cartridge #4 | megadrive/segachnl.zip
+ZZZ(notgame):Sega Channel Demo Cartridge #4 | megadrive/segachnla.zip
+Super Street Fighter II | megadrive/sf2pir.zip
+shinfrc2t | megadrive/shinfrc2t.zip
+Ottifants, The | megadrive/shrek2.zip
+smgp2019 | megadrive/smgp2019.zip
+ZZZ(notgame):Sega Music Development System V2.1 | megadrive/sndtool.zip
+The Snow Queen | megadrive/snezkoro.zip
+Sonic 2 XL | megadrive/sonic2xl.zip
+ZZZ(notgame):#NONGAME | megadrive/soniccmp.zip
+Sonic the Hedgehog Megamix | megadrive/sonicmmix.zip
+sonicppu | megadrive/sonicppu.zip
+sor2bk3b | megadrive/sor2bk3b.zip
+sor2tmnt | megadrive/sor2tmnt.zip
+sor3bk3p | megadrive/sor3bk3p.zip
+sor3ex | megadrive/sor3ex.zip
+sor3pro | megadrive/sor3pro.zip
+South Island Adventure | megadrive/southia.zip
+ZZZ(notgame):SpongeBob SquarePants Ticket Boom | megadrive/spongbob.zip
+Spy Kids 4 - All The Time In The World | megadrive/spykids4.zip
+ssf2fh | megadrive/ssf2fh.zip
+Eliminate Down | megadrive/starjedi.zip
+Tecmo Cup | megadrive/tecmocup.zip
+tecmocupi | megadrive/tecmocupi.zip
+ZZZ(notgame):#NONGAME | megadrive/teenqueen.zip
+ZZZ(notgame):Telebradesco Residencia | megadrive/telebrad.zip
+tmnttficb | megadrive/tmnttficb.zip
+Toys | megadrive/toys.zip
+Mazin Saga : Mutant Fighter | megadrive/transf3.zip
+Sonic The Hedgehog | megadrive/tsfss.zip
+unknown2 | megadrive/unknown2.zip
+uxmen | megadrive/uxmen.zip
+virak | megadrive/virak.zip
+Winx - School Of Fairies | megadrive/winx.zip
+Winx 3d - Magical Adventure | megadrive/winx3d.zip
+Shigami3 | taitox/Shigami3.zip
+TaisenHotGimmick5 | taitox/TaisenHotGimmick5.zip
+Astro Marine Corps | msx/amc.zip
+Amurisus | msx/amurisus.zip
+Anchors Aweigh - Martinez Torres | msx/anchors.zip
+Atsarias | msx/atsarias.zip
+Attacked | msx/attacked.zip
+ZZZ(notgame):Avenger [ttl] | msx/avenger.zip
+Baduk Gyosil | msx/baduk.zip
+Balloon Punch | msx/balloonpunch.zip
+ZZZ(notgame):Bird And Chairs | msx/birdchairs.zip
+Blockpuzzle | msx/blpuzzle.zip
+Bold | msx/bold.zip
+Borfes to 5-jin no Akuma | msx/borfes.zip
+Bounce | msx/bounce.zip
+Breaker Breaker | msx/breaker.zip
+Brother Adventure. Mario Bros | msx/brosadv.zip
+Brother Adventure. Mario Bros | msx/brosadva.zip
+ZZZ(notgame):Cat | msx/cat.zip
+ZZZ(notgame):Chickfighter | msx/chickfighter.zip
+Youkai Tanken Chima Chima | msx/chima.zip
+Cocoa And The Time Machine | msx/cocoamsx.zip
+Carlos Sainz | msx/csainz.zip
+dcraider | msx/dcraider.zip
+Dodgin Raven | msx/dgnraven.zip
+Gojira vs 3 Daikaijuu | msx/dinosour.zip
+Drome | msx/drome.zip
+ZZZ(notgame):Danymite Go! Go! - Rutubo Gameworks | msx/dyngogo.zip
+Farty Pig - Beta | msx/fartypig.zip
+Foggy Quest | msx/foggy.zip
+Freedom Fighter | msx/freefight.zip
+Frog | msx/frog.zip
+gameovr2 | msx/gameovr2.zip
+Ghost | msx/ghost.zip
+Gonzzalezz | msx/gonzzalezz.zip
+Hans' Adventure | msx/hansadv.zip
+Hard Boiled | msx/hardboil.zip
+Heat Seeker - Missil | msx/heatseek.zip
+The Ice King | msx/iceking.zip
+Super Ilevan | msx/ilevan.zip
+ZZZ(notgame):Isometric Pong | msx/isopong.zip
+Jagur 5 | msx/jagur.zip
+Jagur 5 | msx/jagura.zip
+ZZZ(notgame):Jet Fighter/jet Fighter Cocktail/launch Aircraft | msx/jetfight.zip
+Jewels | msx/jewels.zip
+Jinj 2 - Belmonte's Revenge | msx/jinj2.zip
+Litter Box | msx/litterbox.zip
+Lizzard Willy - Sfranck72 | msx/lizwilly.zip
+M-droid | msx/mdroid.zip
+melodyparty | msx/melodyparty.zip
+Montana John and the Templar's Treasure | msx/montanajohn.zip
+Mortadelo Y Filemon 2 - Safari Callejero | msx/mortadelo2.zip
+Mr. Cracksman | msx/mrcrack.zip
+Mr. Wong's Loopy Laundry | msx/mrwong.zip
+ZZZ(notgame):Msx | msx/msx.zip
+Mythos | msx/mythos.zip
+Namake's Bridgedrome | msx/namake.zip
+Nayade Resistance : Episode I | msx/nayade.zip
+Night City | msx/nightcity.zip
+Netsu sen kousien | msx/nkoshien.zip
+Nogalious - LUEGOLU3GO Studio | msx/nogalsdemo.zip
+Oberon 69 | msx/oberon69.zip
+Penguin Mind | msx/pengmind.zip
+Perez The Mouse 1 | msx/perezthemouse.zip
+Parachuteless Joe | msx/pjoe.zip
+Princess Quest | msx/princessquest.zip
+Quebert | msx/quebert.zip
+Reflexion | msx/reflexion.zip
+reliquia | msx/reliquia.zip
+ZZZ(notgame):Riyadh | msx/riyadh.zip
+rodman | msx/rodman.zip
+Salamander Plus | msx/salamandk.zip
+Speedboat Racer | msx/sbracer.zip
+Science Fiction | msx/scifi.zip
+Search For Mum | msx/searchformum.zip
+sekaikei | msx/sekaikei.zip
+Shark Hunter | msx/sharkh.zip
+ZZZ(notgame):Sharrier2 | msx/sharrier2.zip
+Shnax | msx/shnax.zip
+Shouganai | msx/shouganai11.zip
+Sideral | msx/sideral.zip
+ZZZ(notgame):Sinbad | msx/sinbad.zip
+Skate Air | msx/skateair.zip
+ZZZ(notgame):Snake Machine | msx/snake.zip
+Soukoban Pocket Edition | msx/sokobanpe.zip
+Space Mouse | msx/spacemouse.zip
+Super Penguin | msx/spenguin.zip
+Starbuggy | msx/starbugg.zip
+SubCommander - Zoran Majcenić | msx/subcmdr.zip
+Takahasi Meijin no Boukenjima | msx/takameij.zip
+Takahasi Meijin no Boukenjima | msx/takameija.zip
+Takahasi Meijin no Boukenjima | msx/takameijk1.zip
+Takahasi Meijin no Boukenjima | msx/takameijk2.zip
+Thunderbirds | msx/tbirds1a.zip
+Thunderbirds | msx/tbirdst1b.zip
+Thunderbirds | msx/tbirdst2a.zip
+Thunderbirds | msx/tbirdst2b.zip
+Teodoro no sabe volar | msx/teodoro.zip
+theghost | msx/theghost.zip
+Ti Ti! Pang Pang! | msx/titipang.zip
+Tomb of Genghis Khan | msx/togk.zip
+Tool Blocks - Ray2day | msx/toolblocks.zip
+Traffic Jam | msx/trafcjam.zip
+Transball | msx/transball.zip
+Tuma 7 | msx/tuma7.zip
+T-Virus: Brain Dead! | msx/tvirus.zip
+Universe: unknown | msx/univunk.zip
+ZZZ(notgame):Unleashed | msx/unleashed.zip
+Vaxol | msx/vaxol.zip
+ZZZ(notgame):Vesikauhu | msx/vesikauhu.zip
+Vexed | msx/vexed.zip
+Witches - Cobinee | msx/witches.zip
+Wizard's Lair | msx/wizlair.zip
+Wonsiin | msx/wonsiin.zip
+Youkai Yashiki | msx/youkaiya.zip
+Zambeze | msx/zambeze.zip
+Zanac | msx/zanac2.zip
+Zanac | msx/zanac2a.zip
+Zombie Calavera Prologue | msx/zcalavera.zip
+zmazingo | msx/zmazingo.zip
+8bitpics | nes/8bitpics.zip
+Action 53 Volume 3: Revenge of the Twins | nes/actio53vol3retw.zip
+addamfamc | nes/addamfamc.zip
+Airwolf | nes/airwolft.zip
+Aspect Star 'N' | nes/aspectstarn.zip
+Attack Animal Gakuen | nes/attacanigak.zip
+bowsette2 | nes/bowsette2.zip
+castlsim | nes/castlsim.zip
+ZZZ(notgame):Nes Programs | nes/cmc80sdemo.zip
+contra168in1 | nes/contra168in1.zip
+contrredfalwar | nes/contrredfalwar.zip
+Contra | nes/contrrevredfal.zip
+DemonDistrict | nes/demondistrict.zip
+digitdevmonmegteii | nes/digitdevmonmegteii.zip
+Dragon Power | nes/dragobalshelonnona.zip
+Dringle | nes/dringle.zip
+EEEAAAOOO | nes/eeeaaaooo.zip
+Expedition | nes/expedition.zip
+Falling Tiles | nes/fallingtiles.zip
+Final Fantasy III | nes/finalfan12.zip
+Fish Story | nes/fishstory.zip
+Five Days | nes/fivedays.zip
+gardenwar | nes/gardenwar.zip
+ghostsngoblinsh | nes/ghostsngoblinsh.zip
+goldenfive | nes/goldenfive.zip
+halloween86 | nes/halloween86.zip
+Haunted - Halloween '86 | nes/halloween86a.zip
+Just Another Maze Game | nes/jamg.zip
+Jump Jump | nes/jumpjump.zip
+jy45in1 | nes/jy45in1.zip
+kosatak | nes/kosatak.zip
+Kyouryuu Sentai Zyuranger | nes/kyoursenjuu.zip
+Larry and the Long Look for a Luscious Lover | nes/larry.zip
+ZZZ(notgame):#NONGAME | nes/larrya.zip
+legenzelc | nes/legenzelc.zip
+The Lion King Legend | nes/lionkinleg.zip
+The Lion King Legend | nes/lionkinlegc.zip
+littlesamsonh | nes/littlesamsonh.zip
+lupinsanc | nes/lupinsanc.zip
+makaimuraarcade | nes/makaimuraarcade.zip
+Super Mario Bros. 3 | nes/marioadventure.zip
+megaman3imp | nes/megaman3imp.zip
+Mega Man 2 | nes/megamancx.zip
+ZZZ(notgame):#NONGAME | nes/micemission.zip
+MiedoW | nes/miedow.zip
+ZZZ(notgame):Multicart | nes/mojontwimul.zip
+Mother | nes/mothe25tannedi.zip
+Nim & Nom | nes/nimnom.zip
+Perfect Pair | nes/perfectpair.zip
+Pinball | nes/pinbacvbyred.zip
+Pogo Cats | nes/pogocats.zip
+Power Rangers 4 | nes/powerrangersiv.zip
+Road Worker | nes/roadworker.zip
+MegaMan IV : Minus Infinity | nes/rockm4mi.zip
+Rollie | nes/rollie.zip
+Saint Saiya - Tian Ma Huan Xiang | nes/saintsaitiamahuxi.zip
+Samurai Spirits | nes/samuraispirits.zip
+sdgundgs2c | nes/sdgundgs2c.zip
+sharkshark | nes/sharkshark.zip
+Sinking Feeling | nes/sinkingfeeling.zip
+Super Mario Bros. : The Lost Levels | nes/smb2j.zip
+smb3defedi | nes/smb3defedi.zip
+smbchredi | nes/smbchredi.zip
+smbspe | nes/smbspe.zip
+smbspex1 | nes/smbspex1.zip
+smbunldlx | nes/smbunldlx.zip
+Star Evil | nes/starevil.zip
+starwaresbeas | nes/starwaresbeas.zip
+starwarseasy | nes/starwarseasy.zip
+Sugoro Quest : Dice no Senshitachi | nes/sugorque.zip
+ZZZ(notgame):Super Cartridge | nes/super16in1.zip
+Super Gun | nes/supergun.zip
+ZZZ(notgame):#NONGAME | nes/supermarioallst.zip
+Transformers : Convoy no Nazo | nes/tatakchorobseitr.zip
+tinasadvisl | nes/tinasadvisl.zip
+tinasadvislii | nes/tinasadvislii.zip
+tinasadvisliii | nes/tinasadvisliii.zip
+Touhou Rououmu | nes/touhourououmu.zip
+The Tower of Turmoil | nes/towerofturmoil.zip
+ultimexorem | nes/ultimexorem.zip
+ultimmorkom3 | nes/ultimmorkom3.zip
+Cobra Command | nes/urbanstrike.zip
+Mario Bros. Classic | nes/vssmbhomedi.zip
+ZZZ(notgame):Wall Demo | nes/wall.zip
+wanpakuduck | nes/wanpakuduck.zip
+zombiecalavera | nes/zombiecalavera.zip
+beatmania IIDX with DDR 2nd Club Version | konami/bmiidxc.zip
+beatmania IIDX Substream with DDR 2nd Club Version | konami/bmiidxc2.zip
+Percussion Freaks 5th Mix | konami/drmn5m.zip
+Guitar Freaks 10th Mix | konami/gtfrk10m.zip
+Guitar Freaks 11th Mix | konami/gtfrk11m.zip
+Guitar Freaks 5th Mix | konami/gtrfrk5m.zip
+Guitar Freaks 6th Mix | konami/gtrfrk6m.zip
+Guitar Freaks 7th Mix | konami/gtrfrk7m.zip
+Guitar Freaks 8th Mix Power-up Ver. | konami/gtrfrk8m.zip
+Guitar Freaks 9th Mix | konami/gtrfrk9m.zip
+Punch Mania 2: Hokuto No Ken | konami/pnchmn2.zip
+Viking Treasure | konami/vikingt.zip
+White Russia | konami/whiterus.zip
+World Soccer Winning Eleven Arcade Game Style | konami/wswe.zip
+Xtrial Racing | konami/xtrial.zip
+Baseball Stars Color | ngp/bstarsc.zip
+ZZZ(notgame):Doko Demo Issho - Toro's Fishing | ngp/dokodemo.zip
+Fatal Fury - F-Contact | ngp/fatfury.zip
+Fatal Fury - F-Contact | ngp/fatfuryd.zip
+Gears Of Fate | ngp/gearsoffate.zip
+ZZZ(notgame):pas un jeu | ngp/hanadojo.zip
+Neo Cherry Master | ngp/neocher.zip
+NeoGeo Cup '98 Plus | ngp/neocuppl.zip
+ZZZ(notgame):Neogeo Pocket | ngp/ngp.zip
+Pachi Slot Aruze Oukoku Pocket : Oohanabi | ngp/pslotooh.zip
+Pocket Tennis | ngp/ptennis.zip
+Puyo Puyo 2 | ngp/puyopop.zip
+Puyo Puyo 2 | ngp/puyopopa.zip
+Snk Vs. Capcom - Gekitotsu Card Fighters | ngp/svccardp.zip
+SNK vs. Capcom : Gekitotsu Card Fighters SNK Supporters Version | ngp/svccardsj.zip
+SNK vs. Capcom : Gekitotsu Card Fighters SNK Supporters Version | ngp/svccardsja.zip
+Contra | pce/contranes.zip
+Kyuukyoku Mahjong II | pce/kyukyom2.zip
+Arno Dash | sg1000/arnodash.zip
+Bomb Jack | sg1000/bombjackt2.zip
+Champion Kendou | sg1000/champkent.zip
+Championship Lode Runner | sg1000/cloderunt.zip
+Elevator Action | sg1000/elevatort.zip
+Pitfall II : The Lost Caverns | sg1000/faguiqib.zip
+Hang-On II | sg1000/hangon2t2.zip
+Othello | sg1000/heibaiqi.zip
+H.E.R.O. | sg1000/herot.zip
+Home Mahjong | sg1000/homemjt.zip
+Road Fighter | sg1000/huojiche.zip
+ZZZ(notgame):Sg-1000 M2 Test Cartridge | sg1000/m2cp.zip
+Rock n' Bolt | sg1000/motianda.zip
+Music | sg1000/music.zip
+Music | sg1000/musicj.zip
+Ninja Princess | sg1000/ninjaprit.zip
+Super Tank | sg1000/supertnkt.zip
+Dai-Makaimura | sgx/daimakaid.zip
+rta2 | sgx/rta2.zip
+rtypeuh | sgx/rtypeuh.zip
+alexkiddrr | sms/alexkiddrr.zip
+ZZZ(notgame):Demos | sms/badapple.zip
+Baluba Balok | sms/balbalok.zip
+ZZZ(notgame):Color & Switch Test | sms/colors.zip
+Data Storm | sms/datastorm10.zip
+enduroi | sms/enduroi.zip
+Felipe Em Açao | sms/felipe.zip
+3 In 1 - The Best Game Collection (a) | sms/hicom3a.zip
+3 In 1 - The Best Game Collection (b) | sms/hicom3b.zip
+3 In 1 - The Best Game Collection (c) | sms/hicom3c.zip
+3 In 1 - The Best Game Collection (d) | sms/hicom3d.zip
+3 In 1 - The Best Game Collection (e) | sms/hicom3e.zip
+3 In 1 - The Best Game Collection (f) | sms/hicom3f.zip
+8 In 1 - The Best Game Collection (b) | sms/hicom8b.zip
+ZZZ(notgame):Lambo | sms/lambo.zip
+Lost Raider | sms/lostraider101.zip
+Lucky Penguin | sms/luckypeng.zip
+Mini MSX | sms/minimsx.zip
+Monster Crunch | sms/moncrunch.zip
+novdmvdp | sms/novdmvdp.zip
+Papi Commando in Ceplusplus Land | sms/papicom.zip
+Pegged | sms/pegged.zip
+psychicwen | sms/psychicwen.zip
+Super Bioman 1 | sms/sbioman1.zip
+sdmilhao | sms/sdmilhao.zip
+ZZZ(notgame):Sega Graphic Board | sms/segagfx.zip
+ZZZ(notgame):Sega Master System | sms/sms3samp.zip
+ZZZ(notgame):Snake Machine | sms/snake.zip
+The A-Team | sms/sn_ateam.zip
+ZZZ(notgame):Lethal Weapon 3 | sms/sn_lwep3.zip
+sonici131fm | sms/sonici131fm.zip
+tos | sms/tos.zip
+Treinamento Do Mymo | sms/treinam.zip
+Vexed | sms/vexed.zip
+Waimanu : Scary Monsters Saga | sms/WaimanuSMS.zip
+zeloliv | sms/zeloliv.zip
+180_48 | spectrum/180_48.zip
+21 Erotic | spectrum/21erotic.zip
+3weekspr_48 | spectrum/3weekspr_48.zip
+11-a-Side Soccer | spectrum/4soccersims1.zip
+Indoor Soccer | spectrum/4soccersims2.zip
+Soccer Skills | spectrum/4soccersims3.zip
+5 In 1 Tetris | spectrum/5in1tetris.zip
+Advanced Lawnmower Simulator II | spectrum/advlawn2.zip
+afighter_48 | spectrum/afighter_48.zip
+afterthewar1 | spectrum/afterthewar1.zip
+afterthewar2 | spectrum/afterthewar2.zip
+Albert The Wolf | spectrum/albertwolf.zip
+Alien Girl - 48k Demo | spectrum/aliengirldemo.zip
+Ammytris | spectrum/ammytris.zip
+Androide | spectrum/androide.zip
+angelnietopole | spectrum/angelnietopole.zip
+armymvs | spectrum/armymvs.zip
+astmarcs | spectrum/astmarcs.zip
+astmarcs2 | spectrum/astmarcs2.zip
+Astrosmash! ZX | spectrum/astrosmash.zip
+atvsim_48 | spectrum/atvsim_48.zip
+aufwiemo_48 | spectrum/aufwiemo_48.zip
+ZZZ(notgame):Avenger [ttl] | spectrum/avenger.zip
+barbarn_48 | spectrum/barbarn_48.zip
+Batman - The Caped Crusader - A Bird in the Hand | spectrum/batmancc.zip
+Batman - The Puaj Edition | spectrum/batmanpe.zip
+ZZZ(notgame):Zx Spectrum | spectrum/batman_48.zip
+beyicepa_48 | spectrum/beyicepa_48.zip
+Billy the Kid | spectrum/billythekid.zip
+bionicc_48 | spectrum/bionicc_48.zip
+Blizzard's Rift | spectrum/blizzardsrift.zip
+blktiger_48 | spectrum/blktiger_48.zip
+Blob the Cop | spectrum/blobthecop.zip
+bloodbrothers1 | spectrum/bloodbrothers1.zip
+bloodbrothers2 | spectrum/bloodbrothers2.zip
+bloodbrothers3 | spectrum/bloodbrothers3.zip
+BMX Simulator 2 - Dirt Biking | spectrum/bmxsim21.zip
+Boulder Dash V | spectrum/bouldsh4.zip
+Boulder Dash VI | spectrum/bouldsh5.zip
+bublbobl_48 | spectrum/bublbobl_48.zip
+Bubble Bobble - The Adventure | spectrum/bubothad.zip
+Bullet Storm | spectrum/bulletstorm.zip
+Adventures of Buratino, The | spectrum/buratino.zip
+Cadaverion | spectrum/cadaverionen.zip
+Cadaverion | spectrum/cadaveriones.zip
+Captain Gofer | spectrum/captaingofer.zip
+Capitán Trueno, El | spectrum/captrueno1.zip
+Capitán Trueno, El | spectrum/captrueno2.zip
+Cattivik | spectrum/cattivik.zip
+Cattivik Never Dies | spectrum/cattivik2.zip
+Crazy Blaster | spectrum/cblaster.zip
+chasehq_48 | spectrum/chasehq_48.zip
+cjseleph | spectrum/cjseleph.zip
+Code Zero | spectrum/codezero.zip
+ZZZ(notgame):Coliseum | spectrum/coliseum.zip
+Corey Coolbrew | spectrum/coreycb.zip
+cryscast_48 | spectrum/cryscast_48.zip
+Combat School & Gryzor Preview | spectrum/cschool.zip
+cschool_48 | spectrum/cschool_48.zip
+cybrnd2_48 | spectrum/cybrnd2_48.zip
+Cygnus - Alpha | spectrum/cygnusalpha.zip
+cythfima_48 | spectrum/cythfima_48.zip
+Danterrifik 3 | spectrum/danterrifik3.zip
+Dark, The - Lost Pages | spectrum/darklostpages.zip
+Dark Redux, The | spectrum/darkredux.zip
+dizdowra_48 | spectrum/dizdowra_48.zip
+Dizzy 1 Extended | spectrum/dizzy1ext.zip
+Dizzy 1 Extended | spectrum/dizzy1extrus.zip
+Dizzy II - Treasure Island Dizzy | spectrum/dizzy2.zip
+Dizzy II - Treasure Island Dizzy | spectrum/dizzy2r.zip
+dizzy2_48 | spectrum/dizzy2_48.zip
+Dizzy III - Fantasy World Dizzy | spectrum/dizzy3.zip
+Dizzy 3 - Fantasy World Dizzy | spectrum/dizzy3r.zip
+dizzy3_48 | spectrum/dizzy3_48.zip
+Dizzy IV - Magicland Dizzy | spectrum/dizzy4.zip
+dizzy4_48 | spectrum/dizzy4_48.zip
+Dizzy V - Spellbound Dizzy | spectrum/dizzy5.zip
+dizzy5_48 | spectrum/dizzy5_48.zip
+dizzy6_48 | spectrum/dizzy6_48.zip
+Dizzy VII - Crystal Kingdom Dizzy | spectrum/dizzy7.zip
+Crystal Kindom Dizzy - Remake | spectrum/dizzy7remake.zip
+dizzy7_48 | spectrum/dizzy7_48.zip
+dizzyrstd | spectrum/dizzyrstd.zip
+Dragon Ninja | spectrum/dninja.zip
+dninjastd | spectrum/dninjastd.zip
+Dragonfire ZX | spectrum/dragfirezx.zip
+dtsprtst2_48 | spectrum/dtsprtst2_48.zip
+dtsprtst_48 | spectrum/dtsprtst_48.zip
+Dungeon Raiders | spectrum/dungeonraiders.zip
+Elixir Vitae | spectrum/elixirvitae.zip
+Enigmatik | spectrum/enignimatik.zip
+Escape from M.O.N.J.A.S. | spectrum/escapemonjasen.zip
+Escape from M.O.N.J.A.S. | spectrum/escapemonjases.zip
+exolon_48 | spectrum/exolon_48.zip
+factdaze | spectrum/factdaze.zip
+Fase Bonus The Game | spectrum/fasebonus.zip
+Fearless Frank | spectrum/fearlessfrank.zip
+feud_48 | spectrum/feud_48.zip
+ffdizzy_48 | spectrum/ffdizzy_48.zip
+Fireman | spectrum/fireman.zip
+Farmer Jack and the Hedge Monkeys! | spectrum/fjhm.zip
+Football Manager 2 | spectrum/footman2.zip
+fredhard2_128 | spectrum/fredhard2_128.zip
+fredhard_128 | spectrum/fredhard_128.zip
+Fruit Machine Simulator - Cash Bash | spectrum/fruitmachinesim1.zip
+Football Manager - Players | spectrum/ftmanp.zip
+Football Manager - World Cup Edition | spectrum/ftmanwc.zip
+gameover21 | spectrum/gameover21.zip
+Game Over 2 | spectrum/gameover22.zip
+Generacio Digital | spectrum/generdigital.zip
+ghostb_48 | spectrum/ghostb_48.zip
+Gloop Troops - The Lost Crown | spectrum/glooptroop.zip
+Gary Lineker's Superskills | spectrum/glss.zip
+Goody | spectrum/goodyrecolour.zip
+Grell and Falla | spectrum/grellandfalla.zip
+gryzor_48 | spectrum/gryzor_48.zip
+Gunhed | spectrum/gunhead.zip
+headheel_48 | spectrum/headheel_48.zip
+Herbert the Turbot | spectrum/herberttb.zip
+hercules48k | spectrum/hercules48k.zip
+howbast_48 | spectrum/howbast_48.zip
+Hunter | spectrum/hunter.zip
+iball_128 | spectrum/iball_128.zip
+Indiana Jones and the Last Crusade | spectrum/indylastcrusade.zip
+inteagn_48 | spectrum/inteagn_48.zip
+Ivan &quot;iron Man&quot; Stewart's Super Off Road | spectrum/ironman.zip
+ironman_48 | spectrum/ironman_48.zip
+Ishido - The Way of Stones | spectrum/ishido.zip
+jacknip2_128 | spectrum/jacknip2_128.zip
+jacknip_128 | spectrum/jacknip_128.zip
+Jet Bike Simulator - Coasts Expert | spectrum/jetbikesim5.zip
+Jet Pack Bob | spectrum/jetpackbob.zip
+Jetpack Jock | spectrum/jetpackjock.zip
+Jet Paco | spectrum/jetpaco.zip
+joebld3 | spectrum/joebld3.zip
+joebld3_128 | spectrum/joebld3_128.zip
+Kick Off World Cup Edition | spectrum/kickoffw.zip
+Kong 2 - Kong Strikes Back | spectrum/kong2.zip
+ksdizzy_48 | spectrum/ksdizzy_48.zip
+Livingstone, I Presume II | spectrum/livipres22.zip
+loderunn2_48 | spectrum/loderunn2_48.zip
+loderunn_48 | spectrum/loderunn_48.zip
+Lost Cavern - Easy | spectrum/lostcaverneasy.zip
+The Lost Tapes of Albion | spectrum/losttapes.zip
+LumASCII | spectrum/lumascii.zip
+merlin_128 | spectrum/merlin_128.zip
+ZZZ(notgame):Metal Man | spectrum/metalman.zip
+misifu_CGA | spectrum/misifucga.zip
+misifu_COLOR | spectrum/misifucolor.zip
+Eugene - Lord of the Bathroom | spectrum/mminrelb.zip
+MODERATE RETRIBUTION | spectrum/moderateretribution.zip
+Monkey J. in - The Treasure of the Gold Temple That Was Lost in the Forest Until He Found It - or | spectrum/monkeyj.zip
+Moon Ranger | spectrum/moonranger.zip
+Mortadelo y Filemón 2 | spectrum/mortfilemon21.zip
+Mortadelo y Filemón 2 | spectrum/mortfilemon22.zip
+motopera1 | spectrum/motopera1.zip
+motopera2 | spectrum/motopera2.zip
+motopera3 | spectrum/motopera3.zip
+mresist_48 | spectrum/mresist_48.zip
+mrheli128rm | spectrum/mrheli128rm.zip
+mutazone | spectrum/mutazone.zip
+mutazone2 | spectrum/mutazone2.zip
+Night Stalker ZX | spectrum/nightstalker.zip
+Ninja Poison - Part 1 | spectrum/ninjapoison1.zip
+Ninja Poison - Part 2 | spectrum/ninjapoison2.zip
+Ninja Twins - Going to Zedeaks | spectrum/ninjatwins.zip
+Omelettes For Breakfast | spectrum/omelettes.zip
+opwolf_48 | spectrum/opwolf_48.zip
+Organic Matter | spectrum/organicmatter.zip
+othunder_48 | spectrum/othunder_48.zip
+pacland_48 | spectrum/pacland_48.zip
+pacmania_48 | spectrum/pacmania_48.zip
+pandizzy_48 | spectrum/pandizzy_48.zip
+Paradise Cafe | spectrum/paradisecafe.zip
+passshot_48 | spectrum/passshot_48.zip
+Patrick Paddle | spectrum/patrickpaddle.zip
+Perils of Willy | spectrum/perilsofwilly.zip
+Pets vs Aliens Prologue | spectrum/petsvsaliens.zip
+Pilot Attack | spectrum/pilotatk.zip
+pixymicrod2_128 | spectrum/pixymicrod2_128.zip
+platoon_48 | spectrum/platoon_48.zip
+plotting_48 | spectrum/plotting_48.zip
+puzznic_48 | spectrum/puzznic_48.zip
+Rallybug | spectrum/rallybug.zip
+Ramire the Vampire Rewamp Part1 | spectrum/ramirer1.zip
+Ramire the Vampire Rewamp Part2 | spectrum/ramirer2.zip
+Ramire the Vampire Rewamp Part3 | spectrum/ramirer3.zip
+Ramiro el Vampiro Rewamp Part1 | spectrum/ramiror2.zip
+Ramiro el Vampiro Rewamp Part3 | spectrum/ramiror3.zip
+rbisland_48 | spectrum/rbisland_48.zip
+Red Raid - The Beginning, Side A | spectrum/redraidside1.zip
+Red Raid - The Beginning, Side B | spectrum/redraidside2.zip
+Red Raid - The Sinking, Side A | spectrum/redraidsinking1.zip
+Red Raid - The Sinking, Side B | spectrum/redraidsinking2.zip
+Renegade | spectrum/renegade128rc.zip
+renegadestd | spectrum/renegadestd.zip
+renegade_48 | spectrum/renegade_48.zip
+Road Race | spectrum/roadrace.zip
+roadwile | spectrum/roadwile.zip
+Rock Star Goes Bizarre | spectrum/rockstargoesbizarre.zip
+Rodman v1.2 | spectrum/rodman.zip
+Roger the Pangolin in 2020 Knurled Tour | spectrum/rogerpangolin.zip
+Robots Rumble | spectrum/rrumble.zip
+Rubicon v1.1 | spectrum/rubicon.zip
+rygar_48 | spectrum/rygar_48.zip
+sabotur2_48 | spectrum/sabotur2_48.zip
+samwarrior | spectrum/samwarrior.zip
+Samurai Warrior - The Battles of Usaji Yojimbo | spectrum/samwarrior128k.zip
+Saving Kong | spectrum/savingkong.zip
+Sc0tb0t | spectrum/sc0tb0t.zip
+scrspirt_48 | spectrum/scrspirt_48.zip
+S.D.I. - Strategic Defence Initiative | spectrum/sdisdi.zip
+seymmovi_48 | spectrum/seymmovi_48.zip
+Seymour - Take One! | spectrum/seytakon.zip
+SHUTTLEBUG | spectrum/shuttlebug.zip
+Sir Ababol Dx | spectrum/sirababoldx.zip
+sirfred_128 | spectrum/sirfred_128.zip
+sirwoodg1 | spectrum/sirwoodg1.zip
+Sixsixsixsix | spectrum/sixsixsixsix.zip
+slapfigh_48 | spectrum/slapfigh_48.zip
+slightmg_48 | spectrum/slightmg_48.zip
+solnegro1 | spectrum/solnegro1.zip
+solnegro2 | spectrum/solnegro2.zip
+Space Journey | spectrum/spacejourney.zip
+ZZZ(notgame):Zx Spectrum 128 | spectrum/spec128.zip
+ZZZ(notgame):Zx Spectrum 128 | spectrum/spec128k.zip
+ZZZ(notgame):Zx Spectrum | spectrum/spec48k.zip
+ZZZ(notgame):Zx Spectrum | spectrum/spectrum.zip
+spherical128rm | spectrum/spherical128rm.zip
+Spike in Transylvania | spectrum/spikeintransylvania.zip
+SplATTR | spectrum/splattr.zip
+Squares | spectrum/squares.zip
+Star Dragon | spectrum/stardragon.zip
+stormlor | spectrum/stormlor.zip
+stormlor128 | spectrum/stormlor128.zip
+stormlord21 | spectrum/stormlord21.zip
+stormlord22 | spectrum/stormlord22.zip
+stormlord23 | spectrum/stormlord23.zip
+Street Gang Football | spectrum/streetgangfootball.zip
+ZZZ(notgame):Striker | spectrum/striker.zip
+stunrun48k | spectrum/stunrun48k.zip
+stuntcar_48 | spectrum/stuntcar_48.zip
+Subacuatic Reloaded | spectrum/subacquatic.zip
+subbueto_48 | spectrum/subbueto_48.zip
+Sun Bucket | spectrum/sunbucket.zip
+swivblk1 | spectrum/swivblk1.zip
+ZZZ(notgame):Tarzan Chuang Tian Guan | spectrum/tarzan.zip
+tcats48k | spectrum/tcats48k.zip
+Techno Alice | spectrum/technoalice.zip
+Terra Cognita - The Hollow Moon | spectrum/terracognita.zip
+tetris_48 | spectrum/tetris_48.zip
+thanatos48K | spectrum/thanatos48K.zip
+Sentinel | spectrum/thesentinel.zip
+Thunderbirds | spectrum/thundbirds1.zip
+Thunderbirds | spectrum/thundbirds2.zip
+Thunderbirds | spectrum/thundbirds3.zip
+Thunderbirds | spectrum/thundbirds4.zip
+tigeroad_48 | spectrum/tigeroad_48.zip
+titanictopo1 | spectrum/titanictopo1.zip
+titanictopo2 | spectrum/titanictopo2.zip
+tmht_48 | spectrum/tmht_48.zip
+Track and Field | spectrum/tracfiel.zip
+The Legend of Traxtor | spectrum/traxtor.zip
+The Return of Traxtor | spectrum/traxtor2.zip
+Trooper -Point 5 | spectrum/trooperpoint5.zip
+Tut-Tut | spectrum/tuttut.zip
+UFO - Enemy Unknown | spectrum/ufo.zip
+Cosme Y Los Alienigenas | spectrum/uveatac.zip
+A Very Sheepy Christmas | spectrum/verysheepyxmas.zip
+ZZZ(notgame):Viz | spectrum/viz.zip
+V | spectrum/vocean.zip
+wackdarts_48 | spectrum/wackdarts_48.zip
+wackracestd | spectrum/wackracestd.zip
+wecleman_48 | spectrum/wecleman_48.zip
+WHB | spectrum/whb.zip
+Willy The Wasp | spectrum/wwasp.zip
+Willy The Wasp 2 | spectrum/wwasp2.zip
+Xecutor - Remix | spectrum/xecutorremix.zip
+X=Y=Z | spectrum/xyz.zip
+Rays Reprisal | spectrum/yarsrevenge.zip
+yiarkufu_48 | spectrum/yiarkufu_48.zip
+Yumiko In The Haunted Mansion | spectrum/yumikohm.zip
+ZZZ(notgame):Bombman | tg16/bombman.zip
+Hong Tian Lei (a-blast) (japan) | arcade/ablast.zip
+Atlant Olimpic (Italian bootleg) | arcade/atlantol.zip
+ZZZ(notgame):Demos | arcade/badapple.zip
+ZZZ(notgame):Demos | arcade/beast.zip
+captcommr1pwx | arcade/captcommr1pwx.zip
+ZZZ(notgame):Taito Tc0030cmd | arcade/cchip.zip
+ZZZ(notgame):Demos | arcade/cndi.zip
+ZZZ(notgame):Chaos Demo | arcade/cps1demo.zip
+ZZZ(notgame):Test Tape | arcade/ctsttape.zip
+ZZZ(notgame):Deco Cassette System Multigame | arcade/decomult.zip
+dinogae | arcade/dinogae.zip
+ZZZ(notgame):pas un jeu | arcade/dmnfrntpcba.zip
+ZZZ(notgame):Demos | arcade/ducki.zip
+ZZZ(notgame):Darkwing Duck | arcade/dwi.zip
+ZZZ(notgame):Deal Or No Deal What's In Your Box Casino | arcade/dwia.zip
+ZZZ(notgame):Demos | arcade/ghostbi.zip
+grdianslbs | arcade/grdianslbs.zip
+Lovely Pop Mahjong Jangjang Shimasho 2 | arcade/janjans2.zip
+kf2k2ps2b | arcade/kf2k2ps2b.zip
+kf2k2ps2re1 | arcade/kf2k2ps2re1.zip
+kof97t2020 | arcade/kof97t2020.zip
+kof98eck20 | arcade/kof98eck20.zip
+ZZZ(notgame):Konami Test Board | arcade/kontest.zip
+kovplus2020tx | arcade/kovplus2020tx.zip
+ZZZ(notgame):Neo Black Tiger | arcade/nblktiger.zip
+ZZZ(notgame):Demos | arcade/neo2500.zip
+ZZZ(notgame):Demos | arcade/neo3ddmo.zip
+ZZZ(notgame):Demos | arcade/neocstlv.zip
+ZZZ(notgame):Demos | arcade/neodemo.zip
+ZZZ(notgame):Demos | arcade/neogalag.zip
+ZZZ(notgame):Demos | arcade/neogalaga.zip
+ZZZ(notgame):Primo Demo | arcade/neoprimo.zip
+ZZZ(notgame):Ww2 Demo - Arcade Development Project | arcade/neoww2.zip
+ZZZ(notgame):Demos | arcade/ngftdemo.zip
+oldspluso | arcade/oldspluso.zip
+Pest Place | arcade/pestplce.zip
+ZZZ(notgame):Chaos Demo | arcade/pgmdemo.zip
+ZZZ(notgame):Demos | arcade/robocopi.zip
+ZZZ(notgame):Demos | arcade/spidermi.zip
+spinlbrkjp | arcade/spinlbrkjp.zip
+ZZZ(notgame):Timesup | arcade/timesupd.zip
+ZZZ(notgame):Demos | arcade/tmnti.zip
+ZZZ(notgame):Demos | arcade/tmntia.zip
+wofjdr | arcade/wofjdr.zip
+ZZZ(notgame):Channel F | channelf/channelf.zip
+ZZZ(notgame):color organ | channelf/clrorgan.zip
+Football | channelf/football.zip
+Lights Out | channelf/lightsout.zip
+Videocart-6: Math Quiz I | channelf/mthquiz1.zip
+Videocart-7: Math Quiz II | channelf/mthquiz2.zip
+ZZZ(notgame):Channel F Multi-cart | channelf/multicrt.zip
+ZZZ(notgame):Channel F Multi-cart | channelf/multicrto.zip
+Programkassett 18: Ordtävling | channelf/ordtvlng.zip
+ZZZ(notgame):werbetextcassette | channelf/werbetxt.zip
+Caterpillar : Scheduled Oil Sampling | coleco/catsos.zip
+ZZZ(notgame):Colecovision Monitor Test | coleco/cbsmon.zip
+ZZZ(notgame):Colecovision | coleco/coleco.zip
+ZZZ(notgame):Super Controller Tester | coleco/cvjoytest.zip
+ZZZ(notgame):Final Test Cartridge | coleco/finaltst.zip
+Hyper Rally | coleco/hrally.zip
+Joust | coleco/joustsgm.zip
+ZZZ(notgame):Adam's Musicbox Demo | coleco/musicbox.zip
+ZZZ(notgame):Super Game Module | coleco/sgmtest.zip
+ZZZ(notgame):Super Controller Tester | coleco/suprtest.zip
+Alien Chase | namco/alnchase.zip
+Astro Command | namco/astrocmd.zip
+Cosmoswat | namco/cswat.zip
+Star Audition | namco/staraudi.zip
+Quiz Gekiretsu Scramble | nmk/gekiretu.zip
+Quiz DNA no Hanran | nmk/quizdna.zip
+Quiz Panicuru Fantasy | nmk/quizpani.zip
+Dream Crown | seta/dcrown.zip
+Hana Awase | seta/hanaawas.zip
+Mayjinsen 2 | seta/mayjisn2.zip
+Super Real Mahjong Part 3 | seta/srmp3.zip

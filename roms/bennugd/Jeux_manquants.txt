@@ -1,0 +1,50 @@
+﻿BENNUGD — LOGOS MANQUANTS
+Entrées : 14 | GIF créés : 2 | Entrées sans GIF : 12
+
+COLUMNS
+  ROM : COLUMNS/COLUMNS.dcb
+  Motif : Logo absent de la gamelist
+
+CONECTE4
+  ROM : CONECTE4/CONECTE4.dcb
+  Motif : Logo absent de la gamelist
+
+DRMARIO
+  ROM : DRMARIO/DRMARIO.dcb
+  Motif : Logo absent de la gamelist
+
+GALAXIAN
+  ROM : GALAXIAN/GALAXIAN.dcb
+  Motif : Logo absent de la gamelist
+
+Gauntlet
+  ROM : Gauntlet/Gauntlet.dcb
+  Motif : Logo absent de la gamelist
+
+MURO
+  ROM : MURO/MURO.dcb
+  Motif : Logo absent de la gamelist
+
+PACMAN
+  ROM : PACMAN/PACMAN.dcb
+  Motif : Logo absent de la gamelist
+
+WIZ
+  ROM : WIZ/WIZ.dcb
+  Motif : Logo absent de la gamelist
+
+battlecity
+  ROM : BattleCity/battlecity.dcb
+  Motif : Logo absent de la gamelist
+
+mapa_pantalla
+  ROM : Jec Pac/mapa_pantalla.dat
+  Motif : Logo absent de la gamelist
+
+pacman
+  ROM : PACMAN/dat/pacman.dat
+  Motif : Logo absent de la gamelist
+
+prueba
+  ROM : Jec Pac/prueba.dcb
+  Motif : Logo absent de la gamelist

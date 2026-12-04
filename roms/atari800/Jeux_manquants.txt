@@ -1,0 +1,27 @@
+﻿ATARI 8 BITS - Jeux manquants
+ROMs : 138
+GIF : 116
+Manquants : 22
+
+Animated Puzzle | Animated Puzzle (1984)(Atari)(US)(proto).zip | Logo absent
+Anteater | Ant Eater (1982)(Romox)(US).zip | Logo absent
+Anteater | Ant Eater (1982)(Romox)(US)[a].zip | Logo absent
+Attack of the Mutant Camels | Attack of the Mutant Camels (1983)(HesWare)(US).zip | Logo absent
+Blaster | Blaster (1984)(Williams)(US)(proto)[req OSb].zip | Logo absent
+Castles and Keys | Castles and Keys (1983)(Romox)(US).zip | Logo absent
+Crime Buster | Crime Buster (1988)(Atari)(US)[lightgun].zip | Logo absent
+Crossfire | Crossfire (1981)(Sierra On-Line)(US).zip | Logo absent
+Deflektor | Deflektor (1989)(Atari)(US)(proto).zip | Logo absent
+Des Chiffres Et Des Lettres | Chiffres et des Lettres , Des (1983)(Atari)(FR).zip | Logo absent
+Diamond Mine | Diamond Mine (1983)(Roklan)(US).zip | Logo absent
+Droids | Droids (1983)(TG Software)(US).zip | Logo absent
+Embargo | Embargo (1982)(Gebelli Software)(US).zip | Logo absent
+Flapper | Flapper (1983)(Romox)(US).zip | Logo absent
+Fortune Hunter | Fortune Hunter (1982)(Romox)(US).zip | Logo absent
+River Rescue | River Rescue (1983)(Thorn EMI)(GB).zip | Logo absent
+Star Raiders II | Star Raiders II (1987)(Atari)(US).zip | Logo absent
+Star Wars - The Arcade Game | Star Wars - The Arcade Game (1984)(Parker Brothers)(US).zip | Logo absent
+Survival Of The Fittest | Survival of the Fittest (1982)(IDSI)(US).zip | Logo absent
+Tower Toppler | Tower Toppler (1988)(Atari)(US).zip | Logo absent
+Video Easel | Video Easel (1979)(Atari)(US).zip | Logo absent
+ZZZ(notgame):Action! | Action! (1983)(ACS).zip | Logo absent

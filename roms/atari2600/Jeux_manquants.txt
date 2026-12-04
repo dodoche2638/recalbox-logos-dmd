@@ -1,0 +1,13 @@
+﻿ATARI 2600 - Jeux manquants
+ROMs : 473
+GIF : 465
+Manquants : 8
+
+Chase the Chuckwagon | Chase the Chuckwagon.a26 | Logo illisible ou vide: 
+Demon Attack | Demon Attack.a26 | Logo illisible ou vide: 
+Dragonfire | Dragonfire.a26 | Logo illisible ou vide: 
+Fire Fighter | Fire Fighter.a26 | Logo illisible ou vide: 
+Riddle of the Sphinx | Riddle of the Sphinx.a26 | Logo illisible ou vide: 
+Shootin' Gallery | Shootin' Gallery.a26 | Logo illisible ou vide: 
+Trick Shot | Trick Shot.a26 | Logo illisible ou vide: 
+Wing War | Wing War (Imagic) (NTSC by Thomas Jentzsch).a26 | Logo illisible ou vide: 
