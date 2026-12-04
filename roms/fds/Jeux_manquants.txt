@@ -1,0 +1,8 @@
+Aucun jeu manquant. Les 233 jeux de la gamelist ont leur logo.
+
+5 entrées classées « non-jeu » dans la gamelist, sans logo référencé :
+Kosodate Gokko (Japan) (Unl).zip
+Quick Hunter (Japan) (Unl).zip
+Quick Hunter - Parameter Disk Vol.1 (Japan) (Unl).zip
+Souseiki Fammy - ROM-QD for 256K+64K (Japan) (Unl).zip
+Tonkachi Editor (Japan) (Unl).zip
