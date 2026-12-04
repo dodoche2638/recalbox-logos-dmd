@@ -1,6 +1,6 @@
 # Logos de jeux pour Recalbox
 
-30 306 GIF de 128 × 32 pixels pour afficheur DMD répartis entre 37 systèmes. Ouvre un système pour parcourir ses logos. Les fichiers portent les noms des ROM correspondantes.
+30 669 GIF de 128 × 32 pixels pour afficheur DMD répartis entre 38 systèmes. Ouvre un système pour parcourir ses logos. Les fichiers portent les noms des ROM correspondantes.
 
 Chaque dossier contient aussi la liste des jeux sans logo dans `Jeux_manquants.txt`.
 
@@ -35,6 +35,7 @@ Chaque dossier contient aussi la liste des jeux sans logo dans `Jeux_manquants.t
 | [Exelvision EXL 100](roms/exl100/) | `exl100` | 42 |
 | [Fairchild Channel F](roms/channelf/) | `channelf` | 34 |
 | [FinalBurn Neo](roms/fbneo/) | `fbneo` | 15476 |
+| [Fujitsu FM-7](roms/fm7/) | `fm7` | 363 |
 | [Matra Hachette Alice](roms/alice/) | `alice` | 5 |
 | [Nintendo 64DD](roms/64dd/) | `64dd` | 12 |
 | [Nintendo Famicom Disk System](roms/fds/) | `fds` | 233 |

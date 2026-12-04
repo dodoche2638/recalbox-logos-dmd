@@ -1,0 +1,273 @@
+Fujitsu FM-7 — 630 entrées dans la gamelist
+363 entrées avec GIF. Les variantes et les extras sont comptés séparément.
+
+216 entrées sans logo confirmé :
+[Compilation] FM-Soft/[Compilation] FM-Soft [extras].7z
+[Compilation] FM-Soft/[Compilation] FM-Soft [FD].7z
+[Compilation] Game 1/[Compilation] Game 1 [extras].7z
+[Compilation] Game 1/[Compilation] Game 1 [FD].7z
+[Compilation] Game 02G/[Compilation] Game 02G [extras].7z
+[Compilation] Game 02G/[Compilation] Game 02G [FD].7z
+[Compilation] Game 2/[Compilation] Game 2 [extras].7z
+[Compilation] Game 2/[Compilation] Game 2 [FD].7z
+[Compilation] Game 03G/[Compilation] Game 03G [extras].7z
+[Compilation] Game 03G/[Compilation] Game 03G [FD].7z
+[Compilation] Game 3/[Compilation] Game 3 [extras].7z
+[Compilation] Game 3/[Compilation] Game 3 [FD].7z
+[Compilation] Game 04G/[Compilation] Game 04G [extras].7z
+[Compilation] Game 04G/[Compilation] Game 04G [FD].7z
+[Compilation] Game 4/[Compilation] Game 4 [extras].7z
+[Compilation] Game 4/[Compilation] Game 4 [FD].7z
+[Compilation] Game 011/[Compilation] Game 011 [extras].7z
+[Compilation] Game 011/[Compilation] Game 011 [FD].7z
+[Compilation] Game 012/[Compilation] Game 012 [extras].7z
+[Compilation] Game 012/[Compilation] Game 012 [FD].7z
+[Compilation] Game 013/[Compilation] Game 013 [extras].7z
+[Compilation] Game 013/[Compilation] Game 013 [FD].7z
+[Compilation] Game 014/[Compilation] Game 014 [extras].7z
+[Compilation] Game 014/[Compilation] Game 014 [FD].7z
+[Compilation] Game Bank/[Compilation] Game Bank [extras].7z
+[Compilation] Game Bank/[Compilation] Game Bank [FD].7z
+[Compilation] Juegos 3/[Compilation] Juegos 3 [FD].7z
+[Compilation] Juegos 5/[Compilation] Juegos 5 [FD].7z
+[Compilation] Ura DOS 00/[Compilation] Ura DOS 00 [extras].7z
+[Compilation] Ura DOS 00/[Compilation] Ura DOS 00 [FD].7z
+[Compilation] Ura DOS 01/[Compilation] Ura DOS 01 [extras].7z
+[Compilation] Ura DOS 01/[Compilation] Ura DOS 01 [FD].7z
+[Compilation] Ura DOS 21/[Compilation] Ura DOS 21 [extras].7z
+[Compilation] Ura DOS 21/[Compilation] Ura DOS 21 [FD].7z
+[Compilation] Ura DOS 22/[Compilation] Ura DOS 22 [extras].7z
+[Compilation] Ura DOS 22/[Compilation] Ura DOS 22 [FD].7z
+[Miscellaneous]/[Miscellaneous] [advertising].7z
+[Miscellaneous]/[Miscellaneous] [guide].7z
+[Miscellaneous]/[Miscellaneous] [other].7z
+[Miscellaneous]/[Miscellaneous] [technical].7z
+3D Block Kuzushi/3D Block Kuzushi [extras].7z
+Aciertan/Aciertan [extras].7z
+Aldebaran Part 1 (Hudson Soft)/Aldebaran Part 1 [BIN].7z
+Aldebaran Part 1 (Hudson Soft)/Aldebaran Part 1 [CT].7z
+Alien Field in 7/Alien Field in 7 [BIN].7z
+Alien Field in 7/Alien Field in 7 [CT].7z
+Alien Part III/Alien Part III [extras].7z
+A-Train (A Ressha de Ikou) (Artdink)/A-Train (A Ressha de Ikou) [extras].7z
+A-Train (A Ressha de Ikou) (Artdink)/A-Train (A Ressha de Ikou) [FD].7z
+Billiards (IO)/Billiards [extras].7z
+Biorritmos/Biorritmos [extras].7z
+Coron (ASCII)/Coron [BIN].7z
+Coron (ASCII)/Coron [CT].7z
+Cream Lemon - SF Choujigen Densetsu Rall (Pony Canyon)/Cream Lemon - SF Choujigen Densetsu Rall [FD].7z
+Dados/Dados [extras].7z
+Daiva (FM-7 parody)/Daiva (FM-7 parody) [FD] [req FBASIC disk].7z
+DiskFM vol. 1/DiskFM vol. 1 [FD].7z
+Do Dutchwives Dream of Electric Eel (Koei)/Do Dutchwives Dream of Electric Eel [BIN].7z
+Do Dutchwives Dream of Electric Eel (Koei)/Do Dutchwives Dream of Electric Eel [CT].7z
+Egg Bomb/Egg Bomb [BIN].7z
+Egg Bomb/Egg Bomb [CT].7z
+Emergency (IO)/Emergency [extras].7z
+F2 Grand Prix (Carry lab)/F2 Grand Prix [BIN].7z
+F2 Grand Prix (Carry lab)/F2 Grand Prix [CT].7z
+Fantam (IO)/Fantam [extras].7z
+Field Wars (Hudson Soft)/Field Wars [BIN].7z
+Field Wars (Hudson Soft)/Field Wars [CT].7z
+Flight Simulator (Carry lab)/Flight Simulator [BIN].7z
+Flight Simulator (Carry lab)/Flight Simulator [CT].7z
+FM Ongen Card Demo & Game/FM Ongen Card Demo & Game [BIN].7z
+FM Ongen Card Demo & Game/FM Ongen Card Demo & Game [CT].7z
+FM-7 Mahjong/FM-7 Mahjong [extras].7z
+Galaxy Fly/Galaxy Fly [BIN].7z
+Galaxy Fly/Galaxy Fly [CT].7z
+Gall Force (Scap Trust)/Gall Force [extras].7z
+Genmu no Shiro (Champion Soft)/Genmu no Shiro [FD].7z
+Golf-kyou (Hudson Soft)/Golf-kyou [FD].7z
+Grand Hexagon/Grand Hexagon [extras].7z
+Hanafuda-kyou (Hudson Soft)/Hanafuda-kyou [BIN].7z
+Hanafuda-kyou (Hudson Soft)/Hanafuda-kyou [CT].7z
+Horizon (Victor Musical Industries)/Horizon [FD].7z
+How Many Robot (Artdink)/How Many Robot (FM77AV) [FD].7z
+I wa Sanjutsu Nari/I wa Sanjutsu Nari [BIN].7z
+I wa Sanjutsu Nari/I wa Sanjutsu Nari [CT].7z
+In the Dream (Doujin - Team AB)/In the Dream (FM77AV) [extras].7z
+In the Dream (Doujin - Team AB)/In the Dream (FM77AV) [FD].7z
+Karakuri Ninja Yashiki (IO)/Karakuri Ninja Yashiki [extras].7z
+Karei na Kaitou (Hudson Soft)/Karei na Kaitou [BIN].7z
+Karei na Kaitou (Hudson Soft)/Karei na Kaitou [CT].7z
+Kohakuiro no Yuigon (Riverhill Soft)/Kohakuiro no Yuigon (FM77AV) [FD] [Set 1] [b].7z
+Kohakuiro no Yuigon (Riverhill Soft)/Kohakuiro no Yuigon (FM77AV) [FD].7z
+Kohakuiro no Yuigon (Riverhill Soft)/Kohakuiro no Yuigon [extras].7z
+Kokushi Musou (Pony Canyon)/Kokushi Musou [BIN].7z
+Kokushi Musou (Pony Canyon)/Kokushi Musou [CT].7z
+Kyoufu no Suiyoubi Botsu Program Shuu/Kyoufu no Suiyoubi Botsu Program Shuu [FD] [req FBASIC disk].7z
+Labyrinth/Labyrinth [extras].7z
+Labyrinth 2/Labyrinth 2 [extras].7z
+Lagrange L-2 (Vehicle Soft - Compac)/Lagrange L-2 [FD].7z
+Little Box (Doujin - Team AB)/Little Box (FM77AV) [extras].7z
+Little Box (Doujin - Team AB)/Little Box (FM77AV) [FD].7z
+Lunar City SOS/Lunar City SOS [extras].7z
+Lupin for XM7 (T. Nakayama)/Lupin for XM7 [extras].7z
+Lupin for XM7 (T. Nakayama)/Lupin for XM7 [FD] [req FBASIC disk].7z
+Lupin Sansei (CPU Software)/Lupin Sansei [BIN].7z
+Mahjong/Mahjong [extras].7z
+Mahjong Kyou Jidai Special (Micronet)/Mahjong Kyou Jidai Special (FM77AV) [FD].7z
+Mahoutsukai no Deshi (Teikoku Soft - Tsukumo)/Mahoutsukai no Deshi [extras].7z
+Mahoutsukai no Deshi (Teikoku Soft - Tsukumo)/Mahoutsukai no Deshi [FD].7z
+Mahoutsukai no Deshi II (Teikoku Soft - Tsukumo)/Mahoutsukai no Deshi II [FD].7z
+Main Royal/Main Royal [BIN].7z
+Main Royal/Main Royal [CT].7z
+Maison Ikkoku - Omoide no Photograph (Microcabin)/Maison Ikkoku - Omoide no Photograph [extras].7z
+Metal -X- (Hideyuki Yanagimoto)/Metal -X- (FM77AV) [FD].7z
+Metal -X- (Hideyuki Yanagimoto)/Metal -X- [extras].7z
+Minigo (Olivetti)/Minigo [extras].7z
+Mister Butterfly (Hudson Soft)/Mister Butterfly [BIN].7z
+Mister Butterfly (Hudson Soft)/Mister Butterfly [CT].7z
+Monthly Tape ASCII - Muscat (ASCII)/Monthly Tape ASCII - Muscat [CT].7z
+Nandemoya P-kun (M. Saitoh)/Nandemoya P-kun [extras].7z
+Newtron (Enix)/Newtron [extras].7z
+Nihonkai Kaisen (Softhouse Spacebar - Softnet)/Nihonkai Kaisen [CT].7z
+Nine Gate (Muscat Labo)/Nine Gate [extras].7z
+Ninja-kun (Dexter Software)/Ninja-kun [CT] [Set 1].7z
+Ninja-kun (Dexter Software)/Ninja-kun [CT].7z
+Nobunaga no Yabou (Koei)/Nobunaga no Yabou [BIN].7z
+Nobunaga no Yabou (Koei)/Nobunaga no Yabou [CT].7z
+Nobunaga no Yabou (Koei)/Nobunaga no Yabou [extras].7z
+Nugi.com (T. Nakayama)/Nugi.com [extras].7z
+Nugi.com (T. Nakayama)/Nugi.com [FD] [req FBASIC disk].7z
+Onryou Senki (Soft Studio Wing)/Onryou Senki [extras].7z
+Operation D (Miura)/Operation D [extras].7z
+Orbita Halley/Orbita Halley [extras].7z
+Othello (Magical Zoo)/Othello [extras].7z
+Pacris/Pacris [extras].7z
+Pacris/Pacris [FD].7z
+Planetarium II/Planetarium II [extras].7z
+Push Pull (Compac)/Push Pull [extras].7z
+Push Pull II (Compac)/Push Pull II [CT].7z
+Rukteu Dark Castle (Ankokujou) (Enix)/Rukteu Dark Castle (Ankokujou) [BIN].7z
+Rukteu Dark Castle (Ankokujou) (Enix)/Rukteu Dark Castle (Ankokujou) [CT].7z
+Safari Cross Circuit/Safari Cross Circuit [extras].7z
+Salad no Kuni no Tomato-hime (Hudson Soft)/Salad no Kuni no Tomato-hime [CT+BIN].7z
+Seles (LOGiN)/Seles (FM77AV) [FD].7z
+Sorcerian (FM-7 parody)/Sorcerian (FM-7 parody) [FD] [req FBASIC].7z
+Space Bee (Carry lab)/Space Bee [BIN].7z
+Space Bee (Carry lab)/Space Bee [CT].7z
+Space Warp (Star Pack)/Space Warp [CT].7z
+Spiral World (Ray - Mycom BASIC)/Spiral World [BIN].7z
+Spiral World (Ray - Mycom BASIC)/Spiral World [extras].7z
+Star Dash/Star Dash [extras].7z
+Star Dash II (PiO)/Star Dash II [extras].7z
+Star Fleet-B (Tecno Soft)/Star Fleet-B [extras].7z
+Stone of Deity 1&2 (Symgo Owno)/Stone of Deity 1&2 [extras].7z
+Stone of Deity 1&2 (Symgo Owno)/Stone of Deity 1&2 [FD].7z
+Super Baseball (Tinysoft)/Super Baseball [CT].7z
+Super Baseball Simulation (Pro Yakyuu Super Simulation) (JDS)/Super Baseball Simulation (Pro Yakyuu Super Simulation) [CT].7z
+Super Lonely Terminal/Super Lonely Terminal [extras].7z
+Super Lonely Terminal/Super Lonely Terminal [FD].7z
+Super Yonin Mahjong (Tsukumo)/Super Yonin Mahjong [extras].7z
+Take Out Vol. 1 (Marionet)/Take Out Vol. 1 [extras].7z
+Take Out Vol. 1 (Marionet)/Take Out Vol. 1 [FD].7z
+Take Out Vol. 2 (Marionet)/Take Out Vol. 2 [extras].7z
+Take Out Vol. 2 (Marionet)/Take Out Vol. 2 [FD].7z
+Take Out Vol. 3 (Marionet)/Take Out Vol. 3 [extras].7z
+Take Out Vol. 3 (Marionet)/Take Out Vol. 3 [FD].7z
+Take Out Vol. 4 (Marionet)/Take Out Vol. 4 [extras].7z
+Take Out Vol. 4 (Marionet)/Take Out Vol. 4 [FD].7z
+Take Out Vol. 5 (Marionet)/Take Out Vol. 5 [extras].7z
+Take Out Vol. 5 (Marionet)/Take Out Vol. 5 [FD].7z
+Take Out Vol. 6 (Marionet)/Take Out Vol. 6 [extras].7z
+Take Out Vol. 6 (Marionet)/Take Out Vol. 6 [FD].7z
+Take Out Vol. 7 (Marionet)/Take Out Vol. 7 [extras].7z
+Take Out Vol. 7 (Marionet)/Take Out Vol. 7 [FD].7z
+Tartaros (Cherry Soft - Compac)/Tartaros [extras].7z
+Temple of Selaphis/Temple of Selaphis [BIN].7z
+Temple of Selaphis/Temple of Selaphis [CT].7z
+The Akunin (Tinyan)/The Akunin [CT].7z
+The Akunin (Tinyan)/The Akunin [FD] [req FBASIC].7z
+The Akunin 2 (Tinyan)/The Akunin 2 [CT].7z
+The Akunin 2 (Tinyan)/The Akunin 2 [FD] [req FBASIC].7z
+The Akunin 3 (Tinyan)/The Akunin 3 [CT].7z
+The Akunin 3 (Tinyan)/The Akunin 3 [FD] [req FBASIC].7z
+The Castle & Castle Excellent (ASCII)/The Castle & Castle Excellent [FD].7z
+The Earth Fighter Rayieza (Chikyuu Senshi Rayieza) (Enix)/The Earth Fighter Rayieza (Chikyuu Senshi Rayieza) [BIN].7z
+The Earth Fighter Rayieza (Chikyuu Senshi Rayieza) (Enix)/The Earth Fighter Rayieza (Chikyuu Senshi Rayieza) [CT].7z
+Tokyo Nampa Street (Enix)/Tokyo Nampa Street [BIN].7z
+Tokyo Nampa Street (Enix)/Tokyo Nampa Street [CT].7z
+Toriaezu Tinyan da yo! (Tinyan)/Toriaezu Tinyan da yo! [CT].7z
+Toriaezu Tinyan da yo! (Tinyan)/Toriaezu Tinyan da yo! [FD] [req FBASIC].7z
+Torres de Hanoi/Torres de Hanoi [extras].7z
+Touch Down Fever (Winky Soft)/Touch Down Fever [BIN].7z
+Tubular Space/Tubular Space [extras].7z
+Typewriter/Typewriter [extras].7z
+Ultima IV (Pony Canyon)/Ultima IV [extras].7z
+Ultra Dice (Star Pack)/Ultra Dice [BIN].7z
+Ultra Dice (Star Pack)/Ultra Dice [CT].7z
+Ultra Yonin Mahjong (A. Taguchi - Tsukumo)/Ultra Yonin Mahjong [BIN].7z
+Ultra Yonin Mahjong (A. Taguchi - Tsukumo)/Ultra Yonin Mahjong [CT].7z
+Wall & Wall (Dasuya)/Wall & Wall [extras].7z
+Yakyuuken (Tsukumo)/Yakyuuken [BIN].7z
+Yakyuuken (Tsukumo)/Yakyuuken [CT].7z
+Yamatesen Adventure (Koei)/Yamatesen Adventure [BIN].7z
+Yamatesen Adventure (Koei)/Yamatesen Adventure [CT].7z
+Yanpara Adventure - Staff Shoumetsu no Nazo (Akira Miyoshi - LOGiN)/Yanpara Adventure - Staff Shoumetsu no Nazo [extras].7z
+Yanpara Adventure - Staff Shoumetsu no Nazo (Akira Miyoshi - LOGiN)/Yanpara Adventure - Staff Shoumetsu no Nazo [FD].7z
+Ys (Falcom)/Ys (FM7) [FD].7z
+Ys (Falcom)/Ys (FM77AV) [FD] [Set 1].7z
+Ys (Falcom)/Ys (FM77AV) [FD].7z
+Ys (Falcom)/Ys [extras].7z
+Ys II (Falcom)/Ys II (FM77AV) [extras].7z
+Ys II (Falcom)/Ys II (FM77AV) [FD].7z
+Zodiac (Riverhill Soft)/Zodiac [CT].7z
+Zodiac (Riverhill Soft)/Zodiac [extras].7z
+[Compilation] 5-in-1 Pack/[Compilation] 5-in-1 Pack [extras].7z
+[Compilation] 5-in-1 Pack/[Compilation] 5-in-1 Pack [FD].7z
+[Compilation] FM-7 Programs 03 (H2SO4)/[Compilation] FM-7 Programs 03 [FD].7z
+
+51 entrées classées non-jeu, BIOS ou utilitaire :
+[OS] F-BASIC v3.0 L10 (Fujitsu)/[OS] F-BASIC v3.0 L10 [FD].7z
+[OS] F-BASIC v3.3 L10 (Fujitsu)/[OS] F-BASIC v3.3 L10 (FM77AV) [FD].7z
+[OS] F-BASIC v3.3 L11 (Fujitsu)/[OS] F-BASIC v3.3 L11 (FM77AV) [FD].7z
+[OS] F-BASIC v3.4 L21 (Fujitsu)/[OS] F-BASIC v3.4 L21 (FM77AV40SX) [FD].7z
+[OS] OS-9 Level 1/[OS] OS-9 Level 1 [FD].7z
+[Utility] Exassave (rom dump utility)/[Utility] Exassave (rom dump utility) [FD] [req FBASIC disk].7z
+[Utility] Expert FM (M. Sun)/[Utility] Expert FM [extras].7z
+[Utility] Expert FM (M. Sun)/[Utility] Expert FM [FD].7z
+[Utility] FM Graphic Editor II (Fujitsu)/[Utility] FM Graphic Editor II (FM77AV40) [FD].7z
+[Utility] FM Sound Editor (Musical Plan)/[Utility] FM Sound Editor (FM77AV) [FD].7z
+[Utility] New VIP (dB-Soft)/[Utility] New VIP [CT].7z
+[Utility] New VIP (dB-Soft)/[Utility] New VIP [extras].7z
+[Utility] Super File Copy/[Utility] Super File Copy [extras].7z
+[Utility] Super Kanji Juushoroku (Falcom)/[Utility] Super Kanji Juushoroku [FD] [req Kanji ROM].7z
+[Utility] The File Master FM (Kyoto Media)/[Utility] The File Master FM (Hot File Express) [FD].7z
+[Utility] The File Master FM (Kyoto Media)/[Utility] The File Master FM [extras].7z
+[Utility] The File Master FM (Kyoto Media)/[Utility] The File Master FM [FD].7z
+[Utility] Zaiko Kanri (Kinki Computer Service)/[Utility] Zaiko Kanri [CT].7z
+Carta Astrologica/Carta Astrologica [extras].7z
+FM-7 Demonstration Program (Fujitsu)/FM-7 Demonstration Program [BIN].7z
+FM-7 Demonstration Program (Fujitsu)/FM-7 Demonstration Program [CT].7z
+FM-8 Program Library No. 1/FM-8 Program Library No. 1 [BIN].7z
+FM-8 Program Library No. 2/FM-8 Program Library No. 2 [CT].7z
+FM-8 Program Library No. 3/FM-8 Program Library No. 3 [BIN].7z
+FM-8 Program Library No. 3/FM-8 Program Library No. 3 [CT].7z
+FM-8 Program Library No. 4/FM-8 Program Library No. 4 [BIN].7z
+FM-8 Program Library No. 4/FM-8 Program Library No. 4 [CT].7z
+FM77AV demo (Fujitsu)/FM77AV demo [FD] [b].7z
+FM77AV demo (Fujitsu)/FM77AV demo [FD].7z
+FM77AV40SX Nyuumon Disk (Fujitsu)/FM77AV40SX Nyuumon Disk [FD].7z
+FM-NEW7 demo/FM-NEW7 demo [BIN].7z
+FM-NEW7 demo/FM-NEW7 demo [CT].7z
+MTool-09/MTool-09 [extras].7z
+Sunohe Collection (Sunohe)/Sunohe Collection [FD].7z
+Team AB Music Disk Ebifuku Zenkyoku Shuu (Doujin - Team AB)/Team AB Music Disk Ebifuku Zenkyoku Shuu (2D) [FD].7z
+Team AB Music Disk Ebifuku Zenkyoku Shuu (Doujin - Team AB)/Team AB Music Disk Ebifuku Zenkyoku Shuu (2DD) [FD].7z
+Team AB Music Disk Ebifuku Zenkyoku Shuu (Doujin - Team AB)/Team AB Music Disk Ebifuku Zenkyoku Shuu [extras].7z
+Team AB Music Disk No. 0 (Doujin - Team AB)/Team AB Music Disk No. 0 [extras].7z
+Team AB Music Disk No. 0 (Doujin - Team AB)/Team AB Music Disk No. 0 [FD].7z
+Team AB Music Disk No. 1 (Doujin - Team AB)/Team AB Music Disk No. 1 [extras].7z
+Team AB Music Disk No. 1 (Doujin - Team AB)/Team AB Music Disk No. 1 [FD].7z
+Uranai Program Collection/Uranai Program Collection [extras].7z
+Uranai Program Collection/Uranai Program Collection [FD].7z
+Video-kun (Tomohiro Hada - PiO)/Video-kun [extras].7z
+Wizplus for FM (Laver)/Wizplus for FM [FD] [req FBASIC].7z
+[BIOS] FM-8 (Fujitsu)/[BIOS] FM-8 [ROM].7z
+[BIOS] FM-77 (Fujitsu)/[BIOS] FM-77 [ROM].7z
+[BIOS] FM77AV (Fujitsu)/[BIOS] FM77AV [ROM] [Set 1].7z
+[BIOS] FM77AV (Fujitsu)/[BIOS] FM77AV [ROM].7z
+[BIOS] FM77AV40EX (Fujitsu)/[BIOS] FM77AV40EX [ROM].7z
+[BIOS] FM77AV40SX (Fujitsu)/[BIOS] FM77AV40SX [ROM].7z
