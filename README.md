@@ -1,6 +1,6 @@
 # Logos de jeux pour Recalbox
 
-31 420 GIF de 128 × 32 pixels pour afficheur DMD répartis entre 41 systèmes. Ouvre un système pour parcourir ses logos. Les fichiers portent les noms des ROM correspondantes.
+31 697 GIF de 128 × 32 pixels pour afficheur DMD répartis entre 42 systèmes. Ouvre un système pour parcourir ses logos. Les fichiers portent les noms des ROM correspondantes.
 
 Chaque dossier contient aussi la liste des jeux sans logo dans `Jeux_manquants.txt`.
 
@@ -46,6 +46,7 @@ Chaque dossier contient aussi la liste des jeux sans logo dans `Jeux_manquants.t
 | [Philips CD-I](roms/cdi/) | `cdi` | 134 |
 | [Sammy Atomiswave](roms/atomiswave/) | `atomiswave` | 28 |
 | [Sega Dreamcast](roms/dreamcast/) | `dreamcast` | 361 |
+| [Sega Game Gear](roms/gamegear/) | `gamegear` | 277 |
 | [Sony Playstation 1](roms/psx/) | `psx` | 275 |
 | [Super Cassette Vision](roms/scv/) | `scv` | 35 |
 | [VTech Creativision](roms/creativision/) | `creativision` | 16 |
