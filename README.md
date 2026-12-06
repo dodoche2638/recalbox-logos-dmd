@@ -1,6 +1,6 @@
 # Logos de jeux pour Recalbox
 
-30 738 GIF de 128 × 32 pixels pour afficheur DMD répartis entre 40 systèmes. Ouvre un système pour parcourir ses logos. Les fichiers portent les noms des ROM correspondantes.
+31 420 GIF de 128 × 32 pixels pour afficheur DMD répartis entre 41 systèmes. Ouvre un système pour parcourir ses logos. Les fichiers portent les noms des ROM correspondantes.
 
 Chaque dossier contient aussi la liste des jeux sans logo dans `Jeux_manquants.txt`.
 
@@ -41,6 +41,7 @@ Chaque dossier contient aussi la liste des jeux sans logo dans `Jeux_manquants.t
 | [Matra Hachette Alice](roms/alice/) | `alice` | 5 |
 | [Nintendo 64DD](roms/64dd/) | `64dd` | 12 |
 | [Nintendo Famicom Disk System](roms/fds/) | `fds` | 233 |
+| [Nintendo GameCube](roms/gamecube/) | `gamecube` | 682 |
 | [Panasonic 3DO](roms/3do/) | `3do` | 111 |
 | [Philips CD-I](roms/cdi/) | `cdi` | 134 |
 | [Sammy Atomiswave](roms/atomiswave/) | `atomiswave` | 28 |
