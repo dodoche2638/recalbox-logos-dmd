@@ -1,0 +1,13 @@
+Fujitsu FM Towns — 19 entrées dans la gamelist, dont 11 avec GIF.
+
+2 entrées sans logo confirmé :
+fscmarty/free software collection marty.1 (japan).chd
+fsnkit/fm towns free soft nyuumon kit (japan).chd
+
+6 entrées classées non-jeu dans le XML :
+fsc9/free software collection 9 (japan).chd
+fsc10/free software collection 10 (japan).chd
+fsc11/free software collection 11 (japan).chd
+fwc1/free ware collection 1 (japan).chd
+fwc2/free ware collection 2 (japan).chd
+fwc3/free ware collection 3 (japan).chd
