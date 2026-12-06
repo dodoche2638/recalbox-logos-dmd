@@ -1,6 +1,6 @@
 # Logos de jeux pour Recalbox
 
-30 680 GIF de 128 × 32 pixels pour afficheur DMD répartis entre 39 systèmes. Ouvre un système pour parcourir ses logos. Les fichiers portent les noms des ROM correspondantes.
+30 738 GIF de 128 × 32 pixels pour afficheur DMD répartis entre 40 systèmes. Ouvre un système pour parcourir ses logos. Les fichiers portent les noms des ROM correspondantes.
 
 Chaque dossier contient aussi la liste des jeux sans logo dans `Jeux_manquants.txt`.
 
@@ -25,6 +25,7 @@ Chaque dossier contient aussi la liste des jeux sans logo dans `Jeux_manquants.t
 | [Atari 8bits](roms/atari800/) | `atari800` | 116 |
 | [Atari ST](roms/atarist/) | `atarist` | 1799 |
 | [BennuGD](roms/bennugd/) | `bennugd` | 2 |
+| [Bit Corporation Gamate](roms/gamate/) | `gamate` | 58 |
 | [Colecovision](roms/colecovision/) | `colecovision` | 169 |
 | [Commodore 64](roms/c64/) | `c64` | 2169 |
 | [DICE](roms/dice/) | `dice` | 10 |

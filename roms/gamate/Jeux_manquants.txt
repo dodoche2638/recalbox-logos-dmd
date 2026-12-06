@@ -1,0 +1,7 @@
+Aucun jeu manquant. Les 58 ROM de jeux ont leur GIF, variantes comprises.
+
+Deux BIOS exclus :
+[BIOS] Gamate (BIT Corp.).bin
+[BIOS] Gamate (UMC).bin
+
+Boom! est inclus. Cette entrée, classée « non-jeu » dans le XML, correspond à la cartouche C1043 de Bit Corporation.
