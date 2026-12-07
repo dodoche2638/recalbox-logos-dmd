@@ -110,6 +110,7 @@ Les dossiers non traités sont préparés pour recevoir des contributions ; ils 
 | [`intellivision`](roms/intellivision/) | Mattel Intellivision | ⬜ Non traité | — | — | — |
 | [`jaguar`](roms/jaguar/) | Atari Jaguar | ⬜ Non traité | — | — | — |
 | [`jaguarcd`](roms/jaguarcd/) | Atari Jaguar CD | ⬜ Non traité | — | — | — |
+| [`lindbergh`](roms/lindbergh/) | Sega Lindbergh | ⬜ Non traité | — | — | — |
 | [`loopy`](roms/loopy/) | Casio Loopy | ⬜ Non traité | — | — | — |
 | [`lowresnx`](roms/lowresnx/) | LowRes NX | ⬜ Non traité | — | — | — |
 | [`lutro`](roms/lutro/) | Lutro | ⬜ Non traité | — | — | — |
@@ -131,6 +132,7 @@ Les dossiers non traités sont préparés pour recevoir des contributions ; ils 
 | [`multivision`](roms/multivision/) | Othello Multivision | ⬜ Non traité | — | — | — |
 | [`myvision`](roms/myvision/) | Nichibutsu My Vision | ⬜ Non traité | — | — | — |
 | [`n64`](roms/n64/) | Nintendo 64 | ⬜ Non traité | — | — | — |
+| [`namcoes3`](roms/namcoes3/) | Namco System ES3 | ⬜ Non traité | — | — | — |
 | [`namcos10`](roms/namcos10/) | Namco System 10 | ⬜ Non traité | — | — | — |
 | [`namcos11`](roms/namcos11/) | Namco System 11 | ⬜ Non traité | — | — | — |
 | [`namcos12`](roms/namcos12/) | Namco System 12 | ⬜ Non traité | — | — | — |
@@ -142,6 +144,7 @@ Les dossiers non traités sont préparés pour recevoir des contributions ; ils 
 | [`nds`](roms/nds/) | Nintendo DS | ⬜ Non traité | — | — | — |
 | [`neogeo`](roms/neogeo/) | SNK Neo Geo AES / MVS | ⬜ Non traité | — | — | — |
 | [`neogeocd`](roms/neogeocd/) | SNK Neo Geo CD | ⬜ Non traité | — | — | — |
+| [`nesica`](roms/nesica/) | Taito NESiCAxLive | ⬜ Non traité | — | — | — |
 | [`nes`](roms/nes/) | Nintendo Entertainment System | ⬜ Non traité | — | — | — |
 | [`n-gage`](roms/n-gage/) | Nokia N-Gage | ⬜ Non traité | — | — | — |
 | [`ngp`](roms/ngp/) | SNK Neo Geo Pocket | ⬜ Non traité | — | — | — |
@@ -151,6 +154,7 @@ Les dossiers non traités sont préparés pour recevoir des contributions ; ils 
 | [`oricatmos`](roms/oricatmos/) | Oric-1 / Oric Atmos | ⬜ Non traité | — | — | — |
 | [`p2000t`](roms/p2000t/) | Philips P2000T | ⬜ Non traité | — | — | — |
 | [`palm`](roms/palm/) | Palm OS | ⬜ Non traité | — | — | — |
+| [`pc6001`](roms/pc6001/) | NEC PC-6001 | ⬜ Non traité | — | — | — |
 | [`pc66`](roms/pc66/) | NEC PC-6600 | ⬜ Non traité | — | — | — |
 | [`pc88`](roms/pc88/) | NEC PC-8800 | ⬜ Non traité | — | — | — |
 | [`pc98`](roms/pc98/) | NEC PC-9800 | ⬜ Non traité | — | — | — |
@@ -162,6 +166,7 @@ Les dossiers non traités sont préparés pour recevoir des contributions ; ils 
 | [`pico8`](roms/pico8/) | PICO-8 | ⬜ Non traité | — | — | — |
 | [`pokemini`](roms/pokemini/) | Nintendo Pokémon Mini | ⬜ Non traité | — | — | — |
 | [`ports`](roms/ports/) | Ports de jeux | ⬜ Non traité | — | — | — |
+| [`ps2`](roms/ps2/) | Sony PlayStation 2 | ⬜ Non traité | — | — | — |
 | [`psp`](roms/psp/) | Sony PlayStation Portable | ⬜ Non traité | — | — | — |
 | [`psx`](roms/psx/) | Sony PlayStation | ✅ Oui | 276 | 275 | [1](roms/psx/Jeux_manquants.txt) |
 | [`pv1000`](roms/pv1000/) | Casio PV-1000 | ⬜ Non traité | — | — | — |
@@ -173,6 +178,7 @@ Les dossiers non traités sont préparés pour recevoir des contributions ; ils 
 | [`scv`](roms/scv/) | Epoch Super Cassette Vision | ✅ Oui | 35 | 35 | [0](roms/scv/Jeux_manquants.txt) |
 | [`sega32x`](roms/sega32x/) | Sega 32X | ⬜ Non traité | — | — | — |
 | [`segacd`](roms/segacd/) | Sega Mega-CD / Sega CD | ⬜ Non traité | — | — | — |
+| [`segaring`](roms/segaring/) | Sega RingEdge / RingWide | ⬜ Non traité | — | — | — |
 | [`sg1000`](roms/sg1000/) | Sega SG-1000 | ⬜ Non traité | — | — | — |
 | [`sharpmz`](roms/sharpmz/) | Sharp MZ | ⬜ Non traité | — | — | — |
 | [`snes`](roms/snes/) | Super Nintendo (SNES) | ⬜ Non traité | — | — | — |
@@ -184,6 +190,7 @@ Les dossiers non traités sont préparés pour recevoir des contributions ; ils 
 | [`superacan`](roms/superacan/) | Funtech Super A'Can | ⬜ Non traité | — | — | — |
 | [`supergrafx`](roms/supergrafx/) | NEC SuperGrafx | ⬜ Non traité | — | — | — |
 | [`supervision`](roms/supervision/) | Watara Supervision | ⬜ Non traité | — | — | — |
+| [`taitotypex`](roms/taitotypex/) | Taito Type X | ⬜ Non traité | — | — | — |
 | [`thomson`](roms/thomson/) | Thomson MO / TO | ⬜ Non traité | — | — | — |
 | [`ti994a`](roms/ti994a/) | Texas Instruments TI-99/4A | ⬜ Non traité | — | — | — |
 | [`tic80`](roms/tic80/) | TIC-80 | ⬜ Non traité | — | — | — |
@@ -203,17 +210,10 @@ Les dossiers non traités sont préparés pour recevoir des contributions ; ils 
 | [`win9x`](roms/win9x/) | Microsoft Windows 9x | ⬜ Non traité | — | — | — |
 | [`wswan`](roms/wswan/) | Bandai WonderSwan | ⬜ Non traité | — | — | — |
 | [`wswanc`](roms/wswanc/) | Bandai WonderSwan Color | ⬜ Non traité | — | — | — |
+| [`xbox`](roms/xbox/) | Microsoft Xbox | ⬜ Non traité | — | — | — |
 | [`x1`](roms/x1/) | Sharp X1 | ⬜ Non traité | — | — | — |
 | [`x68000`](roms/x68000/) | Sharp X68000 | ⬜ Non traité | — | — | — |
 | [`zmachine`](roms/zmachine/) | Z-machine (Infocom) | ⬜ Non traité | — | — | — |
 | [`zx81`](roms/zx81/) | Sinclair ZX81 | ⬜ Non traité | — | — | — |
 | [`zxspectrum`](roms/zxspectrum/) | Sinclair ZX Spectrum | ⬜ Non traité | — | — | — |
-| [`ps2`](roms/ps2/) | Sony PlayStation 2 | ⬜ Non traité | — | — | — |
-| [`xbox`](roms/xbox/) | Microsoft Xbox | ⬜ Non traité | — | — | — |
-| [`namcoes3`](roms/namcoes3/) | Namco System ES3 | ⬜ Non traité | — | — | — |
-| [`pc6001`](roms/pc6001/) | NEC PC-6001 | ⬜ Non traité | — | — | — |
-| [`nesica`](roms/nesica/) | Taito NESiCAxLive | ⬜ Non traité | — | — | — |
-| [`taitotypex`](roms/taitotypex/) | Taito Type X | ⬜ Non traité | — | — | — |
-| [`lindbergh`](roms/lindbergh/) | Sega Lindbergh | ⬜ Non traité | — | — | — |
-| [`segaring`](roms/segaring/) | Sega RingEdge / RingWide | ⬜ Non traité | — | — | — |
 | **TOTAL** | **165 systèmes** | **42 / 165** | **36251** | **31697** | **4554** |
