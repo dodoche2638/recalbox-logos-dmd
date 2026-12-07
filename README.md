@@ -47,173 +47,175 @@ Chaque vignette montre des logos de jeux du système indiqué, agrandis pour voi
 
 Références : [compatibilité officielle Recalbox](https://wiki.recalbox.com/en/hardware-compatibility/emulators-compatibility) et [identifiants officiels des thèmes](https://theme-studio.recalbox.com/doc?tout=1). Les identifiants de thème récents peuvent nécessiter une confirmation du chemin ROM et de la disponibilité selon la version. Les collections virtuelles ne sont pas ajoutées ; les ports restent regroupés sous `ports`.
 
+**Catalogues de référence : 106 / 165 systèmes renseignés.** Source : archive Libretro Database (No-Intro, Redump, TOSEC et autres bases), catalogues générés en décembre 2026. La colonne « Titres référencés » compte les noms distincts dans les DAT, y compris variantes, éditions et certains éléments non jouables ; elle ne représente pas un recensement exhaustif des jeux uniques. Amiga 600 et 1200 partagent le même catalogue non filtré. La couverture gamelist = GIF créés / entrées de la gamelist. La couverture catalogue est un ratio indicatif GIF créés / titres référencés, sans rapprochement individuel ; N.C. signifie non comparable lorsque le nombre de GIF dépasse le catalogue. Un système non traité est affiché à 0 % si un catalogue existe. Aucun total de couverture catalogue n’est calculé, car les bases peuvent se chevaucher.
+
 Les dossiers non traités sont préparés pour recevoir des contributions ; ils ne contiennent pas encore de pack validé. Un dossier traité peut encore contenir des logos manquants. Les tirets indiquent que les données ne sont pas encore renseignées. Les totaux reprennent le tableau de suivi Excel ; ils incluent les entrées non jouables (BIOS, etc.) lorsqu'elles figurent dans les listes de manquants.
 
-| Nom dans ROMs Recalbox | Nom console / système d'origine | Dossier traité | Nombre total de logos dans la gamelist | Nombre de logos créés | Nombre de logos manquants |
-|---|---|---|---:|---:|---:|
-| [`3do`](roms/3do/) | 3DO Interactive Multiplayer | ✅ Oui | 112 | 92 | [20](roms/3do/Jeux_manquants.txt) |
-| [`64dd`](roms/64dd/) | Nintendo 64DD | ✅ Oui | 13 | 12 | [1](roms/64dd/Jeux_manquants.txt) |
-| [`240ptestsuite`](roms/240ptestsuite/) | 240p Test Suite | ⬜ Non traité | — | — | — |
-| [`aleck64`](roms/aleck64/) | SETA Aleck 64 | ✅ Oui | 14 | 14 | [0](roms/aleck64/Jeux_manquants.txt) |
-| [`alice`](roms/alice/) | Matra Alice | ✅ Oui | 5 | 5 | [0](roms/alice/Jeux_manquants.txt) |
-| [`amiga600`](roms/amiga600/) | Commodore Amiga 600 | ✅ Oui | 2993 | 2983 | [10](roms/amiga600/Jeux_manquants.txt) |
-| [`amiga1200`](roms/amiga1200/) | Commodore Amiga 1200 | ✅ Oui | 324 | 314 | [10](roms/amiga1200/Jeux_manquants.txt) |
-| [`amigacd32`](roms/amigacd32/) | Commodore Amiga CD32 | ✅ Oui | 144 | 143 | [1](roms/amigacd32/Jeux_manquants.txt) |
-| [`amigacdtv`](roms/amigacdtv/) | Commodore CDTV | ✅ Oui | 67 | 25 | [42](roms/amigacdtv/Jeux_manquants.txt) |
-| [`amstradcpc`](roms/amstradcpc/) | Amstrad CPC | ✅ Oui | 132 | 132 | [0](roms/amstradcpc/Jeux_manquants.txt) |
-| [`apf`](roms/apf/) | APF MP-1000 | ✅ Oui | 12 | 5 | [7](roms/apf/Jeux_manquants.txt) |
-| [`apple2`](roms/apple2/) | Apple II | ✅ Oui | 897 | 807 | [90](roms/apple2/Jeux_manquants.txt) |
-| [`apple2gs`](roms/apple2gs/) | Apple IIGS | ⬜ Non traité | — | — | — |
-| [`arcadia2001`](roms/arcadia2001/) | Emerson Arcadia 2001 | ✅ Oui | 73 | 73 | [0](roms/arcadia2001/Jeux_manquants.txt) |
-| [`archimedes`](roms/archimedes/) | Acorn Archimedes | ✅ Oui | 139 | 130 | [9](roms/archimedes/Jeux_manquants.txt) |
-| [`arduboy`](roms/arduboy/) | Arduboy | ✅ Oui | 302 | 300 | [2](roms/arduboy/Jeux_manquants.txt) |
-| [`atari800`](roms/atari800/) | Atari 8-bit / 800 | ✅ Oui | 138 | 116 | [22](roms/atari800/Jeux_manquants.txt) |
-| [`atari2600`](roms/atari2600/) | Atari 2600 | ✅ Oui | 473 | 465 | [8](roms/atari2600/Jeux_manquants.txt) |
-| [`atari5200`](roms/atari5200/) | Atari 5200 | ✅ Oui | 127 | 115 | [12](roms/atari5200/Jeux_manquants.txt) |
-| [`atari7800`](roms/atari7800/) | Atari 7800 | ✅ Oui | 116 | 114 | [2](roms/atari7800/Jeux_manquants.txt) |
-| [`atarist`](roms/atarist/) | Atari ST | ✅ Oui | 2116 | 1799 | [317](roms/atarist/Jeux_manquants.txt) |
-| [`atomiswave`](roms/atomiswave/) | Sammy Atomiswave | ✅ Oui | 28 | 28 | [0](roms/atomiswave/Jeux_manquants.txt) |
-| [`bbcmicro`](roms/bbcmicro/) | Acorn BBC Micro | ✅ Oui | 4764 | 2639 | [2125](roms/bbcmicro/Jeux_manquants.txt) |
-| [`bennugd`](roms/bennugd/) | BennuGD | ✅ Oui | 14 | 2 | [12](roms/bennugd/Jeux_manquants.txt) |
-| [`bk`](roms/bk/) | Elektronika BK | ⬜ Non traité | — | — | — |
-| [`c64`](roms/c64/) | Commodore 64 | ✅ Oui | 2231 | 2169 | [62](roms/c64/Jeux_manquants.txt) |
-| [`cassettevision`](roms/cassettevision/) | Epoch Cassette Vision | ⬜ Non traité | — | — | — |
-| [`cdi`](roms/cdi/) | Philips CD-i | ✅ Oui | 142 | 134 | [8](roms/cdi/Jeux_manquants.txt) |
-| [`channelf`](roms/channelf/) | Fairchild Channel F | ✅ Oui | 34 | 34 | [0](roms/channelf/Jeux_manquants.txt) |
-| [`colecovision`](roms/colecovision/) | ColecoVision | ✅ Oui | 189 | 169 | [20](roms/colecovision/Jeux_manquants.txt) |
-| [`creativision`](roms/creativision/) | VTech CreatiVision | ✅ Oui | 17 | 16 | [1](roms/creativision/Jeux_manquants.txt) |
-| [`daphne`](roms/daphne/) | Arcade LaserDisc (Daphne) | ✅ Oui | 19 | 19 | [0](roms/daphne/Jeux_manquants.txt) |
-| [`dice`](roms/dice/) | Arcade à logique discrète (DICE) | ✅ Oui | 10 | 10 | [0](roms/dice/Jeux_manquants.txt) |
-| [`dos`](roms/dos/) | PC MS-DOS | ⬜ Non traité | — | — | — |
-| [`dragon`](roms/dragon/) | Dragon 32 / 64 | ✅ Oui | 536 | 293 | [243](roms/dragon/Jeux_manquants.txt) |
-| [`dreamcast`](roms/dreamcast/) | Sega Dreamcast | ✅ Oui | 361 | 361 | [0](roms/dreamcast/Jeux_manquants.txt) |
-| [`easyrpg`](roms/easyrpg/) | EasyRPG | ⬜ Non traité | — | — | — |
-| [`enterprise`](roms/enterprise/) | Enterprise 64 / 128 | ✅ Oui | 1146 | 708 | [438](roms/enterprise/Jeux_manquants.txt) |
-| [`exl100`](roms/exl100/) | Exelvision EXL 100 | ✅ Oui | 83 | 42 | [41](roms/exl100/Jeux_manquants.txt) |
-| [`fbneo`](roms/fbneo/) | FinalBurn Neo (arcade) | ✅ Oui | 16263 | 15476 | [787](roms/fbneo/Jeux_manquants.txt) |
-| [`fds`](roms/fds/) | Nintendo Famicom Disk System | ✅ Oui | 238 | 233 | [5](roms/fds/Jeux_manquants.txt) |
-| [`fm7`](roms/fm7/) | Fujitsu FM-7 | ✅ Oui | 630 | 363 | [267](roms/fm7/Jeux_manquants.txt) |
-| [`fmtowns`](roms/fmtowns/) | Fujitsu FM Towns | ✅ Oui | 19 | 11 | [8](roms/fmtowns/Jeux_manquants.txt) |
-| [`gamate`](roms/gamate/) | Bit Corporation Gamate | ✅ Oui | 60 | 58 | [2](roms/gamate/Jeux_manquants.txt) |
-| [`game.com`](roms/game.com/) | Tiger Game.com | ⬜ Non traité | — | — | — |
-| [`gamecube`](roms/gamecube/) | Nintendo GameCube | ✅ Oui | 682 | 682 | [0](roms/gamecube/Jeux_manquants.txt) |
-| [`gamegear`](roms/gamegear/) | Sega Game Gear | ✅ Oui | 277 | 277 | [0](roms/gamegear/Jeux_manquants.txt) |
-| [`gb`](roms/gb/) | Nintendo Game Boy | ⬜ Non traité | — | — | — |
-| [`gba`](roms/gba/) | Nintendo Game Boy Advance | ⬜ Non traité | — | — | — |
-| [`gbc`](roms/gbc/) | Nintendo Game Boy Color | ⬜ Non traité | — | — | — |
-| [`godot`](roms/godot/) | Godot Engine | ⬜ Non traité | — | — | — |
-| [`gp32`](roms/gp32/) | GamePark GP32 | ⬜ Non traité | — | — | — |
-| [`gw`](roms/gw/) | Nintendo Game & Watch | ⬜ Non traité | — | — | — |
-| [`gx4000`](roms/gx4000/) | Amstrad GX4000 | ⬜ Non traité | — | — | — |
-| [`hikaru`](roms/hikaru/) | Sega Hikaru | ⬜ Non traité | — | — | — |
-| [`hng64`](roms/hng64/) | SNK Hyper Neo Geo 64 | ⬜ Non traité | — | — | — |
-| [`intellivision`](roms/intellivision/) | Mattel Intellivision | ⬜ Non traité | — | — | — |
-| [`jaguar`](roms/jaguar/) | Atari Jaguar | ⬜ Non traité | — | — | — |
-| [`jaguarcd`](roms/jaguarcd/) | Atari Jaguar CD | ⬜ Non traité | — | — | — |
-| [`lindbergh`](roms/lindbergh/) | Sega Lindbergh | ⬜ Non traité | — | — | — |
-| [`loopy`](roms/loopy/) | Casio Loopy | ⬜ Non traité | — | — | — |
-| [`lowresnx`](roms/lowresnx/) | LowRes NX | ⬜ Non traité | — | — | — |
-| [`lutro`](roms/lutro/) | Lutro | ⬜ Non traité | — | — | — |
-| [`lynx`](roms/lynx/) | Atari Lynx | ⬜ Non traité | — | — | — |
-| [`macintosh`](roms/macintosh/) | Apple Macintosh | ⬜ Non traité | — | — | — |
-| [`mame`](roms/mame/) | MAME (arcade) | ⬜ Non traité | — | — | — |
-| [`marty`](roms/marty/) | Fujitsu FM Towns Marty | ⬜ Non traité | — | — | — |
-| [`mastersystem`](roms/mastersystem/) | Sega Master System | ⬜ Non traité | — | — | — |
-| [`megadrive`](roms/megadrive/) | Sega Mega Drive | ⬜ Non traité | — | — | — |
-| [`megaduck`](roms/megaduck/) | Mega Duck / Cougar Boy | ⬜ Non traité | — | — | — |
-| [`model1`](roms/model1/) | Sega Model 1 | ⬜ Non traité | — | — | — |
-| [`model2`](roms/model2/) | Sega Model 2 | ⬜ Non traité | — | — | — |
-| [`model3`](roms/model3/) | Sega Model 3 | ⬜ Non traité | — | — | — |
-| [`moonlight`](roms/moonlight/) | Moonlight Game Streaming | ⬜ Non traité | — | — | — |
-| [`msx1`](roms/msx1/) | MSX | ⬜ Non traité | — | — | — |
-| [`msx2`](roms/msx2/) | MSX2 | ⬜ Non traité | — | — | — |
-| [`msxturbor`](roms/msxturbor/) | MSX turbo R | ⬜ Non traité | — | — | — |
-| [`mugen`](roms/mugen/) | M.U.G.E.N | ⬜ Non traité | — | — | — |
-| [`multivision`](roms/multivision/) | Othello Multivision | ⬜ Non traité | — | — | — |
-| [`myvision`](roms/myvision/) | Nichibutsu My Vision | ⬜ Non traité | — | — | — |
-| [`n64`](roms/n64/) | Nintendo 64 | ⬜ Non traité | — | — | — |
-| [`namcoes3`](roms/namcoes3/) | Namco System ES3 | ⬜ Non traité | — | — | — |
-| [`namcos10`](roms/namcos10/) | Namco System 10 | ⬜ Non traité | — | — | — |
-| [`namcos11`](roms/namcos11/) | Namco System 11 | ⬜ Non traité | — | — | — |
-| [`namcos12`](roms/namcos12/) | Namco System 12 | ⬜ Non traité | — | — | — |
-| [`namcos22`](roms/namcos22/) | Namco System 22 | ⬜ Non traité | — | — | — |
-| [`namcos23`](roms/namcos23/) | Namco System 23 | ⬜ Non traité | — | — | — |
-| [`naomi`](roms/naomi/) | Sega NAOMI | ⬜ Non traité | — | — | — |
-| [`naomi2`](roms/naomi2/) | Sega NAOMI 2 | ⬜ Non traité | — | — | — |
-| [`naomigd`](roms/naomigd/) | Sega NAOMI GD-ROM | ⬜ Non traité | — | — | — |
-| [`nds`](roms/nds/) | Nintendo DS | ⬜ Non traité | — | — | — |
-| [`neogeo`](roms/neogeo/) | SNK Neo Geo AES / MVS | ⬜ Non traité | — | — | — |
-| [`neogeocd`](roms/neogeocd/) | SNK Neo Geo CD | ⬜ Non traité | — | — | — |
-| [`nesica`](roms/nesica/) | Taito NESiCAxLive | ⬜ Non traité | — | — | — |
-| [`nes`](roms/nes/) | Nintendo Entertainment System | ⬜ Non traité | — | — | — |
-| [`n-gage`](roms/n-gage/) | Nokia N-Gage | ⬜ Non traité | — | — | — |
-| [`ngp`](roms/ngp/) | SNK Neo Geo Pocket | ⬜ Non traité | — | — | — |
-| [`ngpc`](roms/ngpc/) | SNK Neo Geo Pocket Color | ⬜ Non traité | — | — | — |
-| [`o2em`](roms/o2em/) | Magnavox Odyssey² / Philips Videopac | ⬜ Non traité | — | — | — |
-| [`openbor`](roms/openbor/) | OpenBOR | ⬜ Non traité | — | — | — |
-| [`oricatmos`](roms/oricatmos/) | Oric-1 / Oric Atmos | ⬜ Non traité | — | — | — |
-| [`p2000t`](roms/p2000t/) | Philips P2000T | ⬜ Non traité | — | — | — |
-| [`palm`](roms/palm/) | Palm OS | ⬜ Non traité | — | — | — |
-| [`pc6001`](roms/pc6001/) | NEC PC-6001 | ⬜ Non traité | — | — | — |
-| [`pc66`](roms/pc66/) | NEC PC-6600 | ⬜ Non traité | — | — | — |
-| [`pc88`](roms/pc88/) | NEC PC-8800 | ⬜ Non traité | — | — | — |
-| [`pc98`](roms/pc98/) | NEC PC-9800 | ⬜ Non traité | — | — | — |
-| [`pcengine`](roms/pcengine/) | NEC PC Engine / TurboGrafx-16 | ⬜ Non traité | — | — | — |
-| [`pcenginecd`](roms/pcenginecd/) | NEC PC Engine CD-ROM² | ⬜ Non traité | — | — | — |
-| [`pcfx`](roms/pcfx/) | NEC PC-FX | ⬜ Non traité | — | — | — |
-| [`pcv2`](roms/pcv2/) | Benesse Pocket Challenge v2 | ⬜ Non traité | — | — | — |
-| [`pico`](roms/pico/) | Sega Pico | ⬜ Non traité | — | — | — |
-| [`pico8`](roms/pico8/) | PICO-8 | ⬜ Non traité | — | — | — |
-| [`pokemini`](roms/pokemini/) | Nintendo Pokémon Mini | ⬜ Non traité | — | — | — |
-| [`ports`](roms/ports/) | Ports de jeux | ⬜ Non traité | — | — | — |
-| [`ps2`](roms/ps2/) | Sony PlayStation 2 | ⬜ Non traité | — | — | — |
-| [`psp`](roms/psp/) | Sony PlayStation Portable | ⬜ Non traité | — | — | — |
-| [`psx`](roms/psx/) | Sony PlayStation | ✅ Oui | 276 | 17 | [259](roms/psx/Jeux_manquants.txt) |
-| [`pv1000`](roms/pv1000/) | Casio PV-1000 | ⬜ Non traité | — | — | — |
-| [`pyuuta`](roms/pyuuta/) | Tomy Pyūta | ⬜ Non traité | — | — | — |
-| [`samcoupe`](roms/samcoupe/) | MGT SAM Coupé | ⬜ Non traité | — | — | — |
-| [`satellaview`](roms/satellaview/) | Nintendo Satellaview | ⬜ Non traité | — | — | — |
-| [`saturn`](roms/saturn/) | Sega Saturn | ⬜ Non traité | — | — | — |
-| [`scummvm`](roms/scummvm/) | ScummVM | ⬜ Non traité | — | — | — |
-| [`scv`](roms/scv/) | Epoch Super Cassette Vision | ✅ Oui | 35 | 35 | [0](roms/scv/Jeux_manquants.txt) |
-| [`sega32x`](roms/sega32x/) | Sega 32X | ⬜ Non traité | — | — | — |
-| [`segacd`](roms/segacd/) | Sega Mega-CD / Sega CD | ⬜ Non traité | — | — | — |
-| [`segaring`](roms/segaring/) | Sega RingEdge / RingWide | ⬜ Non traité | — | — | — |
-| [`sg1000`](roms/sg1000/) | Sega SG-1000 | ⬜ Non traité | — | — | — |
-| [`sharpmz`](roms/sharpmz/) | Sharp MZ | ⬜ Non traité | — | — | — |
-| [`snes`](roms/snes/) | Super Nintendo (SNES) | ⬜ Non traité | — | — | — |
-| [`solarus`](roms/solarus/) | Solarus | ⬜ Non traité | — | — | — |
-| [`sordm5`](roms/sordm5/) | Sord M5 | ⬜ Non traité | — | — | — |
-| [`spectravideo`](roms/spectravideo/) | Spectravideo SVI | ⬜ Non traité | — | — | — |
-| [`stv`](roms/stv/) | Sega ST-V | ⬜ Non traité | — | — | — |
-| [`sufami`](roms/sufami/) | Bandai Sufami Turbo | ⬜ Non traité | — | — | — |
-| [`superacan`](roms/superacan/) | Funtech Super A'Can | ⬜ Non traité | — | — | — |
-| [`supergrafx`](roms/supergrafx/) | NEC SuperGrafx | ⬜ Non traité | — | — | — |
-| [`supervision`](roms/supervision/) | Watara Supervision | ⬜ Non traité | — | — | — |
-| [`taitotypex`](roms/taitotypex/) | Taito Type X | ⬜ Non traité | — | — | — |
-| [`thomson`](roms/thomson/) | Thomson MO / TO | ⬜ Non traité | — | — | — |
-| [`ti994a`](roms/ti994a/) | Texas Instruments TI-99/4A | ⬜ Non traité | — | — | — |
-| [`tic80`](roms/tic80/) | TIC-80 | ⬜ Non traité | — | — | — |
-| [`trs80coco`](roms/trs80coco/) | Tandy TRS-80 Color Computer | ⬜ Non traité | — | — | — |
-| [`uzebox`](roms/uzebox/) | Uzebox | ⬜ Non traité | — | — | — |
-| [`vc4000`](roms/vc4000/) | Interton VC 4000 | ⬜ Non traité | — | — | — |
-| [`vectrex`](roms/vectrex/) | GCE Vectrex | ⬜ Non traité | — | — | — |
-| [`vg5000`](roms/vg5000/) | Philips VG5000 | ⬜ Non traité | — | — | — |
-| [`vic20`](roms/vic20/) | Commodore VIC-20 | ⬜ Non traité | — | — | — |
-| [`videopacplus`](roms/videopacplus/) | Philips Videopac+ | ⬜ Non traité | — | — | — |
-| [`vircon32`](roms/vircon32/) | Vircon32 | ⬜ Non traité | — | — | — |
-| [`virtualboy`](roms/virtualboy/) | Nintendo Virtual Boy | ⬜ Non traité | — | — | — |
-| [`vpinball`](roms/vpinball/) | Visual Pinball | ⬜ Non traité | — | — | — |
-| [`vsmile`](roms/vsmile/) | VTech V.Smile | ⬜ Non traité | — | — | — |
-| [`wasm4`](roms/wasm4/) | WASM-4 | ⬜ Non traité | — | — | — |
-| [`wii`](roms/wii/) | Nintendo Wii | ⬜ Non traité | — | — | — |
-| [`win9x`](roms/win9x/) | Microsoft Windows 9x | ⬜ Non traité | — | — | — |
-| [`wswan`](roms/wswan/) | Bandai WonderSwan | ⬜ Non traité | — | — | — |
-| [`wswanc`](roms/wswanc/) | Bandai WonderSwan Color | ⬜ Non traité | — | — | — |
-| [`xbox`](roms/xbox/) | Microsoft Xbox | ⬜ Non traité | — | — | — |
-| [`x1`](roms/x1/) | Sharp X1 | ⬜ Non traité | — | — | — |
-| [`x68000`](roms/x68000/) | Sharp X68000 | ⬜ Non traité | — | — | — |
-| [`zmachine`](roms/zmachine/) | Z-machine (Infocom) | ⬜ Non traité | — | — | — |
-| [`zx81`](roms/zx81/) | Sinclair ZX81 | ⬜ Non traité | — | — | — |
-| [`zxspectrum`](roms/zxspectrum/) | Sinclair ZX Spectrum | ⬜ Non traité | — | — | — |
-| **TOTAL** | **165 systèmes** | **42 / 165** | **36251** | **31420** | **4831** |
+| Nom dans ROMs Recalbox | Nom console / système d'origine | Dossier traité | Nombre total de logos dans la gamelist | Nombre de logos créés | Nombre de logos manquants | Titres référencés (catalogue) | Couverture gamelist | Couverture catalogue (indicative) |
+|---|---|---|---:|---:|---:|---:|---:|---:|
+| [`3do`](roms/3do/) | 3DO Interactive Multiplayer | ✅ Oui | 112 | 92 | [20](roms/3do/Jeux_manquants.txt) | 606 | 82,14 % | 15,18 % |
+| [`64dd`](roms/64dd/) | Nintendo 64DD | ✅ Oui | 13 | 12 | [1](roms/64dd/Jeux_manquants.txt) | 10 | 92,31 % | N.C. |
+| [`240ptestsuite`](roms/240ptestsuite/) | 240p Test Suite | ⬜ Non traité | — | — | — | — | — | — |
+| [`aleck64`](roms/aleck64/) | SETA Aleck 64 | ✅ Oui | 14 | 14 | [0](roms/aleck64/Jeux_manquants.txt) | — | 100,00 % | — |
+| [`alice`](roms/alice/) | Matra Alice | ✅ Oui | 5 | 5 | [0](roms/alice/Jeux_manquants.txt) | — | 100,00 % | — |
+| [`amiga600`](roms/amiga600/) | Commodore Amiga 600 | ✅ Oui | 2993 | 2983 | [10](roms/amiga600/Jeux_manquants.txt) | 45580 | 99,67 % | 6,54 % |
+| [`amiga1200`](roms/amiga1200/) | Commodore Amiga 1200 | ✅ Oui | 324 | 314 | [10](roms/amiga1200/Jeux_manquants.txt) | 45580 | 96,91 % | 0,69 % |
+| [`amigacd32`](roms/amigacd32/) | Commodore Amiga CD32 | ✅ Oui | 144 | 143 | [1](roms/amigacd32/Jeux_manquants.txt) | 470 | 99,31 % | 30,43 % |
+| [`amigacdtv`](roms/amigacdtv/) | Commodore CDTV | ✅ Oui | 67 | 25 | [42](roms/amigacdtv/Jeux_manquants.txt) | 64 | 37,31 % | 39,06 % |
+| [`amstradcpc`](roms/amstradcpc/) | Amstrad CPC | ✅ Oui | 132 | 132 | [0](roms/amstradcpc/Jeux_manquants.txt) | 7189 | 100,00 % | 1,84 % |
+| [`apf`](roms/apf/) | APF MP-1000 | ✅ Oui | 12 | 5 | [7](roms/apf/Jeux_manquants.txt) | — | 41,67 % | — |
+| [`apple2`](roms/apple2/) | Apple II | ✅ Oui | 897 | 807 | [90](roms/apple2/Jeux_manquants.txt) | 8638 | 89,97 % | 9,34 % |
+| [`apple2gs`](roms/apple2gs/) | Apple IIGS | ⬜ Non traité | — | — | — | — | — | — |
+| [`arcadia2001`](roms/arcadia2001/) | Emerson Arcadia 2001 | ✅ Oui | 73 | 73 | [0](roms/arcadia2001/Jeux_manquants.txt) | 48 | 100,00 % | N.C. |
+| [`archimedes`](roms/archimedes/) | Acorn Archimedes | ✅ Oui | 139 | 130 | [9](roms/archimedes/Jeux_manquants.txt) | — | 93,53 % | — |
+| [`arduboy`](roms/arduboy/) | Arduboy | ✅ Oui | 302 | 300 | [2](roms/arduboy/Jeux_manquants.txt) | 451 | 99,34 % | 66,52 % |
+| [`atari800`](roms/atari800/) | Atari 8-bit / 800 | ✅ Oui | 138 | 116 | [22](roms/atari800/Jeux_manquants.txt) | 7175 | 84,06 % | 1,62 % |
+| [`atari2600`](roms/atari2600/) | Atari 2600 | ✅ Oui | 473 | 465 | [8](roms/atari2600/Jeux_manquants.txt) | 1684 | 98,31 % | 27,61 % |
+| [`atari5200`](roms/atari5200/) | Atari 5200 | ✅ Oui | 127 | 115 | [12](roms/atari5200/Jeux_manquants.txt) | 289 | 90,55 % | 39,79 % |
+| [`atari7800`](roms/atari7800/) | Atari 7800 | ✅ Oui | 116 | 114 | [2](roms/atari7800/Jeux_manquants.txt) | 341 | 98,28 % | 33,43 % |
+| [`atarist`](roms/atarist/) | Atari ST | ✅ Oui | 2116 | 1799 | [317](roms/atarist/Jeux_manquants.txt) | 9574 | 85,02 % | 18,79 % |
+| [`atomiswave`](roms/atomiswave/) | Sammy Atomiswave | ✅ Oui | 28 | 28 | [0](roms/atomiswave/Jeux_manquants.txt) | 28 | 100,00 % | 100,00 % |
+| [`bbcmicro`](roms/bbcmicro/) | Acorn BBC Micro | ✅ Oui | 4764 | 2639 | [2125](roms/bbcmicro/Jeux_manquants.txt) | — | 55,39 % | — |
+| [`bennugd`](roms/bennugd/) | BennuGD | ✅ Oui | 14 | 2 | [12](roms/bennugd/Jeux_manquants.txt) | — | 14,29 % | — |
+| [`bk`](roms/bk/) | Elektronika BK | ⬜ Non traité | — | — | — | — | — | — |
+| [`c64`](roms/c64/) | Commodore 64 | ✅ Oui | 2231 | 2169 | [62](roms/c64/Jeux_manquants.txt) | 3193 | 97,22 % | 67,93 % |
+| [`cassettevision`](roms/cassettevision/) | Epoch Cassette Vision | ⬜ Non traité | — | — | — | 11 | — | 0,00 % |
+| [`cdi`](roms/cdi/) | Philips CD-i | ✅ Oui | 142 | 134 | [8](roms/cdi/Jeux_manquants.txt) | 2283 | 94,37 % | 5,87 % |
+| [`channelf`](roms/channelf/) | Fairchild Channel F | ✅ Oui | 34 | 34 | [0](roms/channelf/Jeux_manquants.txt) | 32 | 100,00 % | N.C. |
+| [`colecovision`](roms/colecovision/) | ColecoVision | ✅ Oui | 189 | 169 | [20](roms/colecovision/Jeux_manquants.txt) | 178 | 89,42 % | 94,94 % |
+| [`creativision`](roms/creativision/) | VTech CreatiVision | ✅ Oui | 17 | 16 | [1](roms/creativision/Jeux_manquants.txt) | 31 | 94,12 % | 51,61 % |
+| [`daphne`](roms/daphne/) | Arcade LaserDisc (Daphne) | ✅ Oui | 19 | 19 | [0](roms/daphne/Jeux_manquants.txt) | — | 100,00 % | — |
+| [`dice`](roms/dice/) | Arcade à logique discrète (DICE) | ✅ Oui | 10 | 10 | [0](roms/dice/Jeux_manquants.txt) | 11 | 100,00 % | 90,91 % |
+| [`dos`](roms/dos/) | PC MS-DOS | ⬜ Non traité | — | — | — | 15229 | — | 0,00 % |
+| [`dragon`](roms/dragon/) | Dragon 32 / 64 | ✅ Oui | 536 | 293 | [243](roms/dragon/Jeux_manquants.txt) | — | 54,66 % | — |
+| [`dreamcast`](roms/dreamcast/) | Sega Dreamcast | ✅ Oui | 361 | 361 | [0](roms/dreamcast/Jeux_manquants.txt) | 1469 | 100,00 % | 24,57 % |
+| [`easyrpg`](roms/easyrpg/) | EasyRPG | ⬜ Non traité | — | — | — | — | — | — |
+| [`enterprise`](roms/enterprise/) | Enterprise 64 / 128 | ✅ Oui | 1146 | 708 | [438](roms/enterprise/Jeux_manquants.txt) | 1934 | 61,78 % | 36,61 % |
+| [`exl100`](roms/exl100/) | Exelvision EXL 100 | ✅ Oui | 83 | 42 | [41](roms/exl100/Jeux_manquants.txt) | — | 50,60 % | — |
+| [`fbneo`](roms/fbneo/) | FinalBurn Neo (arcade) | ✅ Oui | 16263 | 15476 | [787](roms/fbneo/Jeux_manquants.txt) | 7718 | 95,16 % | N.C. |
+| [`fds`](roms/fds/) | Nintendo Famicom Disk System | ✅ Oui | 238 | 233 | [5](roms/fds/Jeux_manquants.txt) | 435 | 97,90 % | 53,56 % |
+| [`fm7`](roms/fm7/) | Fujitsu FM-7 | ✅ Oui | 630 | 363 | [267](roms/fm7/Jeux_manquants.txt) | — | 57,62 % | — |
+| [`fmtowns`](roms/fmtowns/) | Fujitsu FM Towns | ✅ Oui | 19 | 11 | [8](roms/fmtowns/Jeux_manquants.txt) | 921 | 57,89 % | 1,19 % |
+| [`gamate`](roms/gamate/) | Bit Corporation Gamate | ✅ Oui | 60 | 58 | [2](roms/gamate/Jeux_manquants.txt) | — | 96,67 % | — |
+| [`game.com`](roms/game.com/) | Tiger Game.com | ⬜ Non traité | — | — | — | 23 | — | 0,00 % |
+| [`gamecube`](roms/gamecube/) | Nintendo GameCube | ✅ Oui | 682 | 682 | [0](roms/gamecube/Jeux_manquants.txt) | 3293 | 100,00 % | 20,71 % |
+| [`gamegear`](roms/gamegear/) | Sega Game Gear | ✅ Oui | 277 | 277 | [0](roms/gamegear/Jeux_manquants.txt) | 1128 | 100,00 % | 24,56 % |
+| [`gb`](roms/gb/) | Nintendo Game Boy | ⬜ Non traité | — | — | — | 4612 | — | 0,00 % |
+| [`gba`](roms/gba/) | Nintendo Game Boy Advance | ⬜ Non traité | — | — | — | 3701 | — | 0,00 % |
+| [`gbc`](roms/gbc/) | Nintendo Game Boy Color | ⬜ Non traité | — | — | — | 3724 | — | 0,00 % |
+| [`godot`](roms/godot/) | Godot Engine | ⬜ Non traité | — | — | — | — | — | — |
+| [`gp32`](roms/gp32/) | GamePark GP32 | ⬜ Non traité | — | — | — | 28 | — | 0,00 % |
+| [`gw`](roms/gw/) | Nintendo Game & Watch | ⬜ Non traité | — | — | — | — | — | — |
+| [`gx4000`](roms/gx4000/) | Amstrad GX4000 | ⬜ Non traité | — | — | — | 58 | — | 0,00 % |
+| [`hikaru`](roms/hikaru/) | Sega Hikaru | ⬜ Non traité | — | — | — | — | — | — |
+| [`hng64`](roms/hng64/) | SNK Hyper Neo Geo 64 | ⬜ Non traité | — | — | — | — | — | — |
+| [`intellivision`](roms/intellivision/) | Mattel Intellivision | ⬜ Non traité | — | — | — | 466 | — | 0,00 % |
+| [`jaguar`](roms/jaguar/) | Atari Jaguar | ⬜ Non traité | — | — | — | 323 | — | 0,00 % |
+| [`jaguarcd`](roms/jaguarcd/) | Atari Jaguar CD | ⬜ Non traité | — | — | — | 31 | — | 0,00 % |
+| [`lindbergh`](roms/lindbergh/) | Sega Lindbergh | ⬜ Non traité | — | — | — | — | — | — |
+| [`loopy`](roms/loopy/) | Casio Loopy | ⬜ Non traité | — | — | — | 10 | — | 0,00 % |
+| [`lowresnx`](roms/lowresnx/) | LowRes NX | ⬜ Non traité | — | — | — | 112 | — | 0,00 % |
+| [`lutro`](roms/lutro/) | Lutro | ⬜ Non traité | — | — | — | 10 | — | 0,00 % |
+| [`lynx`](roms/lynx/) | Atari Lynx | ⬜ Non traité | — | — | — | 552 | — | 0,00 % |
+| [`macintosh`](roms/macintosh/) | Apple Macintosh | ⬜ Non traité | — | — | — | — | — | — |
+| [`mame`](roms/mame/) | MAME (arcade) | ⬜ Non traité | — | — | — | 17071 | — | 0,00 % |
+| [`marty`](roms/marty/) | Fujitsu FM Towns Marty | ⬜ Non traité | — | — | — | — | — | — |
+| [`mastersystem`](roms/mastersystem/) | Sega Master System | ⬜ Non traité | — | — | — | 1817 | — | 0,00 % |
+| [`megadrive`](roms/megadrive/) | Sega Mega Drive | ⬜ Non traité | — | — | — | 7219 | — | 0,00 % |
+| [`megaduck`](roms/megaduck/) | Mega Duck / Cougar Boy | ⬜ Non traité | — | — | — | — | — | — |
+| [`model1`](roms/model1/) | Sega Model 1 | ⬜ Non traité | — | — | — | — | — | — |
+| [`model2`](roms/model2/) | Sega Model 2 | ⬜ Non traité | — | — | — | — | — | — |
+| [`model3`](roms/model3/) | Sega Model 3 | ⬜ Non traité | — | — | — | — | — | — |
+| [`moonlight`](roms/moonlight/) | Moonlight Game Streaming | ⬜ Non traité | — | — | — | — | — | — |
+| [`msx1`](roms/msx1/) | MSX | ⬜ Non traité | — | — | — | 596 | — | 0,00 % |
+| [`msx2`](roms/msx2/) | MSX2 | ⬜ Non traité | — | — | — | 158 | — | 0,00 % |
+| [`msxturbor`](roms/msxturbor/) | MSX turbo R | ⬜ Non traité | — | — | — | — | — | — |
+| [`mugen`](roms/mugen/) | M.U.G.E.N | ⬜ Non traité | — | — | — | — | — | — |
+| [`multivision`](roms/multivision/) | Othello Multivision | ⬜ Non traité | — | — | — | — | — | — |
+| [`myvision`](roms/myvision/) | Nichibutsu My Vision | ⬜ Non traité | — | — | — | — | — | — |
+| [`n64`](roms/n64/) | Nintendo 64 | ⬜ Non traité | — | — | — | 1150 | — | 0,00 % |
+| [`namcoes3`](roms/namcoes3/) | Namco System ES3 | ⬜ Non traité | — | — | — | — | — | — |
+| [`namcos10`](roms/namcos10/) | Namco System 10 | ⬜ Non traité | — | — | — | — | — | — |
+| [`namcos11`](roms/namcos11/) | Namco System 11 | ⬜ Non traité | — | — | — | — | — | — |
+| [`namcos12`](roms/namcos12/) | Namco System 12 | ⬜ Non traité | — | — | — | — | — | — |
+| [`namcos22`](roms/namcos22/) | Namco System 22 | ⬜ Non traité | — | — | — | — | — | — |
+| [`namcos23`](roms/namcos23/) | Namco System 23 | ⬜ Non traité | — | — | — | — | — | — |
+| [`naomi`](roms/naomi/) | Sega NAOMI | ⬜ Non traité | — | — | — | 52 | — | 0,00 % |
+| [`naomi2`](roms/naomi2/) | Sega NAOMI 2 | ⬜ Non traité | — | — | — | 13 | — | 0,00 % |
+| [`naomigd`](roms/naomigd/) | Sega NAOMI GD-ROM | ⬜ Non traité | — | — | — | — | — | — |
+| [`nds`](roms/nds/) | Nintendo DS | ⬜ Non traité | — | — | — | 13372 | — | 0,00 % |
+| [`neogeo`](roms/neogeo/) | SNK Neo Geo AES / MVS | ⬜ Non traité | — | — | — | 278 | — | 0,00 % |
+| [`neogeocd`](roms/neogeocd/) | SNK Neo Geo CD | ⬜ Non traité | — | — | — | 112 | — | 0,00 % |
+| [`nesica`](roms/nesica/) | Taito NESiCAxLive | ⬜ Non traité | — | — | — | — | — | — |
+| [`nes`](roms/nes/) | Nintendo Entertainment System | ⬜ Non traité | — | — | — | 16727 | — | 0,00 % |
+| [`n-gage`](roms/n-gage/) | Nokia N-Gage | ⬜ Non traité | — | — | — | — | — | — |
+| [`ngp`](roms/ngp/) | SNK Neo Geo Pocket | ⬜ Non traité | — | — | — | 9 | — | 0,00 % |
+| [`ngpc`](roms/ngpc/) | SNK Neo Geo Pocket Color | ⬜ Non traité | — | — | — | 106 | — | 0,00 % |
+| [`o2em`](roms/o2em/) | Magnavox Odyssey² / Philips Videopac | ⬜ Non traité | — | — | — | 125 | — | 0,00 % |
+| [`openbor`](roms/openbor/) | OpenBOR | ⬜ Non traité | — | — | — | — | — | — |
+| [`oricatmos`](roms/oricatmos/) | Oric-1 / Oric Atmos | ⬜ Non traité | — | — | — | — | — | — |
+| [`p2000t`](roms/p2000t/) | Philips P2000T | ⬜ Non traité | — | — | — | — | — | — |
+| [`palm`](roms/palm/) | Palm OS | ⬜ Non traité | — | — | — | 544 | — | 0,00 % |
+| [`pc6001`](roms/pc6001/) | NEC PC-6001 | ⬜ Non traité | — | — | — | — | — | — |
+| [`pc66`](roms/pc66/) | NEC PC-6600 | ⬜ Non traité | — | — | — | — | — | — |
+| [`pc88`](roms/pc88/) | NEC PC-8800 | ⬜ Non traité | — | — | — | 2774 | — | 0,00 % |
+| [`pc98`](roms/pc98/) | NEC PC-9800 | ⬜ Non traité | — | — | — | 4085 | — | 0,00 % |
+| [`pcengine`](roms/pcengine/) | NEC PC Engine / TurboGrafx-16 | ⬜ Non traité | — | — | — | 488 | — | 0,00 % |
+| [`pcenginecd`](roms/pcenginecd/) | NEC PC Engine CD-ROM² | ⬜ Non traité | — | — | — | 494 | — | 0,00 % |
+| [`pcfx`](roms/pcfx/) | NEC PC-FX | ⬜ Non traité | — | — | — | 79 | — | 0,00 % |
+| [`pcv2`](roms/pcv2/) | Benesse Pocket Challenge v2 | ⬜ Non traité | — | — | — | 75 | — | 0,00 % |
+| [`pico`](roms/pico/) | Sega Pico | ⬜ Non traité | — | — | — | 356 | — | 0,00 % |
+| [`pico8`](roms/pico8/) | PICO-8 | ⬜ Non traité | — | — | — | 882 | — | 0,00 % |
+| [`pokemini`](roms/pokemini/) | Nintendo Pokémon Mini | ⬜ Non traité | — | — | — | 42 | — | 0,00 % |
+| [`ports`](roms/ports/) | Ports de jeux | ⬜ Non traité | — | — | — | — | — | — |
+| [`ps2`](roms/ps2/) | Sony PlayStation 2 | ⬜ Non traité | — | — | — | 11110 | — | 0,00 % |
+| [`psp`](roms/psp/) | Sony PlayStation Portable | ⬜ Non traité | — | — | — | 6054 | — | 0,00 % |
+| [`psx`](roms/psx/) | Sony PlayStation | ✅ Oui | 276 | 17 | [259](roms/psx/Jeux_manquants.txt) | 10102 | 6,16 % | 0,17 % |
+| [`pv1000`](roms/pv1000/) | Casio PV-1000 | ⬜ Non traité | — | — | — | 13 | — | 0,00 % |
+| [`pyuuta`](roms/pyuuta/) | Tomy Pyūta | ⬜ Non traité | — | — | — | — | — | — |
+| [`samcoupe`](roms/samcoupe/) | MGT SAM Coupé | ⬜ Non traité | — | — | — | — | — | — |
+| [`satellaview`](roms/satellaview/) | Nintendo Satellaview | ⬜ Non traité | — | — | — | 518 | — | 0,00 % |
+| [`saturn`](roms/saturn/) | Sega Saturn | ⬜ Non traité | — | — | — | 2060 | — | 0,00 % |
+| [`scummvm`](roms/scummvm/) | ScummVM | ⬜ Non traité | — | — | — | 11710 | — | 0,00 % |
+| [`scv`](roms/scv/) | Epoch Super Cassette Vision | ✅ Oui | 35 | 35 | [0](roms/scv/Jeux_manquants.txt) | 32 | 100,00 % | N.C. |
+| [`sega32x`](roms/sega32x/) | Sega 32X | ⬜ Non traité | — | — | — | 133 | — | 0,00 % |
+| [`segacd`](roms/segacd/) | Sega Mega-CD / Sega CD | ⬜ Non traité | — | — | — | 440 | — | 0,00 % |
+| [`segaring`](roms/segaring/) | Sega RingEdge / RingWide | ⬜ Non traité | — | — | — | — | — | — |
+| [`sg1000`](roms/sg1000/) | Sega SG-1000 | ⬜ Non traité | — | — | — | 366 | — | 0,00 % |
+| [`sharpmz`](roms/sharpmz/) | Sharp MZ | ⬜ Non traité | — | — | — | — | — | — |
+| [`snes`](roms/snes/) | Super Nintendo (SNES) | ⬜ Non traité | — | — | — | 6306 | — | 0,00 % |
+| [`solarus`](roms/solarus/) | Solarus | ⬜ Non traité | — | — | — | — | — | — |
+| [`sordm5`](roms/sordm5/) | Sord M5 | ⬜ Non traité | — | — | — | — | — | — |
+| [`spectravideo`](roms/spectravideo/) | Spectravideo SVI | ⬜ Non traité | — | — | — | 218 | — | 0,00 % |
+| [`stv`](roms/stv/) | Sega ST-V | ⬜ Non traité | — | — | — | — | — | — |
+| [`sufami`](roms/sufami/) | Bandai Sufami Turbo | ⬜ Non traité | — | — | — | 13 | — | 0,00 % |
+| [`superacan`](roms/superacan/) | Funtech Super A'Can | ⬜ Non traité | — | — | — | 12 | — | 0,00 % |
+| [`supergrafx`](roms/supergrafx/) | NEC SuperGrafx | ⬜ Non traité | — | — | — | 5 | — | 0,00 % |
+| [`supervision`](roms/supervision/) | Watara Supervision | ⬜ Non traité | — | — | — | 72 | — | 0,00 % |
+| [`taitotypex`](roms/taitotypex/) | Taito Type X | ⬜ Non traité | — | — | — | — | — | — |
+| [`thomson`](roms/thomson/) | Thomson MO / TO | ⬜ Non traité | — | — | — | 597 | — | 0,00 % |
+| [`ti994a`](roms/ti994a/) | Texas Instruments TI-99/4A | ⬜ Non traité | — | — | — | — | — | — |
+| [`tic80`](roms/tic80/) | TIC-80 | ⬜ Non traité | — | — | — | 3410 | — | 0,00 % |
+| [`trs80coco`](roms/trs80coco/) | Tandy TRS-80 Color Computer | ⬜ Non traité | — | — | — | — | — | — |
+| [`uzebox`](roms/uzebox/) | Uzebox | ⬜ Non traité | — | — | — | 65 | — | 0,00 % |
+| [`vc4000`](roms/vc4000/) | Interton VC 4000 | ⬜ Non traité | — | — | — | 56 | — | 0,00 % |
+| [`vectrex`](roms/vectrex/) | GCE Vectrex | ⬜ Non traité | — | — | — | 42 | — | 0,00 % |
+| [`vg5000`](roms/vg5000/) | Philips VG5000 | ⬜ Non traité | — | — | — | — | — | — |
+| [`vic20`](roms/vic20/) | Commodore VIC-20 | ⬜ Non traité | — | — | — | 193 | — | 0,00 % |
+| [`videopacplus`](roms/videopacplus/) | Philips Videopac+ | ⬜ Non traité | — | — | — | 31 | — | 0,00 % |
+| [`vircon32`](roms/vircon32/) | Vircon32 | ⬜ Non traité | — | — | — | 55 | — | 0,00 % |
+| [`virtualboy`](roms/virtualboy/) | Nintendo Virtual Boy | ⬜ Non traité | — | — | — | 64 | — | 0,00 % |
+| [`vpinball`](roms/vpinball/) | Visual Pinball | ⬜ Non traité | — | — | — | — | — | — |
+| [`vsmile`](roms/vsmile/) | VTech V.Smile | ⬜ Non traité | — | — | — | 410 | — | 0,00 % |
+| [`wasm4`](roms/wasm4/) | WASM-4 | ⬜ Non traité | — | — | — | 151 | — | 0,00 % |
+| [`wii`](roms/wii/) | Nintendo Wii | ⬜ Non traité | — | — | — | 6559 | — | 0,00 % |
+| [`win9x`](roms/win9x/) | Microsoft Windows 9x | ⬜ Non traité | — | — | — | — | — | — |
+| [`wswan`](roms/wswan/) | Bandai WonderSwan | ⬜ Non traité | — | — | — | 218 | — | 0,00 % |
+| [`wswanc`](roms/wswanc/) | Bandai WonderSwan Color | ⬜ Non traité | — | — | — | 227 | — | 0,00 % |
+| [`xbox`](roms/xbox/) | Microsoft Xbox | ⬜ Non traité | — | — | — | 2562 | — | 0,00 % |
+| [`x1`](roms/x1/) | Sharp X1 | ⬜ Non traité | — | — | — | 218 | — | 0,00 % |
+| [`x68000`](roms/x68000/) | Sharp X68000 | ⬜ Non traité | — | — | — | 2314 | — | 0,00 % |
+| [`zmachine`](roms/zmachine/) | Z-machine (Infocom) | ⬜ Non traité | — | — | — | 140 | — | 0,00 % |
+| [`zx81`](roms/zx81/) | Sinclair ZX81 | ⬜ Non traité | — | — | — | 1216 | — | 0,00 % |
+| [`zxspectrum`](roms/zxspectrum/) | Sinclair ZX Spectrum | ⬜ Non traité | — | — | — | 49413 | — | 0,00 % |
+| **TOTAL** | **165 systèmes** | **42 / 165** | **36251** | **31420** | **4831** | — | **86,67 %** | — |
