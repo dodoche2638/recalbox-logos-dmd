@@ -1,6 +1,6 @@
 # Logos de jeux pour Recalbox
 
-31 697 GIF de 128 × 32 pixels pour afficheur DMD répartis entre 42 systèmes. Ouvre un système pour parcourir ses logos. Les fichiers portent les noms des ROM correspondantes.
+31 420 GIF de 128 × 32 pixels pour afficheur DMD répartis entre 42 systèmes. Ouvre un système pour parcourir ses logos. Les fichiers portent les noms des ROM correspondantes.
 
 Au-delà de 2 000 logos, les GIF sont rangés par initiale du nom de ROM. Les noms commençant par un chiffre sont dans `0-9`. Les lettres regroupant plus de 1 000 logos sont subdivisées selon le deuxième caractère.
 
@@ -27,7 +27,7 @@ Les CRC32 sont souhaitables mais pas obligatoires. Les contributions sont vérif
 
 ## Droits et crédits
 
-Consulter [Droits et licences](DROITS_ET_LICENCES.md) et les fichiers de provenance par système. Les droits de redistribution ne sont pas tous établis. Voir aussi [l'audit partiel Pixelcade](PIXELCADE_A_VERIFIER.csv), qui recense 277 références historiques à vérifier (3DO et PlayStation).
+Consulter [Droits et licences](DROITS_ET_LICENCES.md) et les fichiers de provenance par système. Les droits de redistribution ne sont pas tous établis. Voir aussi [l'audit partiel Pixelcade](PIXELCADE_A_VERIFIER.csv), qui recense les 277 références historiques Pixelcade retirées (3DO et PlayStation).
 
 ## Aperçu des logos de jeux
 
@@ -43,7 +43,7 @@ Chaque vignette montre des logos de jeux du système indiqué, agrandis pour voi
 
 **Avancement : 42 / 165 dossiers traités (25,45 %).**
 
-**36 251** entrées dans les gamelists traitées · **31 697** logos créés · **4 554** logos manquants.
+**36 251** entrées dans les gamelists traitées · **31 420** logos créés · **4 831** logos manquants.
 
 Références : [compatibilité officielle Recalbox](https://wiki.recalbox.com/en/hardware-compatibility/emulators-compatibility) et [identifiants officiels des thèmes](https://theme-studio.recalbox.com/doc?tout=1). Les identifiants de thème récents peuvent nécessiter une confirmation du chemin ROM et de la disponibilité selon la version. Les collections virtuelles ne sont pas ajoutées ; les ports restent regroupés sous `ports`.
 
@@ -51,7 +51,7 @@ Les dossiers non traités sont préparés pour recevoir des contributions ; ils 
 
 | Nom dans ROMs Recalbox | Nom console / système d'origine | Dossier traité | Nombre total de logos dans la gamelist | Nombre de logos créés | Nombre de logos manquants |
 |---|---|---|---:|---:|---:|
-| [`3do`](roms/3do/) | 3DO Interactive Multiplayer | ✅ Oui | 112 | 111 | [1](roms/3do/Jeux_manquants.txt) |
+| [`3do`](roms/3do/) | 3DO Interactive Multiplayer | ✅ Oui | 112 | 92 | [20](roms/3do/Jeux_manquants.txt) |
 | [`64dd`](roms/64dd/) | Nintendo 64DD | ✅ Oui | 13 | 12 | [1](roms/64dd/Jeux_manquants.txt) |
 | [`240ptestsuite`](roms/240ptestsuite/) | 240p Test Suite | ⬜ Non traité | — | — | — |
 | [`aleck64`](roms/aleck64/) | SETA Aleck 64 | ✅ Oui | 14 | 14 | [0](roms/aleck64/Jeux_manquants.txt) |
@@ -168,7 +168,7 @@ Les dossiers non traités sont préparés pour recevoir des contributions ; ils 
 | [`ports`](roms/ports/) | Ports de jeux | ⬜ Non traité | — | — | — |
 | [`ps2`](roms/ps2/) | Sony PlayStation 2 | ⬜ Non traité | — | — | — |
 | [`psp`](roms/psp/) | Sony PlayStation Portable | ⬜ Non traité | — | — | — |
-| [`psx`](roms/psx/) | Sony PlayStation | ✅ Oui | 276 | 275 | [1](roms/psx/Jeux_manquants.txt) |
+| [`psx`](roms/psx/) | Sony PlayStation | ✅ Oui | 276 | 17 | [259](roms/psx/Jeux_manquants.txt) |
 | [`pv1000`](roms/pv1000/) | Casio PV-1000 | ⬜ Non traité | — | — | — |
 | [`pyuuta`](roms/pyuuta/) | Tomy Pyūta | ⬜ Non traité | — | — | — |
 | [`samcoupe`](roms/samcoupe/) | MGT SAM Coupé | ⬜ Non traité | — | — | — |
@@ -216,4 +216,4 @@ Les dossiers non traités sont préparés pour recevoir des contributions ; ils 
 | [`zmachine`](roms/zmachine/) | Z-machine (Infocom) | ⬜ Non traité | — | — | — |
 | [`zx81`](roms/zx81/) | Sinclair ZX81 | ⬜ Non traité | — | — | — |
 | [`zxspectrum`](roms/zxspectrum/) | Sinclair ZX Spectrum | ⬜ Non traité | — | — | — |
-| **TOTAL** | **165 systèmes** | **42 / 165** | **36251** | **31697** | **4554** |
+| **TOTAL** | **165 systèmes** | **42 / 165** | **36251** | **31420** | **4831** |

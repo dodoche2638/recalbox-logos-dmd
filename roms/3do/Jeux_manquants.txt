@@ -1,4 +1,23 @@
-Aucun jeu manquant dans la gamelist fournie.
-
 Entrées classées « pas un jeu » dans la gamelist et sans logo :
 3DO Interactive Cover Disc One (Europe).cue
+
+Logos retirés (Pixelcade) — à remplacer :
+Alone in the Dark (Europe) (En,Fr).cue
+BattleSport (Europe).cue
+BladeForce (Europe).cue
+D (Europe) (Disc 1).cue
+D (Europe) (Disc 2).cue
+FIFA International Soccer (Europe).cue
+Gex (Europe).cue
+Killing Time (Europe).cue
+3dojap/Lemmings (Japan).cue
+Return Fire (Europe).cue
+3dojap/Return Fire (Japan) (En,Ja,Fr,De,Es,It,Pt,Ko,Ru,Ar).cue
+Road Rash (Europe).cue
+Samurai Shodown (Europe).cue
+Space Hulk - Vengeance of the Blood Angels (Europe).cue
+Super Street Fighter II Turbo (Europe).cue
+3dojap/Sword & Sorcery (Japan).cue
+Syndicate (Europe).cue
+Theme Park (Europe).cue
+Total Eclipse (Europe).cue

@@ -1,4 +1,262 @@
-Aucun jeu manquant dans la gamelist fournie.
-
 Entrées classées « pas un jeu » dans la gamelist et sans logo :
 pr-rollc.bin
+
+Logos retirés (Pixelcade) — à remplacer :
+007 - The World Is Not Enough (USA).bin
+007-Demain Ne Meurt Jamais-PSX-PAL-FR.bin
+Ace Combat 2 (USA).bin
+Ace Combat 3 - Electrosphere (USA) [SLUS-00972].bin
+Actua Ice Hockey 2-PSX-PAL.img
+Actua Tennis-PSX-PAL.img
+Aladdin-La Revanche de Nasira-PSX-PAL-FR.bin
+Alien Resurrection-PSX-PAL.bin
+Alien Trilogy-PSX-PAL.bin
+Alone in the Dark-The New Nightmare-PSX-PAL-FR-CD1.bin
+Alone in the Dark-The New Nightmare-PSX-PAL-FR-CD2.bin
+Alundra 2 - Une Legende est nee .bin
+Andretti Racing (Europe) (Track 1).bin
+Andretti Racing (Europe) (Track 2).bin
+Andretti Racing (Europe) (Track 3).bin
+Andretti Racing (Europe) (Track 4).bin
+Andretti Racing (Europe) (Track 5).bin
+Andretti Racing (Europe) (Track 6).bin
+Ape Escape (USA).bin
+Arc the Lad Collection - Arc the Lad (USA).bin
+Armored Core (Europe) (En,Fr,De,Es,It).bin
+Azur Dreams.bin
+Battle Arena Toshinden 4 (Europe).bin
+Battle Arena Toshinden-PSX-PAL.img
+Blood Lines-PSX-PAL.img
+Bloody Roar (USA) [SCUS-94199].bin
+Bomberman Fantasy Race (USA) [SLUS-00823].bin
+Bomberman Party Edition (USA) [SLUS-01189].bin
+Bomberman World-PSX-PAL.bin
+Bomberman-PSX-PAL.bin
+Breath of Fire III-PSX-PAL-FR.bin
+Breath of Fire IV-PSX-PAL.bin
+Bugs Bunny & Taz-La Spirale Du Temps-PSX-PAL.img
+Bugs Bunny-Voyage à travers le temps-PSX-PAL.bin
+Burning Road-PSX-PAL.bin
+Bushido Blade (USA).bin
+Bushido Blade 2 (USA).bin
+Bust a Move 3DX-PSX-PAL.bin
+Bust-A-Move 2 - Arcade Edition-PSX-PAL.img
+Bust-A-Move 4-PSX-PAL.bin
+Buzz l Eclair-PSX-PAL.bin
+C - The Contra Adventure (USA) [SLUS-00499].bin
+CAPCOM_VS_SNK_PRO.img
+CMX.bin
+CONSTRUCTOR.img
+CTR - Crash Team Racing (USA).bin
+Cardinal Syn.bin
+Carmageddon_(PAL)_[SLES-01960].iso
+Castlevania Chronicles (USA) [SLUS-01384].bin
+Castlevania-Symphony of the night-PSX-PAL.bin
+Chrono Cross (USA) (Disc 1).bin
+Chrono Cross (USA) (Disc 2).bin
+Clock Tower - The First Fear (Japan) (Track 2).bin
+Clock Tower - The First Fear (Japan).bin
+Colin McRae Rally 2.bin
+Colin_McRae_Rally_(PAL)_[SLES-00477].iso
+Colony Wars F cd1.bin
+Colony Wars F cd2.bin
+Command & Conquer  Alerte Rouge-PSX-PAL-FR-CD1.bin
+Command & Conquer  Alerte Rouge-PSX-PAL-FR-CD2.bin
+Cool Boarders 3 (USA).bin
+Cool Boarders 4 (USA).bin
+Coupe du Monde 98 (France).bin
+Crash Bandicoot 2 Cortex Strikes Back-PSX-PAL.bin
+Crash Bandicoot 3-Warped-PSX-PAL.bin
+Crash Bandicoot-PSX-PAL.bin
+Crash Bash.bin
+Croc - Legend of the Gobbos (USA).bin
+Croc 2 (USA) [SLUS-00634].bin
+DRIVER2cd1.iso
+DRIVER2cd2.iso
+Darkstalkers 3 (USA).bin
+Dave Mirra Freestyle BMX.bin
+Dead or Alive .bin
+Defcon 5 E.bin
+Descent II (Europe).bin
+Destruction Derby.bin
+Destruction_Derby_Raw_PAL.bin
+Diablo (USA) (En,Fr,De,Sv).bin
+Die Hard Trilogy 2 - Viva Las Vegas (USA).bin
+Die Hard Trilogy-PSX-PAL.bin
+Dino Crisis.iso
+Disruptor (USA).bin
+Doom-PSX-PAL.bin
+DragonBall Z - Ultimate Battle 22 (USA).bin
+Driver (France).bin
+Duke Nukem (Europe) (Track 3).bin
+Duke Nukem (Europe) (Track 4).bin
+Duke Nukem Time to Kill.iso
+Einhander-PSX-NTSC-US.img
+Evil Zone - PSX - NTSC US.bin
+F1_97.img
+FORSAKEN.bin
+Fear Effect-PSX-PAL-FR-CD1.bin
+Fear Effect-PSX-PAL-FR-CD2.bin
+Fear Effect-PSX-PAL-FR-CD3.bin
+Fear Effect-PSX-PAL-FR-CD4.bin
+Fear Effect-Retro Helix-PSX-PAL-CD1.bin
+Fear Effect-Retro Helix-PSX-PAL-CD2.bin
+Fear Effect-Retro Helix-PSX-PAL-CD3.bin
+Fear Effect-Retro Helix-PSX-PAL-CD4.bin
+Fifa 98.iso
+Fighting Force 2-PSX-PAL.bin
+Fighting Force-PSX-PAL.bin
+Formula One 2001 (Europe) (Fr,De).bin
+G. Darius (Europe) (Track 1).bin
+G. Darius (Europe) (Track 2).bin
+GTA.bin
+Galaxian3 (E).bin
+Gekioh - Shooting King (Europe).bin
+Ghost In The Shell [F] [SCES-01074].bin
+Gran Turismo 2-PSX-PAL-CD1.bin
+Gran Turismo 2-PSX-PAL.bin
+Gran Turismo-PSX-PAL.bin
+Grand_Theft_Auto_2_(PAL)_[SLES-01404].iso
+Grandia CD1.bin
+Grandia CD2.bin
+HOD_CD1.bin
+HOD_CD2.bin
+Herc's Adventures (France).bin
+Hydro Thunder (Europe) (En,Fr).bin
+Jade Cocoon - La Legende de Tamamayu.bin
+Jonah Lomu Rugby (F).bin
+Kingsley's Adventure (E) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi).bin
+Klonoa - Door to Phantomile (France).bin
+Legacy of Kain - Soul Reaver (France).bin
+Legend of Foresia  La Contrée Interdite [F] [SLES-01273].img
+Legend of Legaia.bin
+Legend of Mana (FR).bin
+MDK.img
+MOTO_RACER_2.img
+Madden NFL 99 (Europe).bin
+Medal of Honor (France).bin
+Medievil 2-PSX-PAL-(ParadoxPatch).bin
+Medievil-PSX-PAL-FR.bin
+Mega Man 8-PSX-NTSC.bin
+Mega Man X5-PSX-NTSC.bin
+Mega Man X6-PSX-NTSC.bin
+Megaman X3-PSX-NTSC-US.bin
+Megaman X4-PSX-PAL.bin
+Metal Gear Solid-PSX-PAL-FR-CD1.bin
+Metal Gear Solid-PSX-PAL-FR-CD2.bin
+Micro Machine V3.BIN
+Micro Machines V3.iso
+Micro_Maniacs_PAL.bin
+Misadventures of Tron Bonne, The (U).bin
+Moto Racer-PSX-PAL.bin
+Myst (E) [SLES-00218].bin
+NASCAR Rumble (USA).bin
+NASCAR Thunder 2004 (USA).bin
+NBA Jam Extreme (E).bin
+NBA Live 97 (USA).bin
+Needfs3.bin
+ONE.bin
+Oddworld-L'exode d'abe-PSX-PAL-FR-CD2.bin
+Oddworld_L_Odysee_D_Abe_Pal.bin
+Odworld l' Exode d' Abe FR CD1.iso
+OmegaBoost.img
+Pandemonium 2-PSX-PAL.bin
+Pandemonium-PSX-PAL.bin
+Parasite Eve 2-PSX-PAL-FR-CD1-(hYdRoGeN Patch).bin
+Parasite Eve 2-PSX-PAL-FR-CD2-(hYdRoGeN Patch).bin
+Pocket Fighter-PSX-PAL.bin
+Quake II (E).bin
+R-Type Delta-PSX-PAL.bin
+RC Revenge (E) (En,Fr,De,Es).bin
+Raiden Project-PSX-PAL.bin
+Rayman-PSX-PAL.bin
+Rayman_2_Pal.bin
+Re-Volt (E) (En,Fr,De,Es,It).bin
+Ready 2 Rumble Boxing - Round 2-PSX-PAL.bin
+Real Bout Fatal Fury-PSX-PAL.bin
+Resident Evil Director Cut.img
+Resident Evil-PSX-PAL-FR.bin
+Resident_evil_3_Pal.bin
+Ridge Racer IV pal psx.bin
+Ridge Racer Revolution-PSX-PAL.img
+Ridge Racer.img
+Rival Schools-Arcade Disc-PSX-PAL.bin
+Rival Schools-Evolution Disc-PSX-PAL.bin
+Road Rash-Jailbreak-PSX-PAL.bin
+Rollcage Stage 2-PSX-PAL.bin
+SaGa Frontier 2.bin
+Sheep_Dog_'N'_Wolf_PAL.bin
+Silent Hill.bin
+Skullmonkeys (France).bin
+Sonic Wings Special (Europe).bin
+Soul_Blade_pal.bin
+Soviet_Strike_Pal.bin
+Spyro The Dragon - Year Of The Dragon-PSX-PAL.bin
+Spyro The Dragon-PSX-PAL.bin
+Spyro_2_Pal.bin
+Star_Wars_Dark_Forces_PAL.bin
+Street Fighter Alpha 3-PSX-PAL.bin
+Suikoden II-PSX-PAL-FR.bin
+Suikoden.bin
+SynphonFilter_3_Pal.bin
+Syphon_Filter_2_CD1_Pal.bin
+Syphon_Filter_2_CD2.bin
+Syphon_Filter_Pal.bin
+Team Buddies-PSX-PAL.bin
+Tekken_2_Pal.bin
+Tekken_3_Pal.bin
+Tempest X3 (Europe).bin
+Tenchu_Pal.bin
+The Adventures Of Alundra-PSX-PAL-FR.bin
+The Contra Adventure.PBP
+The_Legend_Of_Dragoon_Pal_CD2.bin
+The_Legend_Of_Dragoon_Pal_CD3.bin
+The_Legend_Of_Dragoon_Pal_CD4.bin
+The_Legend_of_Dragoon_Pal_CD1.bin
+Thrasher_Presents_Skate_And_Destroy_PAL.bin
+Threads of Fate.bin
+Thrill Kill.bin
+Tombi! 2-PSX-PAL-FR-(HSpatch).bin
+Tombi.img
+Tony Hawk's Pro Skater 3 (France).bin
+Tony Hawk's Pro Skater 4 (France).bin
+VRALLY.img
+Vagrant Story (France).bin
+Warcraft II [PAL] [SLES-00878] [SLES00878].img
+Wild 9 (E) (En,Fr,De,Es,It).bin
+Wipe Out 3 special Edition (pal).iso
+Wipeout 3.bin
+Worms Armageddon [NTSC-U] [SLUS-00888].img
+Worms World Party [NTSC-U] [SLUS-01448].bin
+Worms [NTSC-U] [SLUS-00336].img
+X-Com - Enemy Unknown (E) (En,Fr,De,Es,It).bin
+X-Com - Terror from the Deep (E) (En,Fr,De,Es,It).bin
+X-Men vs Street Fighter.bin
+Xenogears CD1.bin
+Xenogears CD2.bin
+[PS1] [E-F-G-I-S-Sw] NoFear Downhill Mountain Biking [SLES-00849].bin
+[PS1] [E] Dynasty Warriors [SLES-00885].bin
+[PS1] [E] International Track & Field 2 [SLES-02448].bin
+[PS1] [E][F][G][I][S] Destruction Derby 2 [SLES-00299].bin
+[PS1] [F] Command & Conquer - Retaliation (Alerte Rouge - Mission Tesla) [Allies Disc] [SLES-01344].img
+[PS1] [F] Command & Conquer [GDI Disc] [SLES-00531].img
+[PS1] [F] Command & Conquer [NOD Disc] [SLES-10531].img
+[PS1] [F] Vigilante 8 [SLES-01213].bin
+[PS1] [M5] Fade to Black [SLES-00209].bin
+[PS1] [PAL] Ready 2 Rumble [SLES-02333].bin
+[PS1] [Unk] Grind Session [SCES-02885].bin
+[PS1] [Unk] Marvel vs. Capcom - Clash of the Super Heroes [SLES-02305].bin
+[PS1] [Unk] Motocross Mania 2 [SLES-04098].bin
+[PS1] [Unk] Strider [SLES-12867].bin
+[PSX] Command & conquer-Alerte rouge-Mission Tesla [CD2] [FR].img
+cochons.bin
+dino crisis 2 fr.bin
+gauntlet.img
+gtalondon.bin
+pes2 pal .bin
+sledstorm.bin
+smackdown 2.img
+tarzan.bin
+tenchu 2.ISO
+time crisis project titan.img
+wild_arms.img
