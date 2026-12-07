@@ -1,7 +1,11 @@
 # Sources des logos — aleck64
 
-La provenance originale des visuels de ce pack historique n'a pas été documentée individuellement dans le dépôt. Aucune source ni licence n'est attribuée sans preuve.
+Provenance reconstituée à partir du fichier historique [Correspondances.csv](Correspondances.csv), associé aux GIF par leur nom exact. Les références d'origine sont conservées dans [Provenance_logos.csv](Provenance_logos.csv). Les chemins Wheels désignent les visuels fournis, identifiés par l'utilisateur comme provenant de ScreenScraper. Les URLs historiques n'ont pas toutes été revérifiées en ligne.
 
-Consulter `Provenance_logos.csv` pour l'inventaire des GIF et compléter les sources vérifiées au fur et à mesure. Le nom de ROM est indicatif, dérivé du nom du GIF sans extension.
+| Provenance | GIF |
+|---|---:|
+| Arcade Italia | 8 |
+| Libretro Thumbnails | 4 |
+| Non vérifiée | 2 |
 
-Les marques et visuels restent la propriété de leurs ayants droit. Ce fichier ne constitue pas une autorisation de redistribution.
+Licences individuelles non vérifiées. Les marques et visuels appartiennent à leurs ayants droit.
