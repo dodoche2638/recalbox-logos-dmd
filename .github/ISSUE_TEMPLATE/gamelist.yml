@@ -1,0 +1,67 @@
+name: "📂 Partager ma gamelist Recalbox"
+description: "Envoyer sa liste de jeux pour contribuer aux packs de logos DMD."
+title: "[GAMELIST] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tu souhaites partager ta collection de jeux pour aider à compléter les packs de logos DMD 128 × 32 ? Merci pour ta contribution !
+        Envoie une gamelist par système. Les fichiers seront contrôlés avant intégration.
+        Les issues sont publiques : ne joins aucune ROM, BIOS, donnée personnelle ni identifiant.
+  - type: input
+    id: systeme
+    attributes:
+      label: Système Recalbox
+      description: Nom exact du dossier dans share/roms.
+      placeholder: "Ex. psx, atarist, megadrive, snes"
+    validations:
+      required: true
+  - type: textarea
+    id: gamelist
+    attributes:
+      label: Partage de ta gamelist
+      description: |
+        Compresse ton fichier gamelist.xml dans un ZIP et glisse-le dans cette zone, ou colle un lien de téléchargement accessible.
+        Garde le XML original avec les noms de fichiers ROM (path), titres (name), CRC32 (hash) et chemins des logos (logo) lorsqu'ils sont disponibles.
+        Le fichier se trouve généralement dans share/roms/nom_du_systeme/gamelist.xml.
+      placeholder: "Dépose ton gamelist.zip ici..."
+    validations:
+      required: true
+  - type: dropdown
+    id: crc
+    attributes:
+      label: Ta gamelist contient-elle des CRC32 ?
+      description: "Les CRC32 sont généralement renseignés dans les balises hash. Si tu ne sais pas, ce n'est pas bloquant."
+      options:
+        - Je ne sais pas
+        - Oui, pour toutes les ROM
+        - Oui, pour certaines ROM
+        - Non
+    validations:
+      required: true
+  - type: textarea
+    id: wheels
+    attributes:
+      label: Partage des logos Wheels (facultatif)
+      description: |
+        Si tu disposes de logos que tu es autorisé à partager, compresse le dossier media/wheels en ZIP et joins-le ici, ou indique un lien accessible.
+        Conserve les noms originaux des images pour faciliter les correspondances.
+        Indique leur provenance, la licence ou l'autorisation connue. En cas de doute sur les droits de partage, envoie seulement la gamelist.
+      placeholder: "Archive ou lien, provenance et droits..."
+  - type: input
+    id: version
+    attributes:
+      label: Version de Recalbox (facultatif)
+      placeholder: "Ex. Recalbox 10"
+  - type: textarea
+    id: remarques
+    attributes:
+      label: Remarques (facultatif)
+      description: "Nombre de jeux, régions, système déjà présent ou à ajouter, etc."
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: "Je partage uniquement une liste de jeux et, éventuellement, des logos dont le partage est autorisé. Je ne joins aucune ROM, BIOS ou donnée personnelle."
+          required: true
