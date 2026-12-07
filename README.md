@@ -27,7 +27,7 @@ Les CRC32 sont souhaitables mais pas obligatoires. Les contributions sont vérif
 
 ## Droits et crédits
 
-Consulter [Droits et licences](DROITS_ET_LICENCES.md) et les fichiers de provenance par système. Les droits de redistribution ne sont pas tous établis. Voir aussi [l'audit partiel Pixelcade](PIXELCADE_A_VERIFIER.csv), qui recense les 277 références historiques Pixelcade retirées (3DO et PlayStation).
+Consulter [Droits et licences](DROITS_ET_LICENCES.md) et les fichiers de provenance par système. Les droits de redistribution ne sont pas tous établis.
 
 ## Aperçu des logos de jeux
 
