@@ -8,6 +8,10 @@ Chaque dossier système contient aussi la liste des jeux sans logo dans `Jeux_ma
 
 [Télécharger le pack complet](https://github.com/dodoche2638/recalbox-logos-dmd/archive/refs/heads/main.zip)
 
+## Droits et crédits
+
+Consulter [Droits et licences](DROITS_ET_LICENCES.md) et les fichiers de provenance par système. Les droits de redistribution ne sont pas tous établis. Voir aussi [l'audit partiel Pixelcade](PIXELCADE_A_VERIFIER.csv), qui recense 277 références historiques à vérifier (3DO et PlayStation).
+
 ## Aperçu des logos de jeux
 
 Chaque vignette montre des logos de jeux du système indiqué, agrandis pour voir leur rendu sur un afficheur DMD. Chaque GIF d’origine mesure **128 × 32 pixels**. Clique sur un aperçu pour ouvrir la collection correspondante.
