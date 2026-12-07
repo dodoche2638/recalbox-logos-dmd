@@ -41,9 +41,11 @@ Chaque vignette montre des logos de jeux du système indiqué, agrandis pour voi
 
 ## Tous les systèmes
 
-**Avancement : 42 / 157 dossiers traités (26,75 %).**
+**Avancement : 42 / 165 dossiers traités (25,45 %).**
 
 **36 251** entrées dans les gamelists traitées · **31 697** logos créés · **4 554** logos manquants.
+
+Références : [compatibilité officielle Recalbox](https://wiki.recalbox.com/en/hardware-compatibility/emulators-compatibility) et [identifiants officiels des thèmes](https://theme-studio.recalbox.com/doc?tout=1). Les identifiants de thème récents peuvent nécessiter une confirmation du chemin ROM et de la disponibilité selon la version. Les collections virtuelles ne sont pas ajoutées ; les ports restent regroupés sous `ports`.
 
 Les dossiers non traités sont préparés pour recevoir des contributions ; ils ne contiennent pas encore de pack validé. Un dossier traité peut encore contenir des logos manquants. Les tirets indiquent que les données ne sont pas encore renseignées. Les totaux reprennent le tableau de suivi Excel ; ils incluent les entrées non jouables (BIOS, etc.) lorsqu'elles figurent dans les listes de manquants.
 
@@ -206,4 +208,12 @@ Les dossiers non traités sont préparés pour recevoir des contributions ; ils 
 | [`zmachine`](roms/zmachine/) | Z-machine (Infocom) | ⬜ Non traité | — | — | — |
 | [`zx81`](roms/zx81/) | Sinclair ZX81 | ⬜ Non traité | — | — | — |
 | [`zxspectrum`](roms/zxspectrum/) | Sinclair ZX Spectrum | ⬜ Non traité | — | — | — |
-| **TOTAL** | **157 systèmes** | **42 / 157** | **36251** | **31697** | **4554** |
+| [`ps2`](roms/ps2/) | Sony PlayStation 2 | ⬜ Non traité | — | — | — |
+| [`xbox`](roms/xbox/) | Microsoft Xbox | ⬜ Non traité | — | — | — |
+| [`namcoes3`](roms/namcoes3/) | Namco System ES3 | ⬜ Non traité | — | — | — |
+| [`pc6001`](roms/pc6001/) | NEC PC-6001 | ⬜ Non traité | — | — | — |
+| [`nesica`](roms/nesica/) | Taito NESiCAxLive | ⬜ Non traité | — | — | — |
+| [`taitotypex`](roms/taitotypex/) | Taito Type X | ⬜ Non traité | — | — | — |
+| [`lindbergh`](roms/lindbergh/) | Sega Lindbergh | ⬜ Non traité | — | — | — |
+| [`segaring`](roms/segaring/) | Sega RingEdge / RingWide | ⬜ Non traité | — | — | — |
+| **TOTAL** | **165 systèmes** | **42 / 165** | **36251** | **31697** | **4554** |
