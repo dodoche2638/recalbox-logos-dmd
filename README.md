@@ -2,9 +2,23 @@
 
 31 697 GIF de 128 × 32 pixels pour afficheur DMD répartis entre 42 systèmes. Ouvre un système pour parcourir ses logos. Les fichiers portent les noms des ROM correspondantes.
 
-Chaque dossier contient aussi la liste des jeux sans logo dans `Jeux_manquants.txt`.
+Au-delà de 2 000 logos, les GIF sont rangés par initiale du nom de ROM. Les noms commençant par un chiffre sont dans `0-9`. Les lettres regroupant plus de 1 000 logos sont subdivisées selon le deuxième caractère.
+
+Chaque dossier système contient aussi la liste des jeux sans logo dans `Jeux_manquants.txt`.
 
 [Télécharger le pack complet](https://github.com/dodoche2638/recalbox-logos-dmd/archive/refs/heads/main.zip)
+
+## Aperçu des logos de jeux
+
+Chaque vignette montre des logos de jeux du système indiqué, agrandis pour voir leur rendu sur un afficheur DMD. Chaque GIF d’origine mesure **128 × 32 pixels**. Clique sur un aperçu pour ouvrir la collection correspondante.
+
+| [FinalBurn Neo](roms/fbneo/) | [Commodore 64](roms/c64/) |
+|---|---|
+| [![Logos de jeux FinalBurn Neo](roms/fbneo/apercu.png)](roms/fbneo/) | [![Logos de jeux Commodore 64](roms/c64/apercu.png)](roms/c64/) |
+| **[Sega Game Gear](roms/gamegear/)** | **[Nintendo GameCube](roms/gamecube/)** |
+| [![Logos de jeux Game Gear](roms/gamegear/apercu.png)](roms/gamegear/) | [![Logos de jeux GameCube](roms/gamecube/apercu.png)](roms/gamecube/) |
+
+## Tous les systèmes
 
 | Système | Dossier Recalbox | GIF |
 |---|---|---:|
