@@ -1,7 +1,9 @@
-# Sources des logos — exl100
+# Sources — exl100
 
-La provenance originale des visuels de ce pack historique n'a pas été documentée individuellement dans le dépôt. Aucune source ni licence n'est attribuée sans preuve.
+Relevé historique [Correspondances.csv](Correspondances.csv), associé aux GIF par nom exact. Voir [inventaire](Provenance_logos.csv). Les droits individuels restent à vérifier.
 
-Consulter `Provenance_logos.csv` pour l'inventaire des GIF et compléter les sources vérifiées au fur et à mesure. Le nom de ROM est indicatif, dérivé du nom du GIF sans extension.
-
-Les marques et visuels restent la propriété de leurs ayants droit. Ce fichier ne constitue pas une autorisation de redistribution.
+| Provenance | GIF |
+|---|---:|
+| LaunchBox | 32 |
+| ScreenScraper – Wheels (fournis) | 4 |
+| Autre source web | 6 |

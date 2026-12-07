@@ -1,7 +1,9 @@
-# Sources des logos — enterprise
+# Sources — enterprise
 
-La provenance originale des visuels de ce pack historique n'a pas été documentée individuellement dans le dépôt. Aucune source ni licence n'est attribuée sans preuve.
+Relevé historique [Correspondances.csv](Correspondances.csv), associé aux GIF par nom exact. Voir [inventaire](Provenance_logos.csv). Les droits individuels restent à vérifier.
 
-Consulter `Provenance_logos.csv` pour l'inventaire des GIF et compléter les sources vérifiées au fur et à mesure. Le nom de ROM est indicatif, dérivé du nom du GIF sans extension.
-
-Les marques et visuels restent la propriété de leurs ayants droit. Ce fichier ne constitue pas une autorisation de redistribution.
+| Provenance | GIF |
+|---|---:|
+| ScreenScraper – Wheels (fournis) | 631 |
+| Non vérifiée | 17 |
+| LaunchBox | 60 |
