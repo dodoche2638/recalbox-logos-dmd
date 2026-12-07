@@ -8,6 +8,23 @@ Chaque dossier système contient aussi la liste des jeux sans logo dans `Jeux_ma
 
 [Télécharger le pack complet](https://github.com/dodoche2638/recalbox-logos-dmd/archive/refs/heads/main.zip)
 
+## 🤝 Contribuer au projet
+
+Tu utilises Recalbox ? Aide-nous à compléter les collections de logos DMD **128 × 32 pixels**, en partageant tes listes de jeux, même pour les systèmes déjà traités.
+
+[![Partager ma gamelist Recalbox](https://img.shields.io/badge/Partager%20ma%20gamelist%20Recalbox-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dodoche2638/recalbox-logos-dmd/issues/new?template=gamelist.yml)
+
+**Comment participer ?**
+
+1. Récupère le fichier `gamelist.xml` dans `share/roms/nom_du_systeme/` sur ton Recalbox.
+2. Compresse-le en ZIP, sans modifier les noms de ROM, les titres, les CRC32 ou les chemins des logos présents.
+3. Ouvre le [formulaire de contribution](https://github.com/dodoche2638/recalbox-logos-dmd/issues/new?template=gamelist.yml), indique le système et joins ton ZIP. Une contribution par système.
+4. Si tu as des logos Wheels dont le partage est autorisé, tu peux aussi joindre une archive ZIP du dossier `media/wheels`, en précisant leur provenance et leurs droits.
+
+Les CRC32 sont souhaitables mais pas obligatoires. Les contributions sont vérifiées avant intégration. **N'envoie aucune ROM, aucun BIOS ni aucune donnée personnelle : les issues sont publiques.**
+
+[Voir les contributions reçues](https://github.com/dodoche2638/recalbox-logos-dmd/issues)
+
 ## Droits et crédits
 
 Consulter [Droits et licences](DROITS_ET_LICENCES.md) et les fichiers de provenance par système. Les droits de redistribution ne sont pas tous établis. Voir aussi [l'audit partiel Pixelcade](PIXELCADE_A_VERIFIER.csv), qui recense 277 références historiques à vérifier (3DO et PlayStation).
