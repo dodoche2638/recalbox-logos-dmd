@@ -41,6 +41,8 @@ Chaque vignette montre des logos de jeux du système indiqué, agrandis pour voi
 
 ## Tous les systèmes
 
+[Consulter l’index des 106 catalogues de référence](Index_catalogues.csv) (entrées ROM, titres distincts et CRC32 uniques).
+
 **Avancement : 42 / 165 dossiers traités (25,45 %).**
 
 **36 251** entrées dans les gamelists traitées · **31 420** logos créés · **4 831** logos manquants.
