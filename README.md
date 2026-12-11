@@ -43,6 +43,8 @@ Chaque vignette montre des logos de jeux du système indiqué, agrandis pour voi
 
 [Consulter l’index des 165 systèmes (164 avec références)](Index_catalogues.csv) (entrées ROM, titres distincts et CRC32 uniques).
 
+[Atari ST – complément DMD de 69 GIF et catalogue Atari Legend de 4 106 dumps](roms/atarist/#complément-pour-les-variantes-du-catalogue)
+
 **Avancement : 42 / 165 dossiers traités (25,45 %).**
 
 **36 251** entrées dans les gamelists traitées · **31 420** logos créés · **4 831** logos manquants.
