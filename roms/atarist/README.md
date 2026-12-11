@@ -10,6 +10,14 @@ Le pack contient 1799 GIF de 128 × 32 pixels dans `roms/atarist/`.
 
 Le pack couvre 71 références de ROM avec trois visuels distincts de *SimCity*, *Another World* et *The Secret of Monkey Island*. Plusieurs disques et variantes utilisent le même visuel. Les fiches Wikimedia Commons indiquent le statut PD-textlogo et signalent les marques. Le CSV crédite chaque source et décrit la conversion en GIF 128 × 32.
 
+## Nouveaux logos ScreenScraper via Culture JV
+
+[Télécharger 121 GIF 128 × 32](Atari_ST_Complement_CultureJV_128x32.zip) · [Correspondances et provenance](Provenance_CultureJV.csv) · [Attribution et licence](Attribution_CultureJV.md)
+
+Ce complément couvre 127 références avec 35 images distinctes. Les pages sources annoncent CC BY-NC-SA 4.0 : attribution ScreenScraper via Culture JV, utilisation non commerciale et partage sous la même licence. Les recadrages, conversions et éclaircissements sont documentés. Les variantes régionales détectées sont indiquées dans le CSV.
+
+La relance du 11 décembre 2026 a également produit 989 nouveaux fichiers GIF pour le pack de travail complet, soit 252 images binaires supplémentaires et 1075 références de dumps couvertes. Le suivi complet atteint 11799 références couvertes sur 22887. Une partie des nouveaux logos provient d'autres plateformes du même jeu, identifiées dans le suivi. Ces chiffres incluent les variantes et ne représentent pas autant de jeux distincts. Seul le complément bénéficiant de la licence annoncée ci-dessus est publié ici ; le dossier historique conserve ses propres chiffres.
+
 ## Catalogue Atari Legend
 
 [Télécharger les 4 106 fiches de dumps avec SHA-512](Atari_ST_Catalogue_Atari_Legend.zip)

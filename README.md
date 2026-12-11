@@ -1,5 +1,7 @@
 # Logos de jeux pour Recalbox
 
+
+**Atari ST — nouveaux logos :** [complément de 121 GIF (35 visuels distincts), ScreenScraper via Culture JV](roms/atarist/Atari_ST_Complement_CultureJV_128x32.zip) · [provenance et licence CC BY-NC-SA](roms/atarist/Attribution_CultureJV.md).
 31 420 GIF de 128 × 32 pixels pour afficheur DMD répartis entre 42 systèmes. Ouvre un système pour parcourir ses logos. Les fichiers portent les noms des ROM correspondantes.
 
 Au-delà de 2 000 logos, les GIF sont rangés par initiale du nom de ROM. Les noms commençant par un chiffre sont dans `0-9`. Les lettres regroupant plus de 1 000 logos sont subdivisées selon le deuxième caractère.
