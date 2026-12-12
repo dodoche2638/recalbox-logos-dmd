@@ -1,1 +1,5 @@
-Aucun jeu manquant dans la gamelist fournie.
+Deux logos à trouver sur les 14 entrées No-Intro
+Pachislo DX (Japan).zip
+Slosseum Dual (Japan).zip
+
+Les deux GIF en lettres simples présents historiquement sur GitHub sont exclus du taux de couverture des logos et du pack personnel. Les 12 sets du catalogue arcade Recalbox ont un logo.

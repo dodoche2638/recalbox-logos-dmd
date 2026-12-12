@@ -4,7 +4,7 @@
 
 
 **Atari ST — nouveaux logos :** [complément de 121 GIF (35 visuels distincts), ScreenScraper via Culture JV](roms/atarist/Atari_ST_Complement_CultureJV_128x32.zip) · [provenance et licence CC BY-NC-SA](roms/atarist/Attribution_CultureJV.md).
-31 839 GIF de 128 × 32 pixels pour afficheur DMD répartis entre 42 systèmes. Ouvre un système pour parcourir ses logos. Les fichiers portent les noms des ROM correspondantes.
+31 851 GIF de 128 × 32 pixels pour afficheur DMD répartis entre 42 systèmes. Ouvre un système pour parcourir ses logos. Les fichiers portent les noms des ROM correspondantes.
 
 Au-delà de 2 000 logos, les GIF sont rangés par initiale du nom de ROM. Les noms commençant par un chiffre sont dans `0-9`. Les lettres regroupant plus de 1 000 logos sont subdivisées selon le deuxième caractère.
 
@@ -59,6 +59,8 @@ Références : [compatibilité officielle Recalbox](https://wiki.recalbox.com/en
 
 Les dossiers non traités sont préparés pour recevoir des contributions ; ils ne contiennent pas encore de pack validé. Un dossier traité peut encore contenir des logos manquants. Les tirets indiquent que les données ne sont pas encore renseignées. Les totaux reprennent le tableau de suivi Excel ; ils incluent les entrées non jouables (BIOS, etc.) lorsqu'elles figurent dans les listes de manquants.
 
+Pour **Aleck 64**, les 26 GIF comprennent 24 logos sous deux conventions de nommage et 2 textes de dépannage exclus de la couverture. [No-Intro](roms/aleck64/Catalogue_NoIntro.csv) compte 12 entrées couvertes sur 14 dans chaque format.
+
 Pour la **3DO**, les 492 GIF incluent 381 noms supplémentaires hors gamelist. La couverture catalogue est vérifiée par nom exact sur les 606 ensembles Redump. Les totaux de la gamelist comptent uniquement les entrées de la liste.
 
 Les taux Redump et TOSEC comparent les noms exacts des GIF publiés aux ensembles de chaque catalogue. TOSEC couvre la catégorie Jeux. Pour la 64DD, la référence principale est No-Intro. S.O. signifie sans objet et un tiret indique un taux non renseigné.
@@ -68,7 +70,7 @@ Les taux Redump et TOSEC comparent les noms exacts des GIF publiés aux ensemble
 | [`3do`](roms/3do/) | 3DO Interactive Multiplayer | ✅ Oui | [100](roms/3do/3DO_Originaux_CultureJV.zip) | [492](roms/3do/) | 112 | 111 | [1](roms/3do/Jeux_manquants.txt) | 606 | 99,11 % | Voir Redump | [40,10 % (243/606)](roms/3do/Couverture_Redump.csv) | [35,95 % (165/459)](roms/3do/Couverture_TOSEC.csv) |
 | [`64dd`](roms/64dd/) | Nintendo 64DD | ✅ Oui | [12](roms/64dd/64DD_Originaux.zip) | [31](roms/64dd/) | 13 | 13 | [0](roms/64dd/Jeux_manquants.txt) | 10 | 100 % | [100 % No-Intro](roms/64dd/Couverture_NoIntro.csv) | S.O. | [100 % (8/8)](roms/64dd/Couverture_TOSEC.csv) |
 | [`240ptestsuite`](roms/240ptestsuite/) | 240p Test Suite | ⬜ Non traité | — | — | — | — | — | 12 (partiel) | — | N.C. | — | — |
-| [`aleck64`](roms/aleck64/) | SETA Aleck 64 | ✅ Oui | — | [14](roms/aleck64/) | 14 | 14 | [0](roms/aleck64/Jeux_manquants.txt) | 12 | 100,00 % | N.C. | — | — |
+| [`aleck64`](roms/aleck64/) | SETA Aleck 64 | ✅ Oui | [8](roms/aleck64/Aleck64_Originaux.zip) | [26](roms/aleck64/) | 14 | 12 | [2](roms/aleck64/Jeux_manquants.txt) | 12 | 85,71 % | [100 % (12/12)](roms/aleck64/Couverture_Recalbox.csv) | S.O. | — |
 | [`alice`](roms/alice/) | Matra Alice | ✅ Oui | — | [5](roms/alice/) | 5 | 5 | [0](roms/alice/Jeux_manquants.txt) | 39 | 100,00 % | 12,82 % | — | — |
 | [`amiga600`](roms/amiga600/) | Commodore Amiga 600 | ✅ Oui | — | [2983](roms/amiga600/) | 2993 | 2983 | [10](roms/amiga600/Jeux_manquants.txt) | 45580 | 99,67 % | 6,54 % | — | — |
 | [`amiga1200`](roms/amiga1200/) | Commodore Amiga 1200 | ✅ Oui | — | [314](roms/amiga1200/) | 324 | 314 | [10](roms/amiga1200/Jeux_manquants.txt) | 45580 | 96,91 % | 0,69 % | — | — |
@@ -230,4 +232,4 @@ Les taux Redump et TOSEC comparent les noms exacts des GIF publiés aux ensemble
 | [`zmachine`](roms/zmachine/) | Z-machine (Infocom) | ⬜ Non traité | — | — | — | — | — | 140 | — | 0,00 % | — | — |
 | [`zx81`](roms/zx81/) | Sinclair ZX81 | ⬜ Non traité | — | — | — | — | — | 1216 | — | 0,00 % | — | — |
 | [`zxspectrum`](roms/zxspectrum/) | Sinclair ZX Spectrum | ⬜ Non traité | — | — | — | — | — | 49413 | — | 0,00 % | — | — |
-| **TOTAL** | **165 systèmes** | **42 / 165** | **112** | **31839** | **36251** | **31440** | **4811** | — | **86,73 %** | — | — | — |
+| **TOTAL** | **165 systèmes** | **42 / 165** | **120** | **31851** | **36251** | **31438** | **4813** | — | **86,72 %** | — | — | — |
