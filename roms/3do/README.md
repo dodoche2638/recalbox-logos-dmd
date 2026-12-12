@@ -1,22 +1,15 @@
 # Panasonic 3DO
 
-Le pack contient 92 GIF de 128 × 32 pixels dans `roms/3do/`.
+**492 GIF fixes de 128 × 32 pixels** sont disponibles directement dans ce dossier. Le [ZIP de 412 GIF](3DO_Complement_CultureJV.zip) regroupe une partie des mêmes fichiers. Il est inutile de le décompresser si tu as déjà récupéré le dossier.
 
-[Jeux manquants](Jeux_manquants.txt) · [Télécharger la collection](https://github.com/dodoche2638/recalbox-logos-dmd/archive/refs/heads/main.zip) · [Menu des systèmes](../../README.md)
+| Périmètre | Noms couverts | Couverture |
+|---|---:|---:|
+| Jeux de la gamelist | 111 / 111 | 100,00 % |
+| Gamelist avec le disque de magazine | 111 / 112 | 99,11 % |
+| [Redump par nom exact](Couverture_Redump.csv) | 243 / 606 | 40,10 % |
 
-## Complément du 12 décembre 2026
+Les fichiers supplémentaires servent aux variantes régionales, aux éditions et aux disques de plusieurs catalogues. Le calcul Redump compare chaque nom d’ensemble au nom du GIF sans extension. Une variante ou un alias peut donc disposer du même visuel sous un autre nom.
 
-[Télécharger le complément de 412 GIF](3DO_Complement_CultureJV.zip) · [Correspondances et provenance](Provenance_CultureJV.csv)
+[Jeux manquants](Jeux_manquants.txt) · [Correspondances](Correspondances.csv) · [Provenance](Provenance_logos.csv) · [Sources et licences](Sources.md) · [Menu des systèmes](../../README.md)
 
-Le ZIP contient 93 visuels distincts. Il couvre 11 des 19 noms retirés de la collection historique. Les 92 GIF du dossier restent comptés séparément. La liste des manquants du dossier historique ne tient pas compte du ZIP.
-
-Crédit des médias — ScreenScraper (https://www.screenscraper.fr/) via Culture JV.
-Les fiches sources indiquent la licence CC BY-NC-SA 4.0. Chaque page et chaque URL de média figurent dans les correspondances.
-Adaptations sous cette même licence — https://creativecommons.org/licenses/by-nc-sa/4.0/
-Attribution obligatoire, usage non commercial et partage dans les mêmes conditions. Les marques restent celles de leurs détenteurs.
-Modifications effectuées — recadrage, réduction proportionnelle et centrage sur fond noir, conversion en GIF fixe 128 × 32. Les éclaircissements éventuels sont indiqués par ligne. Le titre peut provenir d'une édition régionale différente du même jeu.
-
-Le pack de travail couvre les 111 entrées de jeu de la gamelist, y compris les 19 remplacements. Le disque de magazine classé hors jeu est exclu de ce décompte. Seuls les nouveaux médias bénéficiant de la licence annoncée ci-dessus sont publiés dans ce complément.
-
-Le catalogue couvre 16 DAT de disques et autres fichiers. Il contient 1285 ensembles et 2216 occurrences de fichiers, dont 2008 empreintes SHA-1 distinctes renseignées. Les 1102 ensembles avec GIF représentent 1858 lignes. Les pistes audio, fichiers CUE et éditions régionales peuvent partager un logo.
-Le DAT Redump de Libretro (2026.11.14) compte 606 ensembles dont 543 avec GIF. Dans la catégorie Jeux des DAT TOSEC-ISO du 13 mars 2025, 459 ensembles sur 459 ont un GIF. Les deux bases peuvent décrire les mêmes disques. Les 184 documents TOSEC-PIX sont séparés. Les DAT consultés délimitent le catalogue.
+Les 19 noms retirés auparavant ont tous un remplacement. Huit fichiers sont fournis directement en plus du ZIP de 412 GIF. Pour Super Street Fighter II Turbo (Europe), le logo public provient de la fiche Amiga du même jeu. Les 420 GIF de ScreenScraper via Culture JV sont publiés sous la [licence CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) annoncée sur les fiches. [Crédits et adaptations par fichier](Provenance_logos.csv).

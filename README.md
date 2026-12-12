@@ -1,10 +1,10 @@
 # Logos de jeux pour Recalbox
 
-**3DO** · [Complément de 412 GIF et provenance](roms/3do/README.md) — ScreenScraper via Culture JV, CC BY-NC-SA 4.0.
+**3DO** · [492 GIF dans le dossier, dont 420 via Culture JV](roms/3do/README.md) · [Sources et licences](roms/3do/Sources.md).
 
 
 **Atari ST — nouveaux logos :** [complément de 121 GIF (35 visuels distincts), ScreenScraper via Culture JV](roms/atarist/Atari_ST_Complement_CultureJV_128x32.zip) · [provenance et licence CC BY-NC-SA](roms/atarist/Attribution_CultureJV.md).
-31 420 GIF de 128 × 32 pixels pour afficheur DMD répartis entre 42 systèmes. Ouvre un système pour parcourir ses logos. Les fichiers portent les noms des ROM correspondantes.
+31 820 GIF de 128 × 32 pixels pour afficheur DMD répartis entre 42 systèmes. Ouvre un système pour parcourir ses logos. Les fichiers portent les noms des ROM correspondantes.
 
 Au-delà de 2 000 logos, les GIF sont rangés par initiale du nom de ROM. Les noms commençant par un chiffre sont dans `0-9`. Les lettres regroupant plus de 1 000 logos sont subdivisées selon le deuxième caractère.
 
@@ -51,7 +51,7 @@ Chaque vignette montre des logos de jeux du système indiqué, agrandis pour voi
 
 **Avancement : 42 / 165 dossiers traités (25,45 %).**
 
-**36 251** entrées dans les gamelists traitées · **31 420** logos créés · **4 831** logos manquants.
+**36 251** entrées dans les gamelists traitées · **31 439** entrées avec logo · **4 812** logos manquants.
 
 Références : [compatibilité officielle Recalbox](https://wiki.recalbox.com/en/hardware-compatibility/emulators-compatibility) et [identifiants officiels des thèmes](https://theme-studio.recalbox.com/doc?tout=1). Les identifiants de thème récents peuvent nécessiter une confirmation du chemin ROM et de la disponibilité selon la version. Les collections virtuelles ne sont pas ajoutées ; les ports restent regroupés sous `ports`.
 
@@ -59,9 +59,11 @@ Références : [compatibilité officielle Recalbox](https://wiki.recalbox.com/en
 
 Les dossiers non traités sont préparés pour recevoir des contributions ; ils ne contiennent pas encore de pack validé. Un dossier traité peut encore contenir des logos manquants. Les tirets indiquent que les données ne sont pas encore renseignées. Les totaux reprennent le tableau de suivi Excel ; ils incluent les entrées non jouables (BIOS, etc.) lorsqu'elles figurent dans les listes de manquants.
 
+Pour la **3DO**, les 492 GIF incluent 381 noms supplémentaires hors gamelist. La couverture catalogue est vérifiée par nom exact sur les 606 ensembles Redump. Les totaux de la gamelist comptent uniquement les entrées de la liste.
+
 | Nom dans ROMs Recalbox | Nom console / système d'origine | Dossier traité | Nombre total de logos dans la gamelist | Nombre de logos créés | Nombre de logos manquants | Titres référencés (catalogue) | Couverture gamelist | Couverture catalogue (indicative) |
 |---|---|---|---:|---:|---:|---:|---:|---:|
-| [`3do`](roms/3do/) | 3DO Interactive Multiplayer | ✅ Oui | 112 | 92 | [20](roms/3do/Jeux_manquants.txt) | 606 | 82,14 % | 15,18 % |
+| [`3do`](roms/3do/) | 3DO Interactive Multiplayer | ✅ Oui | 112 | 111 | [1](roms/3do/Jeux_manquants.txt) | 606 | 99,11 % | [40,10 %](roms/3do/Couverture_Redump.csv) |
 | [`64dd`](roms/64dd/) | Nintendo 64DD | ✅ Oui | 13 | 12 | [1](roms/64dd/Jeux_manquants.txt) | 10 | 92,31 % | N.C. |
 | [`240ptestsuite`](roms/240ptestsuite/) | 240p Test Suite | ⬜ Non traité | — | — | — | 12 (partiel) | — | N.C. |
 | [`aleck64`](roms/aleck64/) | SETA Aleck 64 | ✅ Oui | 14 | 14 | [0](roms/aleck64/Jeux_manquants.txt) | 12 | 100,00 % | N.C. |
@@ -226,4 +228,4 @@ Les dossiers non traités sont préparés pour recevoir des contributions ; ils 
 | [`zmachine`](roms/zmachine/) | Z-machine (Infocom) | ⬜ Non traité | — | — | — | 140 | — | 0,00 % |
 | [`zx81`](roms/zx81/) | Sinclair ZX81 | ⬜ Non traité | — | — | — | 1216 | — | 0,00 % |
 | [`zxspectrum`](roms/zxspectrum/) | Sinclair ZX Spectrum | ⬜ Non traité | — | — | — | 49413 | — | 0,00 % |
-| **TOTAL** | **165 systèmes** | **42 / 165** | **36251** | **31420** | **4831** | — | **86,67 %** | — |
+| **TOTAL** | **165 systèmes** | **42 / 165** | **36251** | **31439** | **4812** | — | **86,73 %** | — |
