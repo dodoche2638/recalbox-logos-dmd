@@ -59,6 +59,8 @@ Références : [compatibilité officielle Recalbox](https://wiki.recalbox.com/en
 
 Les dossiers non traités sont préparés pour recevoir des contributions ; ils ne contiennent pas encore de pack validé. Un dossier traité peut encore contenir des logos manquants. Les tirets indiquent que les données ne sont pas encore renseignées. Les totaux reprennent le tableau de suivi Excel ; ils incluent les entrées non jouables (BIOS, etc.) lorsqu'elles figurent dans les listes de manquants.
 
+Pour **[Alice](roms/alice/)**, le taux TOSEC compte les 32 entrées Jeux, hors 10 entrées de compilations. Les 39 noms distincts ont une source visuelle identifiée. Seuls les 5 GIF présents dans le dépôt sont comptabilisés.
+
 Pour **Aleck 64**, les 26 GIF comprennent 24 logos sous deux conventions de nommage et 2 textes de dépannage exclus de la couverture. [No-Intro](roms/aleck64/Catalogue_NoIntro.csv) compte 12 entrées couvertes sur 14 dans chaque format.
 
 Pour la **3DO**, les 492 GIF incluent 381 noms supplémentaires hors gamelist. La couverture catalogue est vérifiée par nom exact sur les 606 ensembles Redump. Les totaux de la gamelist comptent uniquement les entrées de la liste.
@@ -71,7 +73,7 @@ Les taux Redump et TOSEC comparent les noms exacts des GIF publiés aux ensemble
 | [`64dd`](roms/64dd/) | Nintendo 64DD | ✅ Oui | [12](roms/64dd/64DD_Originaux.zip) | [31](roms/64dd/) | 13 | 13 | [0](roms/64dd/Jeux_manquants.txt) | 10 | 100 % | [100 % No-Intro](roms/64dd/Couverture_NoIntro.csv) | S.O. | [100 % (8/8)](roms/64dd/Couverture_TOSEC.csv) |
 | [`240ptestsuite`](roms/240ptestsuite/) | 240p Test Suite | ⬜ Non traité | — | — | — | — | — | 12 (partiel) | — | N.C. | — | — |
 | [`aleck64`](roms/aleck64/) | SETA Aleck 64 | ✅ Oui | [8](roms/aleck64/Aleck64_Originaux.zip) | [26](roms/aleck64/) | 14 | 12 | [2](roms/aleck64/Jeux_manquants.txt) | 12 | 85,71 % | [100 % (12/12)](roms/aleck64/Couverture_Recalbox.csv) | S.O. | — |
-| [`alice`](roms/alice/) | Matra Alice | ✅ Oui | — | [5](roms/alice/) | 5 | 5 | [0](roms/alice/Jeux_manquants.txt) | 39 | 100,00 % | 12,82 % | — | — |
+| [`alice`](roms/alice/) | Matra Alice | ✅ Oui | — | [5](roms/alice/) | 5 | 5 | [0](roms/alice/Jeux_manquants.txt) | 39 | 100,00 % | 12,82 % | S.O. | [15,63 % (5/32)](roms/alice/Couverture_TOSEC.csv) |
 | [`amiga600`](roms/amiga600/) | Commodore Amiga 600 | ✅ Oui | — | [2983](roms/amiga600/) | 2993 | 2983 | [10](roms/amiga600/Jeux_manquants.txt) | 45580 | 99,67 % | 6,54 % | — | — |
 | [`amiga1200`](roms/amiga1200/) | Commodore Amiga 1200 | ✅ Oui | — | [314](roms/amiga1200/) | 324 | 314 | [10](roms/amiga1200/Jeux_manquants.txt) | 45580 | 96,91 % | 0,69 % | — | — |
 | [`amigacd32`](roms/amigacd32/) | Commodore Amiga CD32 | ✅ Oui | — | [143](roms/amigacd32/) | 144 | 143 | [1](roms/amigacd32/Jeux_manquants.txt) | 470 | 99,31 % | 30,43 % | — | — |
