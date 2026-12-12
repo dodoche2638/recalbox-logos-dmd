@@ -4,7 +4,7 @@
 
 
 **Atari ST — nouveaux logos :** [complément de 121 GIF (35 visuels distincts), ScreenScraper via Culture JV](roms/atarist/Atari_ST_Complement_CultureJV_128x32.zip) · [provenance et licence CC BY-NC-SA](roms/atarist/Attribution_CultureJV.md).
-31 820 GIF de 128 × 32 pixels pour afficheur DMD répartis entre 42 systèmes. Ouvre un système pour parcourir ses logos. Les fichiers portent les noms des ROM correspondantes.
+31 836 GIF de 128 × 32 pixels pour afficheur DMD répartis entre 42 systèmes. Ouvre un système pour parcourir ses logos. Les fichiers portent les noms des ROM correspondantes.
 
 Au-delà de 2 000 logos, les GIF sont rangés par initiale du nom de ROM. Les noms commençant par un chiffre sont dans `0-9`. Les lettres regroupant plus de 1 000 logos sont subdivisées selon le deuxième caractère.
 
@@ -61,12 +61,12 @@ Les dossiers non traités sont préparés pour recevoir des contributions ; ils 
 
 Pour la **3DO**, les 492 GIF incluent 381 noms supplémentaires hors gamelist. La couverture catalogue est vérifiée par nom exact sur les 606 ensembles Redump. Les totaux de la gamelist comptent uniquement les entrées de la liste.
 
-Pour la **3DO**, les 492 GIF incluent 381 noms supplémentaires hors gamelist. Les colonnes **Couverture Redump** et **Couverture TOSEC** comparent les noms exacts des GIF publiés aux ensembles de chaque catalogue. TOSEC couvre ici la catégorie Jeux. Chaque pourcentage ouvre le détail des correspondances. Un tiret indique que la mesure n’est pas renseignée.
+Les taux Redump et TOSEC comparent les noms exacts des GIF publiés aux ensembles de chaque catalogue. TOSEC couvre la catégorie Jeux. Pour la 64DD, la référence principale est No-Intro. S.O. signifie sans objet et un tiret indique un taux non renseigné.
 
 | Nom dans ROMs Recalbox | Nom console / système d'origine | Dossier traité | Originaux | GIF 128 × 32 | Entrées gamelist | Entrées couvertes | Manquants | Titres référencés (catalogue) | Couverture gamelist | Couverture catalogue (indicative) | Couverture Redump | Couverture TOSEC |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | [`3do`](roms/3do/) | 3DO Interactive Multiplayer | ✅ Oui | [100](roms/3do/3DO_Originaux_CultureJV.zip) | [492](roms/3do/) | 112 | 111 | [1](roms/3do/Jeux_manquants.txt) | 606 | 99,11 % | Voir Redump | [40,10 % (243/606)](roms/3do/Couverture_Redump.csv) | [35,95 % (165/459)](roms/3do/Couverture_TOSEC.csv) |
-| [`64dd`](roms/64dd/) | Nintendo 64DD | ✅ Oui | — | [12](roms/64dd/) | 13 | 12 | [1](roms/64dd/Jeux_manquants.txt) | 10 | 92,31 % | N.C. | — | — |
+| [`64dd`](roms/64dd/) | Nintendo 64DD | ✅ Oui | [11](roms/64dd/64DD_Originaux.zip) | [28](roms/64dd/) | 13 | 12 | [1](roms/64dd/Jeux_manquants.txt) | 10 | 92,31 % | [100 % No-Intro](roms/64dd/Couverture_NoIntro.csv) | S.O. | [100 % (8/8)](roms/64dd/Couverture_TOSEC.csv) |
 | [`240ptestsuite`](roms/240ptestsuite/) | 240p Test Suite | ⬜ Non traité | — | — | — | — | — | 12 (partiel) | — | N.C. | — | — |
 | [`aleck64`](roms/aleck64/) | SETA Aleck 64 | ✅ Oui | — | [14](roms/aleck64/) | 14 | 14 | [0](roms/aleck64/Jeux_manquants.txt) | 12 | 100,00 % | N.C. | — | — |
 | [`alice`](roms/alice/) | Matra Alice | ✅ Oui | — | [5](roms/alice/) | 5 | 5 | [0](roms/alice/Jeux_manquants.txt) | 39 | 100,00 % | 12,82 % | — | — |
@@ -230,4 +230,4 @@ Pour la **3DO**, les 492 GIF incluent 381 noms supplémentaires hors gamelist. L
 | [`zmachine`](roms/zmachine/) | Z-machine (Infocom) | ⬜ Non traité | — | — | — | — | — | 140 | — | 0,00 % | — | — |
 | [`zx81`](roms/zx81/) | Sinclair ZX81 | ⬜ Non traité | — | — | — | — | — | 1216 | — | 0,00 % | — | — |
 | [`zxspectrum`](roms/zxspectrum/) | Sinclair ZX Spectrum | ⬜ Non traité | — | — | — | — | — | 49413 | — | 0,00 % | — | — |
-| **TOTAL** | **165 systèmes** | **42 / 165** | **100** | **31820** | **36251** | **31439** | **4812** | — | **86,73 %** | — | — | — |
+| **TOTAL** | **165 systèmes** | **42 / 165** | **111** | **31836** | **36251** | **31439** | **4812** | — | **86,73 %** | — | — | — |

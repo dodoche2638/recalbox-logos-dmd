@@ -1,4 +1,4 @@
-Aucun jeu manquant dans la gamelist fournie.
+Tous les jeux de la gamelist ont un GIF.
 
-Entrées classées « pas un jeu » dans la gamelist et sans logo :
+Utilitaire hors jeu disponible uniquement dans le pack privé
 Randnet Disk (Japan).zip
