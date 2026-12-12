@@ -11,8 +11,9 @@ Ces fichiers sources couvrent 420 des 492 GIF. Le même logo peut servir à plus
 | Jeux de la gamelist | 111 / 111 | 100,00 % |
 | Gamelist avec le disque de magazine | 111 / 112 | 99,11 % |
 | [Redump par nom exact](Couverture_Redump.csv) | 243 / 606 | 40,10 % |
+| [TOSEC-ISO Jeux par nom exact](Couverture_TOSEC.csv) | 165 / 459 | 35,95 % |
 
-Les fichiers supplémentaires servent aux variantes régionales, aux éditions et aux disques de plusieurs catalogues. Le calcul Redump compare chaque nom d’ensemble au nom du GIF sans extension. Une variante ou un alias peut donc disposer du même visuel sous un autre nom.
+Les fichiers supplémentaires servent aux variantes régionales, aux éditions et aux disques de plusieurs catalogues. Pour Redump (Libretro, 2026.11.14) et TOSEC-ISO (Games, v2020-11-20 du pack du 13 mars 2025), le calcul compare chaque nom d’ensemble au nom du GIF sans extension, en respectant les majuscules et la ponctuation. Les deux catalogues peuvent référencer les mêmes disques. Les taux portent uniquement sur les GIF publiés dans ce dossier. Une variante ou un alias peut donc disposer du même visuel sous un autre nom.
 
 [Jeux manquants](Jeux_manquants.txt) · [Correspondances](Correspondances.csv) · [Provenance](Provenance_logos.csv) · [Sources et licences](Sources.md) · [Menu des systèmes](../../README.md)
 
