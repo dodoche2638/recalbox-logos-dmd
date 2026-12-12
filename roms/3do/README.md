@@ -2,6 +2,10 @@
 
 **492 GIF fixes de 128 × 32 pixels** sont disponibles directement dans ce dossier. Le [ZIP de 412 GIF](3DO_Complement_CultureJV.zip) regroupe une partie des mêmes fichiers. Il est inutile de le décompresser si tu as déjà récupéré le dossier.
 
+[**Télécharger les 100 originaux WEBP**](3DO_Originaux_CultureJV.zip) · [Retrouver l’original d’un GIF](Provenance_logos.csv)
+
+Ces fichiers sources couvrent 420 des 492 GIF. Le même logo peut servir à plusieurs éditions ou disques. Les WEBP sont conservés tels que Culture JV les fournit. Le CSV indique leur nom, leurs dimensions et leur empreinte SHA-256. Les 72 GIF historiques restants n’ont pas d’original publié ici. Les crédits et conditions sont détaillés dans [Sources.md](Sources.md).
+
 | Périmètre | Noms couverts | Couverture |
 |---|---:|---:|
 | Jeux de la gamelist | 111 / 111 | 100,00 % |
