@@ -2,6 +2,17 @@
 
 ## YODO Wheels Desktop 4.8.8 · Windows 64 bits
 
+[![Télécharger YODO Wheels 4.8.8 pour Windows 64 bits](telecharger-yodo.svg)](https://github.com/dodoche2638/recalbox-logos-dmd/archive/refs/heads/yodo-wheels-4.8.8.zip)
+
+**Première installation** · [Télécharger le ZIP complet (15,7 Mio)](https://github.com/dodoche2638/recalbox-logos-dmd/archive/refs/heads/yodo-wheels-4.8.8.zip). Extrayez tout le ZIP et ouvrez **Lancer_YODO.bat**. Il reconstitue et vérifie l’EXE localement. Ensuite, lancez directement **YODO_Wheels_4.8.8_Public.exe**. L’édition publique est fournie sans les catalogues privés. Dans **Collecte**, utilisez **Lire mes gamelists** ou importez un DAT depuis **Jeux**.
+
+<details>
+<summary>Vérifier le fichier téléchargé (SHA-256)</summary>
+
+`bee52a2ab65fee1bd009873863b0bba701ad48508eee67a8f54b7b76c3eae69f`
+
+</details>
+
 **Mise à jour pour les installations Bureau 4.8.x** · Fermez YODO puis relancez votre EXE avec Internet. Acceptez la mise à jour proposée. Les catalogues et les collections restent en place.
 
 - Si les accès ScreenScraper sont incomplets, **Tout lancer** et **Reprendre la file** proposent de continuer avec les autres sources, de configurer les accès ou d’annuler. Ce choix vaut pour la collecte en cours.
