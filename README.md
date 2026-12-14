@@ -1,16 +1,17 @@
 # Logos de jeux pour Recalbox
 
-## YODO Wheels Desktop 4.8.7 · Windows 64 bits
+## YODO Wheels Desktop 4.8.8 · Windows 64 bits
 
 **Mise à jour pour les installations Bureau 4.8.x** · Fermez YODO puis relancez votre EXE avec Internet. Acceptez la mise à jour proposée. Les catalogues et les collections restent en place.
 
+- Si les accès ScreenScraper sont incomplets, **Tout lancer** et **Reprendre la file** proposent de continuer avec les autres sources, de configurer les accès ou d’annuler. Ce choix vaut pour la collecte en cours.
 - Une fenêtre présente les nouveautés une seule fois après la mise à jour. Retrouvez-la dans **Réglages** puis **Nouveautés**.
 - Les chemins Recalbox et PC sont conservés entre versions sous le même compte Windows. Dans **Réglages**, cochez séparément les accès développeur et le compte membre ScreenScraper à mémoriser, puis enregistrez. Windows chiffre ces accès. Les anciens mots de passe jamais enregistrés doivent être saisis une fois.
 - Dans **Réglages**, consultez les versions, recherchez une mise à jour, lisez les nouveautés ou restaurez une version sauvegardée. Après une restauration, refusez la mise à jour au prochain démarrage pour conserver la version choisie.
 - Dans **Jeux**, suivez les nouveaux logos pendant la collecte.
 - **Tout lancer** analyse aussi `A_verifier` et les variantes locales avant ScreenScraper. Les associations ambiguës restent à vérifier.
 
-[Télécharger le correctif Desktop 4.8.7](https://github.com/dodoche2638/recalbox-logos-dmd/raw/refs/heads/main/YODO_4.8.7_Desktop_Windows.zip) · Pour une installation manuelle, suivez la notice Installation.txt du ZIP. Ce correctif nécessite une installation Bureau avec Demarrage.py. Il ne fonctionne pas sur la version 4.7.x.
+[Télécharger le correctif Desktop 4.8.8](https://github.com/dodoche2638/recalbox-logos-dmd/raw/refs/heads/main/YODO_4.8.8_Desktop_Windows.zip) · Pour une installation manuelle, suivez la notice Installation.txt du ZIP. Ce correctif nécessite une installation Bureau avec Demarrage.py. Il ne fonctionne pas sur la version 4.7.x.
 
 ## YODO Wheels 4.7.x · Ancienne édition
 
