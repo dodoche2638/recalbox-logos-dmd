@@ -1,18 +1,15 @@
 @echo off
 setlocal
 pushd "%~dp0" || exit /b 1
-if exist "YODO_47\Lancer_V47.bat" goto start
-if exist "YODO_47" goto error
-echo Preparation de YODO Wheels 4.7.6...
-powershell.exe -NoProfile -NonInteractive -Command "$ErrorActionPreference='Stop'; $id=[guid]::NewGuid().ToString(); $z=Join-Path $PWD ($id+'.zip'); $d=Join-Path $PWD $id; try { $out=[IO.File]::Open($z,'CreateNew','Write'); try {foreach($i in 0..5){$src=[IO.File]::OpenRead((Join-Path $PWD ('parts/yodo.0'+$i))); try {$src.CopyTo($out)} finally {$src.Dispose()}}} finally {$out.Dispose()}; if ((Get-FileHash -LiteralPath $z -Algorithm SHA256).Hash -ne '966dc1ccd852d81b97918cb93bdbf822273d49cce17402ca04dcae39fa28a66c'){throw 'Archive incomplete'}; Expand-Archive -LiteralPath $z -DestinationPath $d; [IO.Directory]::Move($d,(Join-Path $PWD 'YODO_47')) } finally {if(Test-Path -LiteralPath $z){Remove-Item -LiteralPath $z}}"
+set "APP=YODO_Wheels_4.8.8_Public.exe"
+echo Verification de YODO Wheels 4.8.8...
+powershell.exe -NoProfile -NonInteractive -Command "$ErrorActionPreference='Stop'; $id=[guid]::NewGuid().ToString(); $z=Join-Path $PWD ($id+'.zip'); $d=Join-Path $PWD $id; $app=Join-Path $PWD $env:APP; $hash='bee52a2ab65fee1bd009873863b0bba701ad48508eee67a8f54b7b76c3eae69f'; if(Test-Path -LiteralPath $app){if((Get-FileHash -LiteralPath $app).Hash -ne $hash){throw 'EXE different'}; exit 0}; try { $out=[IO.File]::Open($z,'CreateNew','Write'); try {foreach($i in 0..5){$src=[IO.File]::OpenRead((Join-Path $PWD ('parts/public.0'+$i))); try {$src.CopyTo($out)} finally {$src.Dispose()}}} finally {$out.Dispose()}; if ((Get-FileHash -LiteralPath $z).Hash -ne 'fc2d66c6853b50f71fc79f966d2f4563b4df54da858ee43c555570fc7103fefc'){throw 'Archive incomplete'}; Expand-Archive -LiteralPath $z -DestinationPath $d; $file=Join-Path $d $env:APP; if((Get-FileHash -LiteralPath $file).Hash -ne $hash){throw 'EXE incomplet'}; [IO.File]::Move($file,$app); [IO.Directory]::Delete($d) } finally {if(Test-Path -LiteralPath $z){Remove-Item -LiteralPath $z}}"
 if errorlevel 1 goto error
-:start
-call "YODO_47\Lancer_V47.bat"
+start "" "%APP%"
 popd
 exit /b
 :error
 echo Preparation impossible. Extrayez tout le ZIP dans un nouveau dossier accessible en ecriture.
-echo Conservez votre ancien dossier Collections.
 pause
 popd
 exit /b 1
