@@ -1,3 +1,0 @@
-# Amiga ECS/OCS · H
-
-![Aperçu de 8 logos du dossier](apercu.png)
