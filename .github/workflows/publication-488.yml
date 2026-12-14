@@ -1,0 +1,26 @@
+name: Publier YODO Wheels 4.8.8
+on:
+  push:
+    branches: [yodo-wheels-4.8.8]
+    paths: ['.github/workflows/publication-488.yml']
+permissions:
+  contents: write
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Vérifier et publier le programme public
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth 1 --branch yodo-wheels-4.8.8 "https://github.com/$GITHUB_REPOSITORY.git" paquet
+          cd paquet
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          cat parts/public.0{0..5} > public.zip
+          echo 'fc2d66c6853b50f71fc79f966d2f4563b4df54da858ee43c555570fc7103fefc  public.zip' | sha256sum -c -
+          exe=YODO_Wheels_4.8.8_Public.exe
+          unzip -p public.zip "$exe" > "$exe"
+          echo "bee52a2ab65fee1bd009873863b0bba701ad48508eee67a8f54b7b76c3eae69f  $exe" | sha256sum -c -
+          gh release create v4.8.8 "$exe" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "YODO Wheels 4.8.8 · Windows 64 bits" --notes "Édition publique sans les catalogues privés. Téléchargez le fichier EXE dans un dossier accessible en écriture. Si vous avez déjà la version Bureau 4.8.x, relancez votre EXE habituel pour la mettre à jour."
