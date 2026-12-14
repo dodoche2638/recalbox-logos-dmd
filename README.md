@@ -2,9 +2,9 @@
 
 ## YODO Wheels Desktop 4.8.8 · Windows 64 bits
 
-[![Télécharger YODO Wheels 4.8.8 pour Windows 64 bits](telecharger-yodo.svg)](https://github.com/dodoche2638/recalbox-logos-dmd/archive/refs/heads/yodo-wheels-4.8.8.zip)
+[![Télécharger YODO Wheels 4.8.8 pour Windows 64 bits](telecharger-yodo.svg)](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.8.8/YODO_Wheels_4.8.8_Public.exe)
 
-**Première installation** · [Télécharger le ZIP complet (15,7 Mio)](https://github.com/dodoche2638/recalbox-logos-dmd/archive/refs/heads/yodo-wheels-4.8.8.zip). Extrayez tout le ZIP et ouvrez **Lancer_YODO.bat**. Il reconstitue et vérifie l’EXE localement. Ensuite, lancez directement **YODO_Wheels_4.8.8_Public.exe**. L’édition publique est fournie sans les catalogues privés. Dans **Collecte**, utilisez **Lire mes gamelists** ou importez un DAT depuis **Jeux**.
+**Première installation** · [Télécharger l’EXE public complet (27,6 Mio)](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.8.8/YODO_Wheels_4.8.8_Public.exe). Placez-le dans un dossier où vous pouvez écrire, puis lancez-le. YODO crée ses dossiers à côté de l’EXE. L’édition publique est fournie sans les catalogues privés. Dans **Collecte**, utilisez **Lire mes gamelists** ou importez un DAT depuis **Jeux**.
 
 <details>
 <summary>Vérifier le fichier téléchargé (SHA-256)</summary>
@@ -22,13 +22,13 @@
 - Dans **Jeux**, suivez les nouveaux logos pendant la collecte.
 - **Tout lancer** analyse aussi `A_verifier` et les variantes locales avant ScreenScraper. Les associations ambiguës restent à vérifier.
 
-[Télécharger le correctif Desktop 4.8.8](https://github.com/dodoche2638/recalbox-logos-dmd/raw/refs/heads/main/YODO_4.8.8_Desktop_Windows.zip) · Pour une installation manuelle, suivez la notice Installation.txt du ZIP. Ce correctif nécessite une installation Bureau avec Demarrage.py. Il ne fonctionne pas sur la version 4.7.x.
+[Télécharger le correctif Desktop 4.8.8](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.8.8/YODO_4.8.8_Desktop_Windows.zip) · Pour une installation manuelle, suivez la notice Installation.txt du ZIP. Ce correctif nécessite une installation Bureau avec Demarrage.py. Il ne fonctionne pas sur la version 4.7.x.
 
 ## YODO Wheels 4.7.x · Ancienne édition
 
 **[Télécharger YODO Wheels 4.7.6 pour Windows 64 bits](https://github.com/dodoche2638/recalbox-logos-dmd/archive/refs/heads/yodo-wheels-4.7.6.zip)** · [Guide de démarrage](https://github.com/dodoche2638/recalbox-logos-dmd/tree/yodo-wheels-4.7.6#readme)
 
-**[Correctif 4.7.6 pour une édition publique 4.7.x déjà installée](https://github.com/dodoche2638/recalbox-logos-dmd/raw/refs/heads/main/YODO_4.7.6_Correctif_GitHub.zip)** · Fermez YODO et sauvegardez `Collections`. Extrayez le correctif dans le dossier contenant `Lancer_V47.bat`, remplacez les deux fichiers du logiciel puis relancez-le. Vérifiez que le bandeau indique **4.7.6**.
+**[Correctif 4.7.6 pour une édition publique 4.7.x déjà installée](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.8.8/YODO_4.7.6_Correctif_GitHub.zip)** · Fermez YODO et sauvegardez `Collections`. Extrayez le correctif dans le dossier contenant `Lancer_V47.bat`, remplacez les deux fichiers du logiciel puis relancez-le. Vérifiez que le bandeau indique **4.7.6**.
 
 **Première installation** · Extrayez le ZIP complet et ouvrez **Lancer_YODO.bat** pour récupérer les logos Wheel originaux. Utilisez vos gamelists Recalbox ou ajoutez vos listes dans **Catalogues DAT**. L’édition publique est fournie sans les catalogues privés. La conversion en GIF DMD se fait séparément.
 
