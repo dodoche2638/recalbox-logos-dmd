@@ -1,5 +1,17 @@
 # Logos de jeux pour Recalbox
 
+## YODO Wheels Desktop 4.8.6 · Windows 64 bits
+
+**Mise à jour pour les installations Bureau 4.8.x** · Fermez YODO puis relancez votre EXE avec Internet. Acceptez la mise à jour proposée. Les catalogues et les collections restent en place.
+
+- Dans **Réglages**, consultez les versions, recherchez une mise à jour, lisez les nouveautés ou restaurez une version sauvegardée. Après une restauration, refusez la mise à jour au prochain démarrage pour conserver la version choisie.
+- Dans **Jeux**, suivez les nouveaux logos pendant la collecte.
+- **Tout lancer** analyse aussi `A_verifier` et les variantes locales avant ScreenScraper. Les associations ambiguës restent à vérifier.
+
+[Télécharger le correctif Desktop 4.8.6](https://github.com/dodoche2638/recalbox-logos-dmd/raw/refs/heads/main/YODO_4.8.6_Desktop_Windows.zip) · Pour une installation manuelle, suivez la notice Installation.txt du ZIP. Ce correctif nécessite une installation Bureau avec Demarrage.py. Il ne fonctionne pas sur la version 4.7.x.
+
+## YODO Wheels 4.7.x · Ancienne édition
+
 **[Télécharger YODO Wheels 4.7.6 pour Windows 64 bits](https://github.com/dodoche2638/recalbox-logos-dmd/archive/refs/heads/yodo-wheels-4.7.6.zip)** · [Guide de démarrage](https://github.com/dodoche2638/recalbox-logos-dmd/tree/yodo-wheels-4.7.6#readme)
 
 **[Correctif 4.7.6 pour une édition publique 4.7.x déjà installée](https://github.com/dodoche2638/recalbox-logos-dmd/raw/refs/heads/main/YODO_4.7.6_Correctif_GitHub.zip)** · Fermez YODO et sauvegardez `Collections`. Extrayez le correctif dans le dossier contenant `Lancer_V47.bat`, remplacez les deux fichiers du logiciel puis relancez-le. Vérifiez que le bandeau indique **4.7.6**.
