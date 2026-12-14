@@ -1,6 +1,17 @@
-# YODO Wheels 4.7 · Windows 64 bits
+# YODO Wheels 4.7.6 · Windows 64 bits
 
 Récupérez les logos Wheel de vos jeux depuis votre PC. Le logiciel conserve les originaux. La conversion en GIF DMD 128 × 32 est une opération séparée.
+
+## Mise à jour
+
+**[Correctif 4.7.6 pour une édition publique 4.7.x déjà installée](https://github.com/dodoche2638/recalbox-logos-dmd/raw/refs/heads/main/YODO_4.7.6_Correctif_GitHub.zip)** · Fermez YODO et sauvegardez `Collections`. Extrayez le correctif dans le dossier contenant `Lancer_V47.bat`, remplacez les deux fichiers du logiciel puis relancez-le. Vérifiez que le bandeau indique **4.7.6**.
+
+## Nouveautés
+
+- Reprenez la collecte sans répéter les recherches déjà conclues ou cochez **Retenter** pour les relancer.
+- Retrouvez les images du dossier `Rapproches`, complétez les variantes et consultez le bilan CSV.
+- Cochez les ROMs de plusieurs logos avant de valider la sélection en une fois.
+- Cliquez sur une vignette pour agrandir le logo ou afficher son fichier dans l’Explorateur.
 
 ## Premier lancement
 
@@ -23,4 +34,4 @@ Pour une mise à jour, fermez les deux versions avant de copier votre ancien dos
 
 SHA-256 du ZIP interne reconstitué
 
-`d1df75c4c0a70549c354bac7ad6b5b6034c141e086d58bd2bf4f10088b9ad8fe`
+`966dc1ccd852d81b97918cb93bdbf822273d49cce17402ca04dcae39fa28a66c`
