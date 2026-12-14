@@ -1,5 +1,9 @@
 # Logos de jeux pour Recalbox
 
+**[Télécharger YODO Wheels 4.7 pour Windows 64 bits](https://github.com/dodoche2638/recalbox-logos-dmd/archive/refs/heads/yodo-wheels-4.7.zip)** · [Guide de démarrage](https://github.com/dodoche2638/recalbox-logos-dmd/tree/yodo-wheels-4.7#readme)
+
+Extrayez le ZIP complet et ouvrez **Lancer_YODO.bat** pour récupérer les logos Wheel originaux. Utilisez vos gamelists Recalbox ou ajoutez vos listes dans **Catalogues DAT**. L’édition publique est fournie sans les catalogues privés. La conversion en GIF DMD se fait séparément.
+
 **3DO** · [492 GIF 128 × 32](roms/3do/) · [100 originaux pour 420 GIF](roms/3do/3DO_Originaux_CultureJV.zip) · [Sources et licences](roms/3do/Sources.md).
 
 
