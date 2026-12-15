@@ -1,6 +1,6 @@
 # Logos de jeux pour Recalbox
 
-## YODO Wheels Desktop 4.8.8 · Windows 64 bits
+## YODO Wheels Desktop 4.8.9 · Windows 64 bits
 
 [![Télécharger YODO Wheels 4.8.8 pour Windows 64 bits](telecharger-yodo.svg)](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.8.8/YODO_Wheels_4.8.8_Public.exe)
 
@@ -13,8 +13,9 @@
 
 </details>
 
-**Mise à jour pour les installations Bureau 4.8.x** · Fermez YODO puis relancez votre EXE avec Internet. Acceptez la mise à jour proposée. Les catalogues et les collections restent en place.
+**Mise à jour 4.8.9 pour les installations Bureau 4.8.x** · Fermez YODO puis relancez votre EXE avec Internet. Acceptez la mise à jour proposée. Les catalogues et les collections restent en place.
 
+- Dans **Collecte**, sélectionnez le système actif pour voir la dernière recherche et les 50 derniers passages dans **Activité**. Les anciens bilans de **Tout lancer** sont repris si le journal est disponible. Les recherches individuelles sont enregistrées à partir de la version 4.8.9.
 - Si les accès ScreenScraper sont incomplets, **Tout lancer** et **Reprendre la file** proposent de continuer avec les autres sources, de configurer les accès ou d’annuler. Ce choix vaut pour la collecte en cours.
 - Une fenêtre présente les nouveautés une seule fois après la mise à jour. Retrouvez-la dans **Réglages** puis **Nouveautés**.
 - Les chemins Recalbox et PC sont conservés entre versions sous le même compte Windows. Dans **Réglages**, cochez séparément les accès développeur et le compte membre ScreenScraper à mémoriser, puis enregistrez. Windows chiffre ces accès. Les anciens mots de passe jamais enregistrés doivent être saisis une fois.
@@ -22,7 +23,7 @@
 - Dans **Jeux**, suivez les nouveaux logos pendant la collecte.
 - **Tout lancer** analyse aussi `A_verifier` et les variantes locales avant ScreenScraper. Les associations ambiguës restent à vérifier.
 
-[Télécharger le correctif Desktop 4.8.8](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.8.8/YODO_4.8.8_Desktop_Windows.zip) · Pour une installation manuelle, suivez la notice Installation.txt du ZIP. Ce correctif nécessite une installation Bureau avec Demarrage.py. Il ne fonctionne pas sur la version 4.7.x.
+[Télécharger le correctif Desktop 4.8.9](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.8.8/YODO_4.8.9_Desktop_Windows.zip) · Pour une installation manuelle, suivez la notice Installation.txt du ZIP. Ce correctif nécessite une installation Bureau avec Demarrage.py. Il ne fonctionne pas sur la version 4.7.x.
 
 ## YODO Wheels 4.7.x · Ancienne édition
 
