@@ -1,6 +1,6 @@
 # Logos de jeux pour Recalbox
 
-## YODO Wheels Desktop 4.8.12 · Windows 64 bits
+## YODO Wheels Desktop 4.8.13 · Windows 64 bits
 
 [![Télécharger YODO Wheels 4.8.8 pour Windows 64 bits](telecharger-yodo.svg)](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.8.8/YODO_Wheels_4.8.8_Public.exe)
 
@@ -13,9 +13,10 @@
 
 </details>
 
-**Mise à jour 4.8.12 pour les installations Bureau 4.8.x** · Fermez YODO puis relancez votre EXE avec Internet. Acceptez la mise à jour proposée. Les catalogues et les collections restent en place.
+**Mise à jour 4.8.13 pour les installations Bureau 4.8.x** · Fermez YODO puis relancez votre EXE avec Internet. Acceptez la mise à jour proposée. Les catalogues et les collections restent en place.
 
-- **Nouveau en 4.8.12** · Dans **Collecte → ZIP seuls**, recréez les archives du système actif, des cibles cochées ou de tous les systèmes de la liste courante. YODO utilise les logos locaux sans relancer les recherches. **Ouvrir ZIP_auto** donne accès aux archives et à leur fichier de suivi.
+- **Nouveau en 4.8.13** · L’onglet **Suivi** affiche un tableau local par système, avec état, gamelist, catalogue, logos présents et manquants, couvertures, derniers passages de recherche et dates ZIP. Tri par colonne, filtres, export CSV complet ou filtré et recalcul automatique à l’ouverture, sans scraping. Les listes indisponibles sont indiquées par un tiret.
+- **En 4.8.12** · Dans **Collecte → ZIP seuls**, recréez les archives du système actif, des cibles cochées ou de tous les systèmes de la liste courante. YODO utilise les logos locaux sans relancer les recherches. **Ouvrir ZIP_auto** donne accès aux archives et à leur fichier de suivi.
 - **Étape 4** · Les propositions du même groupe sont signalées par une étoile et placées en tête. Un seul visuel est précoché par ROM en privilégiant la même génération, puis la plus proche dans la même catégorie. Sans génération comparable, le choix reste manuel. Pour les micros et l’arcade, le regroupement repose sur la famille ou l’époque. Vérifiez les images avant de valider.
 - **Mode 9 et Tout lancer** · Dans **Qualité**, comparez les logos suspects et les propositions locales. **Agrandir** permet de les examiner. **Chercher en ligne** complète les propositions sur demande. Cochez les choix à appliquer et validez pour sauvegarder les originaux dans `Sauvegardes_logos`.
 - Dans **Collecte**, sélectionnez le système actif pour voir la dernière recherche et les 50 derniers passages dans **Activité**. Les anciens bilans de **Tout lancer** sont repris si le journal est disponible. Les recherches individuelles sont enregistrées à partir de la version 4.8.9.
@@ -26,7 +27,7 @@
 - Dans **Jeux**, suivez les nouveaux logos pendant la collecte.
 - **Tout lancer** analyse aussi `A_verifier` et les variantes locales avant ScreenScraper. Les associations ambiguës restent à vérifier.
 
-[Télécharger le correctif Desktop 4.8.11](https://github.com/dodoche2638/recalbox-logos-dmd/raw/refs/heads/main/YODO_4.8.11_Desktop_Windows.zip) · Pour une installation manuelle, suivez la notice Installation.txt du ZIP. Ce correctif nécessite une installation Bureau avec Demarrage.py. Il ne fonctionne pas sur la version 4.7.x.
+[Télécharger la mise à jour Desktop 4.8.13](https://github.com/dodoche2638/recalbox-logos-dmd/raw/refs/heads/main/YODO_4.8.13_Desktop_Windows.zip) · Pour une installation manuelle, suivez la notice Installation.txt du ZIP. Cette mise à jour nécessite une installation Bureau avec Demarrage.py. Il ne fonctionne pas sur la version 4.7.x.
 
 ## YODO Wheels 4.7.x · Ancienne édition
 
