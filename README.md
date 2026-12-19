@@ -1,6 +1,6 @@
 # Logos de jeux pour Recalbox
 
-## YODO Wheels Desktop 4.9.0 · Arcade Edition · Windows 64 bits
+## YODO Wheels Desktop 4.9.1 · Arcade Edition · Windows 64 bits
 
 [![Télécharger YODO Wheels 4.8.8 pour Windows 64 bits](telecharger-yodo.svg)](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.8.8/YODO_Wheels_4.8.8_Public.exe)
 
@@ -13,9 +13,10 @@
 
 </details>
 
-**Mise à jour 4.9.0 pour les installations Bureau 4.8.x** · Fermez YODO puis relancez votre EXE avec Internet. Acceptez la mise à jour proposée. Les catalogues et les collections restent en place.
+**Mise à jour 4.9.1 pour les installations Bureau 4.8.x et 4.9.0** · Fermez YODO puis relancez votre EXE avec Internet. Acceptez la mise à jour proposée. Les catalogues et les collections restent en place.
 
-- **Nouveau en 4.9.0 – Arcade Edition** · Interface sombre, accents cyan et ambre, bandeau arcade illustré, raccourcis consoles et grille de miniatures couleur. Dans **Jeux**, sélectionnez une miniature pour voir le logo original et son aperçu simulé DMD 128 × 32. **Vue liste** conserve la présentation précédente. Pendant la collecte, la liste dynamique reste disponible.
+- **Nouveau en 4.9.1** · Le bandeau arcade occupe toute la largeur de la fenêtre. Dans **Jeux → Vue grille**, les **165 systèmes** ont chacun une illustration intégrée. Faites défiler la colonne de gauche ou cherchez un nom de système ou de dossier ROM. Le système actif est encadré en cyan. En mode réseau, les gamelists chargées apparaissent en premier. Cliquez sur **Revenir au catalogue** pour accéder aux systèmes hors réseau.
+- **En 4.9.0 – Arcade Edition** · Interface sombre, accents cyan et ambre, bandeau arcade illustré, raccourcis consoles et grille de miniatures couleur. Dans **Jeux**, sélectionnez une miniature pour voir le logo original et son aperçu simulé DMD 128 × 32. **Vue liste** conserve la présentation précédente. Pendant la collecte, la liste dynamique reste disponible.
 - **En 4.8.13** · L’onglet **Suivi** affiche un tableau local par système, avec état, gamelist, catalogue, logos présents et manquants, couvertures, derniers passages de recherche et dates ZIP. Tri par colonne, filtres, export CSV complet ou filtré et recalcul automatique à l’ouverture, sans scraping. Les listes indisponibles sont indiquées par un tiret.
 - **En 4.8.12** · Dans **Collecte → ZIP seuls**, recréez les archives du système actif, des cibles cochées ou de tous les systèmes de la liste courante. YODO utilise les logos locaux sans relancer les recherches. **Ouvrir ZIP_auto** donne accès aux archives et à leur fichier de suivi.
 - **Étape 4** · Les propositions du même groupe sont signalées par une étoile et placées en tête. Un seul visuel est précoché par ROM en privilégiant la même génération, puis la plus proche dans la même catégorie. Sans génération comparable, le choix reste manuel. Pour les micros et l’arcade, le regroupement repose sur la famille ou l’époque. Vérifiez les images avant de valider.
@@ -28,7 +29,7 @@
 - Dans **Jeux**, suivez les nouveaux logos pendant la collecte.
 - **Tout lancer** analyse aussi `A_verifier` et les variantes locales avant ScreenScraper. Les associations ambiguës restent à vérifier.
 
-[Télécharger la mise à jour Desktop 4.9.0](https://github.com/dodoche2638/recalbox-logos-dmd/raw/refs/heads/main/YODO_4.9.0_Desktop_Windows.zip) · Pour une installation manuelle, suivez la notice Installation.txt du ZIP. Cette mise à jour nécessite une installation Bureau avec Demarrage.py. Il ne fonctionne pas sur la version 4.7.x.
+[Télécharger la mise à jour Desktop 4.9.1](https://github.com/dodoche2638/recalbox-logos-dmd/raw/refs/heads/main/YODO_4.9.1_Desktop_Windows.zip) · Pour une installation manuelle, suivez la notice Installation.txt du ZIP. Cette mise à jour nécessite une installation Bureau avec Demarrage.py. Elle ne fonctionne pas sur la version 4.7.x.
 
 ## YODO Wheels 4.7.x · Ancienne édition
 
