@@ -1,6 +1,6 @@
 # Logos de jeux pour Recalbox
 
-## YODO Wheels Desktop 4.9.7 · Arcade Edition · Windows 64 bits
+## YODO Wheels Desktop 4.9.8 · Arcade Edition · Windows 64 bits
 
 [![Télécharger YODO Wheels 4.9.7 pour Windows 64 bits](telecharger-yodo.svg)](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.9.7/YODO_Wheels_4.9.7_Windows_x64.exe)
 
@@ -13,9 +13,11 @@
 
 </details>
 
-**Mise à jour 4.9.7 pour les installations Bureau 4.8.x à 4.9.6** · Fermez YODO puis relancez votre EXE avec Internet. Acceptez la mise à jour proposée. Les catalogues et les collections restent en place.
+**Mise à jour 4.9.8 pour les installations Bureau 4.8.x à 4.9.7** · Fermez YODO puis relancez votre EXE avec Internet. Acceptez la mise à jour proposée. Les catalogues et les collections restent en place.
 
-- **Nouveau en 4.9.7 · Suivi** · Comparez les **Fichiers listés**, les **Noms distincts** et les fiches du **Catalogue**. Le filtre **Fichiers > fiches** affiche les systèmes où la gamelist dépasse le catalogue. Double-cliquez sur une ligne pour comprendre l’écart. Une fiche peut correspondre à plusieurs disques. Les références peuvent aussi être incomplètes.
+- **Nouveau en 4.9.8 · Collecte** · Une coche indique le choix actif. **Selon ma gamelist** relit les listes du partage Recalbox et limite la collecte à ces jeux. **Selon le catalogue officiel** utilise les références disponibles dans YODO, ajouts locaux compris.
+- **Suivi du réseau** · Cliquez sur **Actualiser toutes les gamelists réseau** pour vérifier les fichiers et leurs dates de dernière lecture réussie. En cas de coupure, le dernier relevé est conservé. Une liste valide vide remet son compteur à zéro. **Synchroniser au démarrage** est désactivé par défaut. Cette lecture ne lance aucune recherche de logos.
+- **En 4.9.7 · Suivi** · Comparez les **Fichiers listés**, les **Noms distincts** et les fiches du **Catalogue**. Le filtre **Fichiers > fiches** affiche les systèmes où la gamelist dépasse le catalogue. Double-cliquez sur une ligne pour comprendre l’écart. Une fiche peut correspondre à plusieurs disques. Les références peuvent aussi être incomplètes.
 - **Amiga 600 et 1200** · Sur les 45 580 fiches communes, la vue du 600 en affiche 42 589 par défaut. Les éditions mixtes et les titres sans indication restent visibles. Cochez **Amiga 600 • Inclure les éditions AGA** dans **Suivi** pour retrouver la liste complète. Ce réglage est mémorisé et laisse les gamelists personnelles intactes.
 - **Import et actualisation** · Un chemin de ROM répété compte une fois. Les sous-dossiers sont conservés lors de l’import XML. Réimportez le XML d’origine si un ancien import a perdu les sous-dossiers. Une liste réseau vide remet son compteur à zéro. En cas d’erreur de lecture, le dernier relevé est conservé. Les imports de packs distinguent mieux les variantes de même nom.
 - **Depuis la 4.9.6 · 164 catalogues intégrés** · Les 378 192 références s’installent au premier lancement sans pack ZIP à ajouter. Ouvrez **Suivi** et choisissez **Catalogue** pour les consulter, même si vous avez déjà une gamelist. La mise en place conserve les titres locaux et les logos. Elle ne lance aucune recherche de logos.
@@ -45,7 +47,7 @@
 - Dans **Jeux**, suivez les nouveaux logos pendant la collecte.
 - **Tout lancer** analyse aussi `A_verifier` et les variantes locales avant ScreenScraper. Les associations ambiguës restent à vérifier.
 
-[Télécharger la mise à jour Desktop 4.9.7](https://github.com/dodoche2638/recalbox-logos-dmd/raw/refs/heads/main/YODO_4.9.7_Desktop_Windows.zip) · Pour une installation manuelle, suivez la notice Installation.txt du ZIP. Cette mise à jour nécessite une installation Bureau avec Demarrage.py. Elle ne fonctionne pas sur la version 4.7.x.
+[Télécharger la mise à jour Desktop 4.9.8](https://github.com/dodoche2638/recalbox-logos-dmd/raw/refs/heads/main/YODO_4.9.8_Desktop_Windows.zip) · Pour une installation manuelle, suivez la notice Installation.txt du ZIP. Cette mise à jour nécessite une installation Bureau avec Demarrage.py. Elle ne fonctionne pas sur la version 4.7.x.
 
 ## YODO Wheels 4.7.x · Ancienne édition
 
