@@ -1,6 +1,6 @@
 # Logos de jeux pour Recalbox
 
-## YODO Wheels Desktop 4.9.10 · Arcade Edition · Windows 64 bits
+## YODO Wheels Desktop 4.9.11 · Arcade Edition · Windows 64 bits
 
 [![Télécharger YODO Wheels 4.9.10 pour Windows 64 bits](telecharger-yodo.svg)](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.9.10/YODO_Wheels_4.9.10_Windows_x64.exe)
 
@@ -13,18 +13,20 @@
 
 </details>
 
-**Mise à jour 4.9.10 pour les installations Bureau 4.8.x à 4.9.9** · Fermez YODO puis relancez votre EXE avec Internet. Acceptez la mise à jour proposée. Les catalogues et les collections restent en place.
+**Mise à jour 4.9.11 pour les installations Bureau 4.8.x à 4.9.10** · Fermez YODO puis relancez votre EXE avec Internet. Acceptez la mise à jour proposée. Les catalogues et les collections restent en place.
 
-- **Nouveau en 4.9.10 · File d’attente** · Dans **Suivi**, sélectionnez une ou plusieurs lignes avec Ctrl ou Maj. Un clic droit permet d’ajouter, de passer en priorité ou de retirer des systèmes. Cliquez sur **Lancer la file d’attente**. Les modifications restent possibles pendant la collecte, jusqu’à la phase finale. Les files Catalogue et Gamelists réseau sont enregistrées séparément selon le choix dans Collecte.
+- **Nouveau en 4.9.11 · Vues des catalogues** · Dans **Suivi → Vues des catalogues**, choisissez **Intégral**, **Principal** ou **Personnalisé**. Un clic droit sur un système permet de choisir une exception, de prévisualiser le nombre de fiches et d’exporter les correspondances ROM et CRC. La vue intégrale reste active par défaut. Les catégories et regroupements dépendent des indications disponibles dans les sources.
+- **Catalogues et arcade** · 2 450 fiches ajoutées dans sept catalogues, dont 2 191 pour PICO-8. Les 30 DAT arcade Recalbox sont accessibles par clic droit sur les systèmes concernés. Choisissez la liste correspondant au cœur installé. Les anciennes références et les logos restent disponibles.
+- **En 4.9.10 · File d’attente** · Dans **Suivi**, sélectionnez une ou plusieurs lignes avec Ctrl ou Maj. Un clic droit permet d’ajouter, de passer en priorité ou de retirer des systèmes. Cliquez sur **Lancer la file d’attente**. Les modifications restent possibles pendant la collecte, jusqu’à la phase finale. Les files Catalogue et Gamelists réseau sont enregistrées séparément selon le choix dans Collecte.
 - **En 4.9.9 · Sélection des systèmes** · Dans **Collecte → Système actif**, choisissez un système, **Ma sélection personnalisée** ou **Tous les systèmes**. Le bouton **Modifier ma sélection** ouvre la liste des cibles. Les choix sont conservés sur le PC. En mode gamelist, seuls les systèmes disposant d’une liste chargée sont disponibles.
 - **Rapproches** · Lancez la recherche sur plusieurs systèmes et consultez les propositions séparément dans **À vérifier**. L’ancien onglet **Étape 4** s’appelle désormais **Recherche dans d’autres systèmes**.
-- **Aide → Historique des versions** · Retrouvez hors ligne les nouveautés des 20 versions documentées de la 4.7.6 à la 4.9.10. Certaines versions intermédiaires ne disposent pas de notes vérifiées.
+- **Aide → Historique des versions** · Retrouvez hors ligne les nouveautés des 21 versions documentées de la 4.7.6 à la 4.9.11. Certaines versions intermédiaires ne disposent pas de notes vérifiées.
 - **En 4.9.8 · Collecte** · Une coche indique le choix actif. **Selon ma gamelist** relit les listes du partage Recalbox et limite la collecte à ces jeux. **Selon le catalogue officiel** utilise les références disponibles dans YODO, ajouts locaux compris.
 - **Suivi du réseau** · Cliquez sur **Actualiser toutes les gamelists réseau** pour vérifier les fichiers et leurs dates de dernière lecture réussie. En cas de coupure, le dernier relevé est conservé. Une liste valide vide remet son compteur à zéro. **Synchroniser au démarrage** est désactivé par défaut. Cette lecture ne lance aucune recherche de logos.
 - **En 4.9.7 · Suivi** · Comparez les **Fichiers listés**, les **Noms distincts** et les fiches du **Catalogue**. Le filtre **Fichiers > fiches** affiche les systèmes où la gamelist dépasse le catalogue. Double-cliquez sur une ligne pour comprendre l’écart. Une fiche peut correspondre à plusieurs disques. Les références peuvent aussi être incomplètes.
 - **Amiga 600 et 1200** · Sur les 45 580 fiches communes, la vue du 600 en affiche 42 589 par défaut. Les éditions mixtes et les titres sans indication restent visibles. Cochez **Amiga 600 • Inclure les éditions AGA** dans **Suivi** pour retrouver la liste complète. Ce réglage est mémorisé et laisse les gamelists personnelles intactes.
 - **Import et actualisation** · Un chemin de ROM répété compte une fois. Les sous-dossiers sont conservés lors de l’import XML. Réimportez le XML d’origine si un ancien import a perdu les sous-dossiers. Une liste réseau vide remet son compteur à zéro. En cas d’erreur de lecture, le dernier relevé est conservé. Les imports de packs distinguent mieux les variantes de même nom.
-- **Depuis la 4.9.6 · 164 catalogues intégrés** · Les 378 192 références s’installent au premier lancement sans pack ZIP à ajouter. Ouvrez **Suivi** et choisissez **Catalogue** pour les consulter, même si vous avez déjà une gamelist. La mise en place conserve les titres locaux et les logos. Elle ne lance aucune recherche de logos.
+- **164 catalogues intégrés** · Les 380 642 références s’installent au premier lancement sans pack ZIP à ajouter. Ouvrez **Suivi** et choisissez **Catalogue** pour les consulter, même si vous avez déjà une gamelist. La mise en place conserve les titres locaux et les logos. Elle ne lance aucune recherche de logos.
 - **Visual Pinball** · 2 696 identifiants de tables sont inclus. La liste est partielle et contient aussi des entrées Future Pinball. Pour **Moonlight**, utilisez la gamelist de votre PC.
 - **Identification des ROM** · Tous les titres et les noms de ROM sont dans la mise à jour. Lors d’une mise à jour depuis une version antérieure, YODO récupère une fois l’index des CRC et tailles depuis GitHub et vérifie son intégrité. En cas de coupure, les listes restent utilisables. **Actualiser tous les catalogues** permet de récupérer le complément ultérieurement.
 - **En 4.9.5 · Suivi** · Choisissez **Automatique** pour privilégier la gamelist non vide de chaque système ou sélectionnez **Gamelist** ou **Catalogue** pour suivre uniquement cette liste. Le choix reste mémorisé et s’applique aux exports CSV sans changer la collecte. Deux colonnes indiquent la source et la date du catalogue.
@@ -51,7 +53,7 @@
 - Dans **Jeux**, suivez les nouveaux logos pendant la collecte.
 - **Tout lancer** analyse aussi `A_verifier` et les variantes locales avant ScreenScraper. Les associations ambiguës restent à vérifier.
 
-[Télécharger la mise à jour Desktop 4.9.10](https://github.com/dodoche2638/recalbox-logos-dmd/raw/refs/heads/main/YODO_4.9.10_Desktop_Windows.zip) · Pour une installation manuelle, suivez la notice Installation.txt du ZIP. Cette mise à jour nécessite une installation Bureau avec Demarrage.py. Elle ne fonctionne pas sur la version 4.7.x.
+[Télécharger la mise à jour Desktop 4.9.11](https://github.com/dodoche2638/recalbox-logos-dmd/raw/refs/heads/main/YODO_4.9.11_Desktop_Windows.zip) · Pour une installation manuelle, suivez la notice Installation.txt du ZIP. Cette mise à jour nécessite une installation Bureau avec Demarrage.py. Elle ne fonctionne pas sur la version 4.7.x.
 
 ## YODO Wheels 4.7.x · Ancienne édition
 
