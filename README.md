@@ -2,14 +2,14 @@
 
 ## YODO Wheels Desktop 4.9.8 · Arcade Edition · Windows 64 bits
 
-[![Télécharger YODO Wheels 4.9.7 pour Windows 64 bits](telecharger-yodo.svg)](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.9.7/YODO_Wheels_4.9.7_Windows_x64.exe)
+[![Télécharger YODO Wheels 4.9.8 pour Windows 64 bits](telecharger-yodo.svg)](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.9.8/YODO_Wheels_4.9.8_Windows_x64.exe)
 
-**Première installation** · [Télécharger YODO Wheels 4.9.7 pour Windows 64 bits (33,8 Mio)](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.9.7/YODO_Wheels_4.9.7_Windows_x64.exe). Placez l’EXE dans un dossier vide accessible en écriture, puis lancez-le. Le programme contient les 164 catalogues et l’index de rapprochement. Aucun ZIP supplémentaire à installer.
+**Première installation** · [Télécharger YODO Wheels 4.9.8 pour Windows 64 bits (33,8 Mio)](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.9.8/YODO_Wheels_4.9.8_Windows_x64.exe). Placez l’EXE dans un dossier vide accessible en écriture, puis lancez-le. Le programme contient les 164 catalogues et l’index de rapprochement. Aucun ZIP supplémentaire à installer.
 
 <details>
 <summary>Vérifier le fichier téléchargé (SHA-256)</summary>
 
-`18a6f7441e36f94427f0f21fd035a0e2f72509b44970624b17b936d163f5e463`
+`5856519bf9db39de7543835c2a18202c7f743e57efb012fac0eb717fec51cafd`
 
 </details>
 
