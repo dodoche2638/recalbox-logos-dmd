@@ -1,0 +1,44 @@
+name: Publier YODO Wheels 4.9.7
+on:
+  push:
+    branches: [yodo-wheels-4.9.7]
+    paths: ['.github/workflows/publication-497.yml']
+permissions:
+  contents: write
+jobs:
+  publier:
+    if: github.repository == 'dodoche2638/recalbox-logos-dmd'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      VERSION_COMMIT: 8d10e8a1b601f214e74fcaa417f3c7ba693cdbb1
+    steps:
+      - name: Récupérer et vérifier les ressources publiques
+        run: |
+          set -euo pipefail
+          get() {
+            curl -fsSL --retry 3 --retry-all-errors --max-time 60 "$1" -o "$2"
+          }
+          src="https://raw.githubusercontent.com/$GITHUB_REPOSITORY"
+          get "$src/$GITHUB_SHA/assembler497.py" assembler497.py
+          get "$src/$VERSION_COMMIT/YODO_4.9.7_Desktop_Windows.zip" YODO_4.9.7_Desktop_Windows.zip
+          get "$src/$VERSION_COMMIT/YODO_Identification_496.xz" YODO_Identification_496.xz
+          get "https://github.com/$GITHUB_REPOSITORY/releases/download/v4.8.8/YODO_Wheels_4.8.8_Public.exe" YODO_Wheels_4.8.8_Public.exe
+          sha256sum -c <<'END'
+          91cff1b6a2d438da442f94f8c73f2d8dccbd66c6e1c53db3c458a769021826ee  assembler497.py
+          ffb9c30ec47b0897157ec710ee5be83961dc08b1646dc64a49e1026d164395f8  YODO_4.9.7_Desktop_Windows.zip
+          55867c31f91f9a03fdebad3eb514fcc1d1f949bbea01d038ec47d36b84a4d1f3  YODO_Identification_496.xz
+          bee52a2ab65fee1bd009873863b0bba701ad48508eee67a8f54b7b76c3eae69f  YODO_Wheels_4.8.8_Public.exe
+          END
+      - name: Assembler et comparer le programme Windows au fichier testé
+        run: |
+          set -euo pipefail
+          python3 -I assembler497.py
+          echo "18a6f7441e36f94427f0f21fd035a0e2f72509b44970624b17b936d163f5e463  YODO_Wheels_4.9.7_Windows_x64.exe" | sha256sum -c -
+      - name: Publier la version Windows complète
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create v4.9.7 YODO_Wheels_4.9.7_Windows_x64.exe --repo "$GITHUB_REPOSITORY" --target "$VERSION_COMMIT" --title "YODO Wheels 4.9.7 · Windows 64 bits" --notes "Suivi distingue les fichiers, les noms de jeux et les fiches du catalogue. Un double-clic explique les écarts. La vue Amiga 600 masque 2 991 éditions identifiées par une mention AGA explicite. Pour retrouver les 45 580 fiches communes, cochez Amiga 600 • Inclure les éditions AGA dans Suivi. Les gamelists personnelles sont conservées. Les imports et les compteurs des listes vides sont corrigés. Pour la mise à jour, relancez votre EXE habituel avec Internet. Pour une première installation, placez le nouvel EXE dans un dossier vide accessible en écriture. Les 164 catalogues sont inclus."
+          gh release view v4.9.7 --repo "$GITHUB_REPOSITORY" --json url,assets --jq '[.url, .assets[] | .]'
