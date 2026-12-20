@@ -1,0 +1,44 @@
+name: Publier YODO Wheels 4.9.6
+on:
+  push:
+    branches: [yodo-wheels-4.9.6]
+    paths: ['.github/workflows/publication-496.yml']
+permissions:
+  contents: write
+jobs:
+  publier:
+    if: github.repository == 'dodoche2638/recalbox-logos-dmd'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      VERSION_COMMIT: 2e05ad0b0d6c7fcd957c52d76259f648da8ccfa7
+    steps:
+      - name: Récupérer et vérifier les ressources publiques
+        run: |
+          set -euo pipefail
+          get() {
+            curl -fsSL --retry 3 --retry-all-errors --max-time 60 "$1" -o "$2"
+          }
+          src="https://raw.githubusercontent.com/$GITHUB_REPOSITORY"
+          get "$src/$GITHUB_SHA/assembler496.py" assembler496.py
+          get "$src/$VERSION_COMMIT/YODO_4.9.6_Desktop_Windows.zip" YODO_4.9.6_Desktop_Windows.zip
+          get "$src/$VERSION_COMMIT/YODO_Identification_496.xz" YODO_Identification_496.xz
+          get "https://github.com/$GITHUB_REPOSITORY/releases/download/v4.8.8/YODO_Wheels_4.8.8_Public.exe" YODO_Wheels_4.8.8_Public.exe
+          sha256sum -c <<'END'
+          7b15817a2aec07672cbfc3b2595bdf3c47682455ec376374f59e6ae0dcd24368  assembler496.py
+          3f7d9084871e1334edc197a8439cf603c8a65872ccd864d3e95abc76af1ef27f  YODO_4.9.6_Desktop_Windows.zip
+          55867c31f91f9a03fdebad3eb514fcc1d1f949bbea01d038ec47d36b84a4d1f3  YODO_Identification_496.xz
+          bee52a2ab65fee1bd009873863b0bba701ad48508eee67a8f54b7b76c3eae69f  YODO_Wheels_4.8.8_Public.exe
+          END
+      - name: Assembler et comparer le programme Windows au fichier testé
+        run: |
+          set -euo pipefail
+          python3 -I assembler496.py
+          echo "e21aa4f16c05ef6afbad66a6fafbc240f73f3ccb9b057ea7a612e8d784abb517  YODO_Wheels_4.9.6_Windows_x64.exe" | sha256sum -c -
+      - name: Publier la version Windows complète
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create v4.9.6 YODO_Wheels_4.9.6_Windows_x64.exe --repo "$GITHUB_REPOSITORY" --target "$VERSION_COMMIT" --title "YODO Wheels 4.9.6 · Windows 64 bits" --notes "164 catalogues intégrés, dont Visual Pinball. Les 378 192 références et l’index de rapprochement sont inclus dans cet EXE. Pour une première installation, lancez-le dans un dossier vide accessible en écriture. Si vous avez déjà la version Bureau, relancez votre EXE habituel et acceptez la mise à jour. Aucun pack séparé à installer. Les listes sont indicatives et certaines tables proviennent de Future Pinball."
+          gh release view v4.9.6 --repo "$GITHUB_REPOSITORY" --json url,assets --jq '[.url, .assets[] | .]'
