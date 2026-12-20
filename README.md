@@ -1,10 +1,10 @@
 # Logos de jeux pour Recalbox
 
-## YODO Wheels Desktop 4.9.5 · Arcade Edition · Windows 64 bits
+## YODO Wheels Desktop 4.9.6 · Arcade Edition · Windows 64 bits
 
 [![Télécharger YODO Wheels 4.8.8 pour Windows 64 bits](telecharger-yodo.svg)](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.8.8/YODO_Wheels_4.8.8_Public.exe)
 
-**Première installation** · [Télécharger l’EXE public complet (27,6 Mio)](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.8.8/YODO_Wheels_4.8.8_Public.exe). Placez-le dans un dossier où vous pouvez écrire, puis lancez-le. YODO crée ses dossiers à côté de l’EXE. L’édition publique est fournie sans les catalogues privés. Après la mise à jour, ouvrez **Suivi** pour obtenir les catalogues en ligne ou importer un pack local. Vous pouvez aussi utiliser **Lire mes gamelists** dans **Collecte**.
+**Première installation** · [Télécharger le lanceur Windows 64 bits (27,6 Mio)](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.8.8/YODO_Wheels_4.8.8_Public.exe). Placez-le dans un dossier accessible en écriture. Au premier lancement avec Internet, acceptez la mise à jour de la 4.8.8 vers la 4.9.6. YODO installe les catalogues automatiquement.
 
 <details>
 <summary>Vérifier le fichier téléchargé (SHA-256)</summary>
@@ -13,11 +13,14 @@
 
 </details>
 
-**Mise à jour 4.9.5 pour les installations Bureau 4.8.x à 4.9.4** · Fermez YODO puis relancez votre EXE avec Internet. Acceptez la mise à jour proposée. Les catalogues et les collections restent en place.
+**Mise à jour 4.9.6 pour les installations Bureau 4.8.x à 4.9.5** · Fermez YODO puis relancez votre EXE avec Internet. Acceptez la mise à jour proposée. Les catalogues et les collections restent en place.
 
-- **Nouveau en 4.9.5 · Suivi** · Choisissez **Automatique** pour privilégier la gamelist non vide de chaque système ou sélectionnez **Gamelist** ou **Catalogue** pour suivre uniquement cette liste. Le choix reste mémorisé et s’applique aux exports CSV sans changer la collecte. Deux colonnes indiquent la source et la date du catalogue.
+- **Nouveau en 4.9.6 · 164 catalogues intégrés** · Les 378 192 références s’installent au premier lancement sans pack ZIP à ajouter. Ouvrez **Suivi** et choisissez **Catalogue** pour les consulter, même si vous avez déjà une gamelist. La mise en place conserve les titres locaux et les logos. Elle ne lance aucune recherche de logos.
+- **Visual Pinball** · 2 696 identifiants de tables sont inclus. La liste est partielle et contient aussi des entrées Future Pinball. Pour **Moonlight**, utilisez la gamelist de votre PC.
+- **Identification des ROM** · Tous les titres et les noms de ROM sont dans la mise à jour. Pour compléter les rapprochements, YODO récupère une fois l’index des CRC et tailles depuis GitHub et vérifie son intégrité. En cas de coupure, les listes restent utilisables. **Actualiser tous les catalogues** permet de récupérer le complément ultérieurement.
+- **En 4.9.5 · Suivi** · Choisissez **Automatique** pour privilégier la gamelist non vide de chaque système ou sélectionnez **Gamelist** ou **Catalogue** pour suivre uniquement cette liste. Le choix reste mémorisé et s’applique aux exports CSV sans changer la collecte. Deux colonnes indiquent la source et la date du catalogue.
 - **Actualiser tous les catalogues** · Ce bouton complète les listes de jeux sur demande, sans recherche de logos. Des sources sont configurées pour 164 systèmes, dont 62 nouvelles correspondances. Les références communautaires et les listes de [MAME](https://github.com/mamedev/mame/tree/master/hash) complètent les [DAT Libretro](https://github.com/libretro/libretro-database). Certaines listes sont partielles. Pour Moonlight, utilisez la gamelist de votre PC. **Actualiser** vérifie uniquement les changements locaux.
-- **Importer un pack ZIP** · Dans **Suivi**, sélectionnez votre pack YODO contenant les fichiers `<système>/Catalogue_Complet.csv`. Pour l’import au démarrage, placez votre pack de données nommé `YODO_Catalogues_164.zip` à côté de l’EXE, sans le décompresser. Après un import réussi, le même fichier reste ignoré tant qu’il ne change pas. Les catalogues détaillés restent sur votre PC.
+- **Importer un pack ZIP** · Cette option de **Suivi** reste disponible pour ajouter vos propres listes au format YODO. Les gamelists et les accès personnels ne font pas partie de la mise à jour.
 - **En 4.9.4 · Infobulles** · Laissez la souris une demi-seconde sur un bouton, une case, une liste ou un champ pour afficher son rôle. L’aide explique les dix modes de recherche et précise quels jeux seront concernés par les sélections groupées. Dans **Suivi**, survolez un en-tête pour comprendre la colonne. Déplacez le pointeur hors de l’option pour fermer l’infobulle.
 - **En 4.9.3 · Texte noir sur DMD** · En **mode 9 – Qualité**, YODO propose une version claire des logos sombres, y compris les titres en lettres fines. Les lettres noires sur fond transparent deviennent blanches. Sur un fond sombre intégré au logo, YODO inverse les traits quand il peut les distinguer du fond. Les aplats uniformes et les animations sont exclus de l’inversion.
 - **Comparer avant de remplacer** · Cliquez sur **Inversions disponibles**, puis sur **Comparer** pour voir les deux rendus simulés sur un DMD 128 × 32. **Comparer +** permet de choisir entre l’inversion et un autre logo. Changer de proposition décoche le jeu. Cochez les résultats à conserver, puis cliquez sur **Remplacer la sélection** et confirmez. Les originaux sont sauvegardés dans `Sauvegardes_logos`.
@@ -39,7 +42,7 @@
 - Dans **Jeux**, suivez les nouveaux logos pendant la collecte.
 - **Tout lancer** analyse aussi `A_verifier` et les variantes locales avant ScreenScraper. Les associations ambiguës restent à vérifier.
 
-[Télécharger la mise à jour Desktop 4.9.5](https://github.com/dodoche2638/recalbox-logos-dmd/raw/refs/heads/main/YODO_4.9.5_Desktop_Windows.zip) · Pour une installation manuelle, suivez la notice Installation.txt du ZIP. Cette mise à jour nécessite une installation Bureau avec Demarrage.py. Elle ne fonctionne pas sur la version 4.7.x.
+[Télécharger la mise à jour Desktop 4.9.6](https://github.com/dodoche2638/recalbox-logos-dmd/raw/refs/heads/main/YODO_4.9.6_Desktop_Windows.zip) · Pour une installation manuelle, suivez la notice Installation.txt du ZIP. Cette mise à jour nécessite une installation Bureau avec Demarrage.py. Elle ne fonctionne pas sur la version 4.7.x.
 
 ## YODO Wheels 4.7.x · Ancienne édition
 
@@ -104,7 +107,9 @@ Chaque vignette montre des logos de jeux du système indiqué, agrandis pour voi
 
 Références : [compatibilité officielle Recalbox](https://wiki.recalbox.com/en/hardware-compatibility/emulators-compatibility) et [identifiants officiels des thèmes](https://theme-studio.recalbox.com/doc?tout=1). Les identifiants de thème récents peuvent nécessiter une confirmation du chemin ROM et de la disponibilité selon la version. Les collections virtuelles ne sont pas ajoutées ; les ports restent regroupés sous `ports`.
 
-**Catalogues de référence : 164 / 165 systèmes renseignés, 1 non applicable (Moonlight).** Sources : Libretro Database, TOSEC, DAT Recalbox, MAME, TeknoParrot, Hypseus, références communautaires et export VPS fourni. Les nombres comptent les titres distincts (ou MasterID pour Visual Pinball), variantes incluses ; ils ne sont pas un recensement exhaustif. Les 21 listes partielles sont marquées « partiel », sans pourcentage de couverture catalogue. Amiga 600 et 1200 partagent le même catalogue non filtré. La couverture gamelist = GIF créés / entrées de la gamelist. La couverture catalogue est un ratio indicatif sans rapprochement individuel ; N.C. signifie non comparable. Moonlight dépend de la bibliothèque PC. L’index est publié, mais les catalogues détaillés sont conservés localement en attendant vérification des droits de redistribution.
+**Catalogues de référence pour 164 des 165 systèmes** · Moonlight dépend du PC. Les données proviennent de Libretro Database, TOSEC, DAT Recalbox, MAME, TeknoParrot, Hypseus, références communautaires et de l’export VPS fourni. Les nombres comptent les titres distincts (ou MasterID pour Visual Pinball), variantes incluses ; ils ne sont pas un recensement exhaustif. Les 21 listes partielles sont marquées « partiel », sans pourcentage de couverture catalogue. Amiga 600 et 1200 partagent le même catalogue non filtré. La couverture gamelist = GIF créés / entrées de la gamelist. La couverture catalogue est un ratio indicatif sans rapprochement individuel ; N.C. signifie non comparable. Moonlight dépend de la bibliothèque PC. La version Desktop 4.9.6 contient les listes de référence. Les fichiers XML personnels et les ROM ne sont pas inclus.
+
+**Attribution des catalogues** · La compilation YODO reprend les titres, noms de ROM, CRC et tailles disponibles, avec dédoublonnage par système et compression. Merci aux contributeurs de [Libretro Database](https://github.com/libretro/libretro-database) et des [listes MAME](https://github.com/mamedev/mame/tree/master/hash) ([CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)). Les adaptations des données Libretro et les contributions de YODO à cette compilation sont diffusées sous [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr). Les tables de [Virtual Pinball Spreadsheet](https://virtualpinballspreadsheet.github.io/export) sont regroupées par MasterID. Les autres sources conservent leurs conditions respectives.
 
 Les dossiers non traités sont préparés pour recevoir des contributions ; ils ne contiennent pas encore de pack validé. Un dossier traité peut encore contenir des logos manquants. Les tirets indiquent que les données ne sont pas encore renseignées. Les totaux reprennent le tableau de suivi Excel ; ils incluent les entrées non jouables (BIOS, etc.) lorsqu'elles figurent dans les listes de manquants.
 
