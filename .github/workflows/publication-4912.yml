@@ -1,0 +1,45 @@
+name: Publier YODO Wheels 4.9.12
+on:
+  push:
+    branches: [yodo-wheels-4.9.12]
+    paths: ['.github/workflows/publication-4912.yml']
+permissions:
+  contents: write
+jobs:
+  publier:
+    if: github.repository == 'dodoche2638/recalbox-logos-dmd'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      VERSION_COMMIT: f61ac7129c683c1d73602d2f37e4b5f72b7ab2ff
+    steps:
+      - name: Récupérer et vérifier les ressources publiques
+        run: |
+          set -euo pipefail
+          get() {
+            curl -fsSL --retry 3 --retry-all-errors --max-time 60 "$1" -o "$2"
+          }
+          src="https://raw.githubusercontent.com/$GITHUB_REPOSITORY"
+          get "$src/$GITHUB_SHA/assembler4912.py" assembler4912.py
+          get "$src/$VERSION_COMMIT/YODO_4.9.12_Desktop_Windows.zip" YODO_4.9.12_Desktop_Windows.zip
+          get "$src/$VERSION_COMMIT/YODO_Identification_496.xz" YODO_Identification_496.xz
+          get "https://github.com/$GITHUB_REPOSITORY/releases/download/v4.8.8/YODO_Wheels_4.8.8_Public.exe" YODO_Wheels_4.8.8_Public.exe
+          sha256sum -c <<'END'
+          3f975667f4e4f93a7f4248db0f831f7e765c1bb7805cf4b9ba2ee4d910d65980  assembler4912.py
+          2ac4c5a49f350c66396c1481a38465ffcbff363fe5c76792b5f48e22517888dc  YODO_4.9.12_Desktop_Windows.zip
+          55867c31f91f9a03fdebad3eb514fcc1d1f949bbea01d038ec47d36b84a4d1f3  YODO_Identification_496.xz
+          bee52a2ab65fee1bd009873863b0bba701ad48508eee67a8f54b7b76c3eae69f  YODO_Wheels_4.8.8_Public.exe
+          END
+      - name: Assembler et comparer le programme Windows au fichier testé
+        run: |
+          set -euo pipefail
+          python3 -I assembler4912.py
+          echo "749cfeee73d2ea38c2ae7c124ca8498297a7614f4eaf5ecfca8c9cc5149cdbdf  YODO_Wheels_4.9.12_Windows_x64.exe" | sha256sum -c -
+      - name: Publier la version Windows complète
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create v4.9.12 YODO_Wheels_4.9.12_Windows_x64.exe --repo "$GITHUB_REPOSITORY" --target "$VERSION_COMMIT" --title "YODO Wheels 4.9.12 · Windows 64 bits" --notes "Corrige la validation de fin d’installation après 164 systèmes sur 164 lorsque des catalogues sont déjà complets. Relancez votre EXE habituel et acceptez la mise à jour. Conservez votre dossier Collections."
+          gh release view v4.9.12 --repo "$GITHUB_REPOSITORY" --json url,assets --jq '[.url, .assets[] | .]'
+
