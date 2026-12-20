@@ -1,0 +1,45 @@
+name: Publier YODO Wheels 4.9.11
+on:
+  push:
+    branches: [yodo-wheels-4.9.11]
+    paths: ['.github/workflows/publication-4911.yml']
+permissions:
+  contents: write
+jobs:
+  publier:
+    if: github.repository == 'dodoche2638/recalbox-logos-dmd'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      VERSION_COMMIT: fd2747bb4ab1c74f926e45fd9bda3a39d628f444
+    steps:
+      - name: Récupérer et vérifier les ressources publiques
+        run: |
+          set -euo pipefail
+          get() {
+            curl -fsSL --retry 3 --retry-all-errors --max-time 60 "$1" -o "$2"
+          }
+          src="https://raw.githubusercontent.com/$GITHUB_REPOSITORY"
+          get "$src/$GITHUB_SHA/assembler4911.py" assembler4911.py
+          get "$src/$VERSION_COMMIT/YODO_4.9.11_Desktop_Windows.zip" YODO_4.9.11_Desktop_Windows.zip
+          get "$src/$VERSION_COMMIT/YODO_Identification_496.xz" YODO_Identification_496.xz
+          get "https://github.com/$GITHUB_REPOSITORY/releases/download/v4.8.8/YODO_Wheels_4.8.8_Public.exe" YODO_Wheels_4.8.8_Public.exe
+          sha256sum -c <<'END'
+          6607dd7c2f086c70b996961dbdc88af73e02e6e4035068c7e31147df239dba98  assembler4911.py
+          c2b09aa28ba7be780eebd536cf584888fdb45c3d30b4779cae6f8d703117e1bb  YODO_4.9.11_Desktop_Windows.zip
+          55867c31f91f9a03fdebad3eb514fcc1d1f949bbea01d038ec47d36b84a4d1f3  YODO_Identification_496.xz
+          bee52a2ab65fee1bd009873863b0bba701ad48508eee67a8f54b7b76c3eae69f  YODO_Wheels_4.8.8_Public.exe
+          END
+      - name: Assembler et comparer le programme Windows au fichier testé
+        run: |
+          set -euo pipefail
+          python3 -I assembler4911.py
+          echo "00c0f5875d5e4b3e8b285e7e636b4ed0cffc1f88280ca82394934d4ea1c5e2f7  YODO_Wheels_4.9.11_Windows_x64.exe" | sha256sum -c -
+      - name: Publier la version Windows complète
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create v4.9.11 YODO_Wheels_4.9.11_Windows_x64.exe --repo "$GITHUB_REPOSITORY" --target "$VERSION_COMMIT" --title "YODO Wheels 4.9.11 · Windows 64 bits" --notes "Dans Suivi, choisissez la vue Intégral, Principal ou Personnalisé pour les 164 catalogues. Un clic droit permet de régler chaque système et de choisir le DAT arcade. Cette édition ajoute 2 450 fiches et intègre 30 DAT Recalbox. Pour mettre à jour une installation Bureau, relancez votre EXE habituel avec Internet."
+          gh release view v4.9.11 --repo "$GITHUB_REPOSITORY" --json url,assets --jq '[.url, .assets[] | .]'
+
