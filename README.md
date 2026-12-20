@@ -1,6 +1,6 @@
 # Logos de jeux pour Recalbox
 
-## YODO Wheels Desktop 4.9.6 · Arcade Edition · Windows 64 bits
+## YODO Wheels Desktop 4.9.7 · Arcade Edition · Windows 64 bits
 
 [![Télécharger YODO Wheels 4.9.6 pour Windows 64 bits](telecharger-yodo.svg)](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.9.6/YODO_Wheels_4.9.6_Windows_x64.exe)
 
@@ -13,9 +13,12 @@
 
 </details>
 
-**Mise à jour 4.9.6 pour les installations Bureau 4.8.x à 4.9.5** · Fermez YODO puis relancez votre EXE avec Internet. Acceptez la mise à jour proposée. Les catalogues et les collections restent en place.
+**Mise à jour 4.9.7 pour les installations Bureau 4.8.x à 4.9.6** · Fermez YODO puis relancez votre EXE avec Internet. Acceptez la mise à jour proposée. Les catalogues et les collections restent en place.
 
-- **Nouveau en 4.9.6 · 164 catalogues intégrés** · Les 378 192 références s’installent au premier lancement sans pack ZIP à ajouter. Ouvrez **Suivi** et choisissez **Catalogue** pour les consulter, même si vous avez déjà une gamelist. La mise en place conserve les titres locaux et les logos. Elle ne lance aucune recherche de logos.
+- **Nouveau en 4.9.7 · Suivi** · Comparez les **Fichiers listés**, les **Noms distincts** et les fiches du **Catalogue**. Le filtre **Fichiers > fiches** affiche les systèmes où la gamelist dépasse le catalogue. Double-cliquez sur une ligne pour comprendre l’écart. Une fiche peut correspondre à plusieurs disques. Les références peuvent aussi être incomplètes.
+- **Amiga 600 et 1200** · Sur les 45 580 fiches communes, la vue du 600 en affiche 42 589 par défaut. Les éditions mixtes et les titres sans indication restent visibles. Cochez **Amiga 600 • Inclure les éditions AGA** dans **Suivi** pour retrouver la liste complète. Ce réglage est mémorisé et laisse les gamelists personnelles intactes.
+- **Import et actualisation** · Un chemin de ROM répété compte une fois. Les sous-dossiers sont conservés lors de l’import XML. Réimportez le XML d’origine si un ancien import a perdu les sous-dossiers. Une liste réseau vide remet son compteur à zéro. En cas d’erreur de lecture, le dernier relevé est conservé. Les imports de packs distinguent mieux les variantes de même nom.
+- **Depuis la 4.9.6 · 164 catalogues intégrés** · Les 378 192 références s’installent au premier lancement sans pack ZIP à ajouter. Ouvrez **Suivi** et choisissez **Catalogue** pour les consulter, même si vous avez déjà une gamelist. La mise en place conserve les titres locaux et les logos. Elle ne lance aucune recherche de logos.
 - **Visual Pinball** · 2 696 identifiants de tables sont inclus. La liste est partielle et contient aussi des entrées Future Pinball. Pour **Moonlight**, utilisez la gamelist de votre PC.
 - **Identification des ROM** · Tous les titres et les noms de ROM sont dans la mise à jour. Lors d’une mise à jour depuis une version antérieure, YODO récupère une fois l’index des CRC et tailles depuis GitHub et vérifie son intégrité. En cas de coupure, les listes restent utilisables. **Actualiser tous les catalogues** permet de récupérer le complément ultérieurement.
 - **En 4.9.5 · Suivi** · Choisissez **Automatique** pour privilégier la gamelist non vide de chaque système ou sélectionnez **Gamelist** ou **Catalogue** pour suivre uniquement cette liste. Le choix reste mémorisé et s’applique aux exports CSV sans changer la collecte. Deux colonnes indiquent la source et la date du catalogue.
@@ -42,7 +45,7 @@
 - Dans **Jeux**, suivez les nouveaux logos pendant la collecte.
 - **Tout lancer** analyse aussi `A_verifier` et les variantes locales avant ScreenScraper. Les associations ambiguës restent à vérifier.
 
-[Télécharger la mise à jour Desktop 4.9.6](https://github.com/dodoche2638/recalbox-logos-dmd/raw/refs/heads/main/YODO_4.9.6_Desktop_Windows.zip) · Pour une installation manuelle, suivez la notice Installation.txt du ZIP. Cette mise à jour nécessite une installation Bureau avec Demarrage.py. Elle ne fonctionne pas sur la version 4.7.x.
+[Télécharger la mise à jour Desktop 4.9.7](https://github.com/dodoche2638/recalbox-logos-dmd/raw/refs/heads/main/YODO_4.9.7_Desktop_Windows.zip) · Pour une installation manuelle, suivez la notice Installation.txt du ZIP. Cette mise à jour nécessite une installation Bureau avec Demarrage.py. Elle ne fonctionne pas sur la version 4.7.x.
 
 ## YODO Wheels 4.7.x · Ancienne édition
 
@@ -107,7 +110,7 @@ Chaque vignette montre des logos de jeux du système indiqué, agrandis pour voi
 
 Références : [compatibilité officielle Recalbox](https://wiki.recalbox.com/en/hardware-compatibility/emulators-compatibility) et [identifiants officiels des thèmes](https://theme-studio.recalbox.com/doc?tout=1). Les identifiants de thème récents peuvent nécessiter une confirmation du chemin ROM et de la disponibilité selon la version. Les collections virtuelles ne sont pas ajoutées ; les ports restent regroupés sous `ports`.
 
-**Catalogues de référence pour 164 des 165 systèmes** · Moonlight dépend du PC. Les données proviennent de Libretro Database, TOSEC, DAT Recalbox, MAME, TeknoParrot, Hypseus, références communautaires et de l’export VPS fourni. Les nombres comptent les titres distincts (ou MasterID pour Visual Pinball), variantes incluses ; ils ne sont pas un recensement exhaustif. Les 21 listes partielles sont marquées « partiel », sans pourcentage de couverture catalogue. Amiga 600 et 1200 partagent le même catalogue non filtré. La couverture gamelist = GIF créés / entrées de la gamelist. La couverture catalogue est un ratio indicatif sans rapprochement individuel ; N.C. signifie non comparable. Moonlight dépend de la bibliothèque PC. La version Desktop 4.9.6 contient les listes de référence. Les fichiers XML personnels et les ROM ne sont pas inclus.
+**Catalogues de référence pour 164 des 165 systèmes** · Les données proviennent de Libretro Database, TOSEC, DAT Recalbox, MAME, TeknoParrot, Hypseus, sources communautaires et de l’export VPS fourni. Le tableau compte les fiches de référence, variantes incluses, ou les MasterID pour Visual Pinball. Les 21 listes signalées comme partielles n’ont pas de pourcentage de couverture catalogue. La ligne Amiga 600 reprend le filtre AGA par défaut de YODO Desktop 4.9.7. La couverture gamelist rapporte les GIF créés aux entrées de la gamelist. La couverture catalogue est un ratio indicatif sans rapprochement individuel. N.C. signifie non comparable. Moonlight dépend de la bibliothèque du PC. Les listes de référence sont intégrées à YODO Desktop. Les XML personnels et les ROM restent sur votre PC.
 
 **Attribution des catalogues** · La compilation YODO reprend les titres, noms de ROM, CRC et tailles disponibles, avec dédoublonnage par système et compression. Merci aux contributeurs de [Libretro Database](https://github.com/libretro/libretro-database) et des [listes MAME](https://github.com/mamedev/mame/tree/master/hash) ([CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)). Les adaptations des données Libretro et les contributions de YODO à cette compilation sont diffusées sous [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr). Les tables de [Virtual Pinball Spreadsheet](https://virtualpinballspreadsheet.github.io/export) sont regroupées par MasterID. Les autres sources conservent leurs conditions respectives.
 
@@ -128,7 +131,7 @@ Les taux Redump et TOSEC comparent les noms exacts des GIF publiés aux ensemble
 | [`240ptestsuite`](roms/240ptestsuite/) | 240p Test Suite | ⬜ Non traité | — | — | — | — | — | 12 (partiel) | — | N.C. | — | — |
 | [`aleck64`](roms/aleck64/) | SETA Aleck 64 | ✅ Oui | [8](roms/aleck64/Aleck64_Originaux.zip) | [26](roms/aleck64/) | 14 | 12 | [2](roms/aleck64/Jeux_manquants.txt) | 12 | 85,71 % | [100 % (12/12)](roms/aleck64/Couverture_Recalbox.csv) | S.O. | — |
 | [`alice`](roms/alice/) | Matra Alice | ✅ Oui | — | [5](roms/alice/) | 5 | 5 | [0](roms/alice/Jeux_manquants.txt) | 39 | 100,00 % | 12,82 % | S.O. | [15,63 % (5/32)](roms/alice/Couverture_TOSEC.csv) |
-| [`amiga600`](roms/amiga600/) | Commodore Amiga 600 | ✅ Oui | — | [2983](roms/amiga600/) | 2993 | 2983 | [10](roms/amiga600/Jeux_manquants.txt) | 45580 | 99,67 % | 6,54 % | — | — |
+| [`amiga600`](roms/amiga600/) | Commodore Amiga 600 | ✅ Oui | — | [2983](roms/amiga600/) | 2993 | 2983 | [10](roms/amiga600/Jeux_manquants.txt) | 42589 | 99,67 % | 7,00 % | — | — |
 | [`amiga1200`](roms/amiga1200/) | Commodore Amiga 1200 | ✅ Oui | — | [314](roms/amiga1200/) | 324 | 314 | [10](roms/amiga1200/Jeux_manquants.txt) | 45580 | 96,91 % | 0,69 % | — | — |
 | [`amigacd32`](roms/amigacd32/) | Commodore Amiga CD32 | ✅ Oui | — | [143](roms/amigacd32/) | 144 | 143 | [1](roms/amigacd32/Jeux_manquants.txt) | 470 | 99,31 % | 30,43 % | — | — |
 | [`amigacdtv`](roms/amigacdtv/) | Commodore CDTV | ✅ Oui | — | [25](roms/amigacdtv/) | 67 | 25 | [42](roms/amigacdtv/Jeux_manquants.txt) | 64 | 37,31 % | 39,06 % | — | — |
