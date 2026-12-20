@@ -1,0 +1,45 @@
+name: Publier YODO Wheels 4.9.9
+on:
+  push:
+    branches: [yodo-wheels-4.9.9]
+    paths: ['.github/workflows/publication-499.yml']
+permissions:
+  contents: write
+jobs:
+  publier:
+    if: github.repository == 'dodoche2638/recalbox-logos-dmd'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      VERSION_COMMIT: 0e5bde2311e86bc5717ef3b98946a3dfc472b0b6
+    steps:
+      - name: Récupérer et vérifier les ressources publiques
+        run: |
+          set -euo pipefail
+          get() {
+            curl -fsSL --retry 3 --retry-all-errors --max-time 60 "$1" -o "$2"
+          }
+          src="https://raw.githubusercontent.com/$GITHUB_REPOSITORY"
+          get "$src/$GITHUB_SHA/assembler499.py" assembler499.py
+          get "$src/$VERSION_COMMIT/YODO_4.9.9_Desktop_Windows.zip" YODO_4.9.9_Desktop_Windows.zip
+          get "$src/$VERSION_COMMIT/YODO_Identification_496.xz" YODO_Identification_496.xz
+          get "https://github.com/$GITHUB_REPOSITORY/releases/download/v4.8.8/YODO_Wheels_4.8.8_Public.exe" YODO_Wheels_4.8.8_Public.exe
+          sha256sum -c <<'END'
+          6babfa8bbcf837cd10ea5312b839a8d79d0f9c994e9b0ed08b2a4283e5119e73  assembler499.py
+          a08c3a9ac43ab077d15837cb48e45a09e2d912f519b3059df367561471559f72  YODO_4.9.9_Desktop_Windows.zip
+          55867c31f91f9a03fdebad3eb514fcc1d1f949bbea01d038ec47d36b84a4d1f3  YODO_Identification_496.xz
+          bee52a2ab65fee1bd009873863b0bba701ad48508eee67a8f54b7b76c3eae69f  YODO_Wheels_4.8.8_Public.exe
+          END
+      - name: Assembler et comparer le programme Windows au fichier testé
+        run: |
+          set -euo pipefail
+          python3 -I assembler499.py
+          echo "e3f5c0ba02698ad7e7b2728da724aad1ec4304cbf34ebd45fc154ffaafe54629  YODO_Wheels_4.9.9_Windows_x64.exe" | sha256sum -c -
+      - name: Publier la version Windows complète
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create v4.9.9 YODO_Wheels_4.9.9_Windows_x64.exe --repo "$GITHUB_REPOSITORY" --target "$VERSION_COMMIT" --title "YODO Wheels 4.9.9 · Windows 64 bits" --notes "Sélection personnalisée mémorisée, tous les systèmes ou un seul système dans Collecte. Rapproches traite plusieurs systèmes. Étape 4 devient Recherche dans d’autres systèmes. Historique des versions disponible dans Aide. Pour mettre à jour YODO, relancez votre EXE habituel avec Internet."
+          gh release view v4.9.9 --repo "$GITHUB_REPOSITORY" --json url,assets --jq '[.url, .assets[] | .]'
+
