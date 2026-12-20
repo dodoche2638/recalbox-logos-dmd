@@ -2,14 +2,14 @@
 
 ## YODO Wheels Desktop 4.9.6 · Arcade Edition · Windows 64 bits
 
-[![Télécharger YODO Wheels 4.8.8 pour Windows 64 bits](telecharger-yodo.svg)](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.8.8/YODO_Wheels_4.8.8_Public.exe)
+[![Télécharger YODO Wheels 4.9.6 pour Windows 64 bits](telecharger-yodo.svg)](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.9.6/YODO_Wheels_4.9.6_Windows_x64.exe)
 
-**Première installation** · [Télécharger le lanceur Windows 64 bits (27,6 Mio)](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.8.8/YODO_Wheels_4.8.8_Public.exe). Placez-le dans un dossier accessible en écriture. Au premier lancement avec Internet, acceptez la mise à jour de la 4.8.8 vers la 4.9.6. YODO installe les catalogues automatiquement.
+**Première installation** · [Télécharger YODO Wheels 4.9.6 pour Windows 64 bits (33,8 Mio)](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.9.6/YODO_Wheels_4.9.6_Windows_x64.exe). Placez l’EXE dans un dossier vide accessible en écriture, puis lancez-le. Le programme contient les 164 catalogues et l’index de rapprochement. Aucun ZIP supplémentaire à installer.
 
 <details>
 <summary>Vérifier le fichier téléchargé (SHA-256)</summary>
 
-`bee52a2ab65fee1bd009873863b0bba701ad48508eee67a8f54b7b76c3eae69f`
+`e21aa4f16c05ef6afbad66a6fafbc240f73f3ccb9b057ea7a612e8d784abb517`
 
 </details>
 
@@ -17,7 +17,7 @@
 
 - **Nouveau en 4.9.6 · 164 catalogues intégrés** · Les 378 192 références s’installent au premier lancement sans pack ZIP à ajouter. Ouvrez **Suivi** et choisissez **Catalogue** pour les consulter, même si vous avez déjà une gamelist. La mise en place conserve les titres locaux et les logos. Elle ne lance aucune recherche de logos.
 - **Visual Pinball** · 2 696 identifiants de tables sont inclus. La liste est partielle et contient aussi des entrées Future Pinball. Pour **Moonlight**, utilisez la gamelist de votre PC.
-- **Identification des ROM** · Tous les titres et les noms de ROM sont dans la mise à jour. Pour compléter les rapprochements, YODO récupère une fois l’index des CRC et tailles depuis GitHub et vérifie son intégrité. En cas de coupure, les listes restent utilisables. **Actualiser tous les catalogues** permet de récupérer le complément ultérieurement.
+- **Identification des ROM** · Tous les titres et les noms de ROM sont dans la mise à jour. Lors d’une mise à jour depuis une version antérieure, YODO récupère une fois l’index des CRC et tailles depuis GitHub et vérifie son intégrité. En cas de coupure, les listes restent utilisables. **Actualiser tous les catalogues** permet de récupérer le complément ultérieurement.
 - **En 4.9.5 · Suivi** · Choisissez **Automatique** pour privilégier la gamelist non vide de chaque système ou sélectionnez **Gamelist** ou **Catalogue** pour suivre uniquement cette liste. Le choix reste mémorisé et s’applique aux exports CSV sans changer la collecte. Deux colonnes indiquent la source et la date du catalogue.
 - **Actualiser tous les catalogues** · Ce bouton complète les listes de jeux sur demande, sans recherche de logos. Des sources sont configurées pour 164 systèmes, dont 62 nouvelles correspondances. Les références communautaires et les listes de [MAME](https://github.com/mamedev/mame/tree/master/hash) complètent les [DAT Libretro](https://github.com/libretro/libretro-database). Certaines listes sont partielles. Pour Moonlight, utilisez la gamelist de votre PC. **Actualiser** vérifie uniquement les changements locaux.
 - **Importer un pack ZIP** · Cette option de **Suivi** reste disponible pour ajouter vos propres listes au format YODO. Les gamelists et les accès personnels ne font pas partie de la mise à jour.
