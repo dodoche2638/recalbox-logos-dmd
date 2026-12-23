@@ -1,0 +1,45 @@
+name: Publier YODO Wheels 4.9.15
+on:
+  push:
+    branches: [yodo-wheels-4.9.15]
+    paths: ['.github/workflows/publication-4915.yml']
+permissions:
+  contents: write
+jobs:
+  publier:
+    if: github.repository == 'dodoche2638/recalbox-logos-dmd'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      VERSION_COMMIT: ddd79cbe22bbc1e11b52d60f9d50e639b63b3447
+    steps:
+      - name: Récupérer et vérifier les ressources publiques
+        run: |
+          set -euo pipefail
+          get() {
+            curl -fsSL --retry 3 --retry-all-errors --max-time 60 "$1" -o "$2"
+          }
+          src="https://raw.githubusercontent.com/$GITHUB_REPOSITORY"
+          get "$src/$GITHUB_SHA/assembler4915.py" assembler4915.py
+          get "$src/$VERSION_COMMIT/YODO_4.9.15_Desktop_Windows.zip" YODO_4.9.15_Desktop_Windows.zip
+          get "$src/$VERSION_COMMIT/YODO_Identification_496.xz" YODO_Identification_496.xz
+          get "https://github.com/$GITHUB_REPOSITORY/releases/download/v4.8.8/YODO_Wheels_4.8.8_Public.exe" YODO_Wheels_4.8.8_Public.exe
+          sha256sum -c <<'END'
+          b40aa9781519a1341e5e2f127733c0df5f14c9640082acd9ff5ce95dafe7c5d5  assembler4915.py
+          d2a4d9d747dbb5d3bf2a848f55c8a4a3ce35371f7b2824aa619e0323a97c34e1  YODO_4.9.15_Desktop_Windows.zip
+          55867c31f91f9a03fdebad3eb514fcc1d1f949bbea01d038ec47d36b84a4d1f3  YODO_Identification_496.xz
+          bee52a2ab65fee1bd009873863b0bba701ad48508eee67a8f54b7b76c3eae69f  YODO_Wheels_4.8.8_Public.exe
+          END
+      - name: Assembler et contrôler le programme Windows
+        run: |
+          set -euo pipefail
+          python3 -I assembler4915.py
+          sha256sum YODO_Wheels_4.9.15_Windows_x64.exe
+      - name: Publier la version Windows complète
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create v4.9.15 YODO_Wheels_4.9.15_Windows_x64.exe --repo "$GITHUB_REPOSITORY" --target "$VERSION_COMMIT" --title "YODO Wheels 4.9.15 · Windows 64 bits" --notes "Les ZIP Gamelist regroupent les logos identiques des ROMs homonymes, conservent les variantes dans Conflits et détaillent les cas dans Anomalies.csv. Utilisez ZIP seuls pour refaire le pack."
+          gh release view v4.9.15 --repo "$GITHUB_REPOSITORY" --json url,assets --jq '[.url, .assets[] | .]'
+
