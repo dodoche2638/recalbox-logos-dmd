@@ -1,20 +1,21 @@
 # Logos de jeux pour Recalbox
 
-## YODO Wheels Desktop 4.9.13 · Arcade Edition · Windows 64 bits
+## YODO Wheels Desktop 4.9.14 · Arcade Edition · Windows 64 bits
 
-[![Télécharger YODO Wheels 4.9.13 pour Windows 64 bits](telecharger-yodo.svg)](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.9.13/YODO_Wheels_4.9.13_Windows_x64.exe)
+[![Télécharger YODO Wheels 4.9.14 pour Windows 64 bits](telecharger-yodo.svg)](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.9.14/YODO_Wheels_4.9.14_Windows_x64.exe)
 
-**Première installation** · [Télécharger YODO Wheels 4.9.13 pour Windows 64 bits (34,6 Mio)](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.9.13/YODO_Wheels_4.9.13_Windows_x64.exe). Placez l’EXE dans un dossier vide accessible en écriture, puis lancez-le. Le programme contient les 164 catalogues et l’index de rapprochement. Aucun ZIP supplémentaire à installer.
+**Première installation** · [Télécharger YODO Wheels 4.9.14 pour Windows 64 bits (34,6 Mio)](https://github.com/dodoche2638/recalbox-logos-dmd/releases/download/v4.9.14/YODO_Wheels_4.9.14_Windows_x64.exe). Placez l’EXE dans un dossier vide accessible en écriture, puis lancez-le. Le programme contient les 164 catalogues et l’index de rapprochement. Aucun ZIP supplémentaire à installer.
 
 <details>
 <summary>Vérifier le fichier téléchargé (SHA-256)</summary>
 
-`08888b5b8efff81643a78b711c72724242be01727375e522f59e3444e6a65a49`
+`8152116d366206e8d66d611c0b796d287bb9b35e24e1f65851af7eee4f619f33`
 
 </details>
 
-**Mise à jour 4.9.13 pour les installations Bureau 4.8.x à 4.9.12** · Fermez YODO puis relancez votre EXE avec Internet. Acceptez la mise à jour proposée. Les catalogues et les collections restent en place.
+**Mise à jour 4.9.14 pour les installations Bureau 4.8.x à 4.9.13** · Fermez YODO puis relancez votre EXE avec Internet. Acceptez la mise à jour proposée. Les catalogues et les collections restent en place.
 
+- **4.9.14 · Export X68000** · Les noms avec un point juste avant l’extension sont conservés. Utilisez **ZIP seuls** pour actualiser les packs concernés.
 - **4.9.13 · ZIP Gamelist** · Les logos prennent le nom de la ROM dans le champ `<path>` du XML, avec leur extension d’image. Par exemple, `1943j.zip` donne `1943j.gif` pour un GIF. Dans Collecte, choisissez vos gamelists réseau puis **ZIP seuls** pour actualiser les fichiers dans `Collections/ZIP_auto` sans relancer la recherche. Les homonymes conservent leurs sous-dossiers.
 - **Correctif 4.9.12 · Fin de l’installation** · Si YODO affichait une erreur après 164 systèmes sur 164, relancez votre EXE et acceptez la mise à jour. YODO crée les listes d’ajouts manquantes pour les catalogues déjà complets et conserve les fichiers existants. Laissez la vérification se terminer sans supprimer le dossier Collections.
 - **En 4.9.11 · Vues des catalogues** · Dans **Suivi → Vues des catalogues**, choisissez **Intégral**, **Principal** ou **Personnalisé**. Un clic droit sur un système permet de choisir une exception, de prévisualiser le nombre de fiches et d’exporter les correspondances ROM et CRC. La vue intégrale reste active par défaut. Les catégories et regroupements dépendent des indications disponibles dans les sources.
@@ -22,7 +23,7 @@
 - **En 4.9.10 · File d’attente** · Dans **Suivi**, sélectionnez une ou plusieurs lignes avec Ctrl ou Maj. Un clic droit permet d’ajouter, de passer en priorité ou de retirer des systèmes. Cliquez sur **Lancer la file d’attente**. Les modifications restent possibles pendant la collecte, jusqu’à la phase finale. Les files Catalogue et Gamelists réseau sont enregistrées séparément selon le choix dans Collecte.
 - **En 4.9.9 · Sélection des systèmes** · Dans **Collecte → Système actif**, choisissez un système, **Ma sélection personnalisée** ou **Tous les systèmes**. Le bouton **Modifier ma sélection** ouvre la liste des cibles. Les choix sont conservés sur le PC. En mode gamelist, seuls les systèmes disposant d’une liste chargée sont disponibles.
 - **Rapproches** · Lancez la recherche sur plusieurs systèmes et consultez les propositions séparément dans **À vérifier**. L’ancien onglet **Étape 4** s’appelle désormais **Recherche dans d’autres systèmes**.
-- **Aide → Historique des versions** · Retrouvez hors ligne les nouveautés des 23 versions documentées de la 4.7.6 à la 4.9.13. Certaines versions intermédiaires ne disposent pas de notes vérifiées.
+- **Aide → Historique des versions** · Retrouvez hors ligne les nouveautés des 24 versions documentées de la 4.7.6 à la 4.9.14. Certaines versions intermédiaires ne disposent pas de notes vérifiées.
 - **En 4.9.8 · Collecte** · Une coche indique le choix actif. **Selon ma gamelist** relit les listes du partage Recalbox et limite la collecte à ces jeux. **Selon le catalogue officiel** utilise les références disponibles dans YODO, ajouts locaux compris.
 - **Suivi du réseau** · Cliquez sur **Actualiser toutes les gamelists réseau** pour vérifier les fichiers et leurs dates de dernière lecture réussie. En cas de coupure, le dernier relevé est conservé. Une liste valide vide remet son compteur à zéro. **Synchroniser au démarrage** est désactivé par défaut. Cette lecture ne lance aucune recherche de logos.
 - **En 4.9.7 · Suivi** · Comparez les **Fichiers listés**, les **Noms distincts** et les fiches du **Catalogue**. Le filtre **Fichiers > fiches** affiche les systèmes où la gamelist dépasse le catalogue. Double-cliquez sur une ligne pour comprendre l’écart. Une fiche peut correspondre à plusieurs disques. Les références peuvent aussi être incomplètes.
@@ -55,7 +56,7 @@
 - Dans **Jeux**, suivez les nouveaux logos pendant la collecte.
 - **Tout lancer** analyse aussi `A_verifier` et les variantes locales avant ScreenScraper. Les associations ambiguës restent à vérifier.
 
-[Télécharger la mise à jour Desktop 4.9.13](https://github.com/dodoche2638/recalbox-logos-dmd/raw/refs/heads/main/YODO_4.9.13_Desktop_Windows.zip) · Pour une installation manuelle, suivez la notice Installation.txt du ZIP. Cette mise à jour nécessite une installation Bureau avec Demarrage.py. Elle ne fonctionne pas sur la version 4.7.x.
+[Télécharger la mise à jour Desktop 4.9.14](https://github.com/dodoche2638/recalbox-logos-dmd/raw/refs/heads/main/YODO_4.9.14_Desktop_Windows.zip) · Pour une installation manuelle, suivez la notice Installation.txt du ZIP. Cette mise à jour nécessite une installation Bureau avec Demarrage.py. Elle ne fonctionne pas sur la version 4.7.x.
 
 ## YODO Wheels 4.7.x · Ancienne édition
 
