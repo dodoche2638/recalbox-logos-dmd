@@ -1,0 +1,45 @@
+name: Publier YODO Wheels 4.9.13
+on:
+  push:
+    branches: [yodo-wheels-4.9.13]
+    paths: ['.github/workflows/publication-4913.yml']
+permissions:
+  contents: write
+jobs:
+  publier:
+    if: github.repository == 'dodoche2638/recalbox-logos-dmd'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      VERSION_COMMIT: 67bdeec094a52a785d86532bc653e588ddc1c1d2
+    steps:
+      - name: Récupérer et vérifier les ressources publiques
+        run: |
+          set -euo pipefail
+          get() {
+            curl -fsSL --retry 3 --retry-all-errors --max-time 60 "$1" -o "$2"
+          }
+          src="https://raw.githubusercontent.com/$GITHUB_REPOSITORY"
+          get "$src/$GITHUB_SHA/assembler4913.py" assembler4913.py
+          get "$src/$VERSION_COMMIT/YODO_4.9.13_Desktop_Windows.zip" YODO_4.9.13_Desktop_Windows.zip
+          get "$src/$VERSION_COMMIT/YODO_Identification_496.xz" YODO_Identification_496.xz
+          get "https://github.com/$GITHUB_REPOSITORY/releases/download/v4.8.8/YODO_Wheels_4.8.8_Public.exe" YODO_Wheels_4.8.8_Public.exe
+          sha256sum -c <<'END'
+          3540cb4ad67d0df2a258341930a850888d5066b4bc6c14aeab42571101c6fb81  assembler4913.py
+          0ff1e7bbcdde83176833c1283f34928e1f75c136f867f236c84555b3a0fe0a63  YODO_4.9.13_Desktop_Windows.zip
+          55867c31f91f9a03fdebad3eb514fcc1d1f949bbea01d038ec47d36b84a4d1f3  YODO_Identification_496.xz
+          bee52a2ab65fee1bd009873863b0bba701ad48508eee67a8f54b7b76c3eae69f  YODO_Wheels_4.8.8_Public.exe
+          END
+      - name: Assembler et contrôler le programme Windows
+        run: |
+          set -euo pipefail
+          python3 -I assembler4913.py
+          sha256sum YODO_Wheels_4.9.13_Windows_x64.exe
+      - name: Publier la version Windows complète
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create v4.9.13 YODO_Wheels_4.9.13_Windows_x64.exe --repo "$GITHUB_REPOSITORY" --target "$VERSION_COMMIT" --title "YODO Wheels 4.9.13 · Windows 64 bits" --notes "Les ZIP Gamelist utilisent les noms exacts des ROMs du XML. Pour les régénérer sans recherche, sélectionnez vos gamelists réseau puis ZIP seuls. Les originaux et les ZIP Catalogue sont conservés."
+          gh release view v4.9.13 --repo "$GITHUB_REPOSITORY" --json url,assets --jq '[.url, .assets[] | .]'
+
