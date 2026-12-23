@@ -1,0 +1,45 @@
+name: Publier YODO Wheels 4.9.14
+on:
+  push:
+    branches: [yodo-wheels-4.9.14]
+    paths: ['.github/workflows/publication-4914.yml']
+permissions:
+  contents: write
+jobs:
+  publier:
+    if: github.repository == 'dodoche2638/recalbox-logos-dmd'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      VERSION_COMMIT: d085bcc117afdf861891d9d514fbe802bdceb8ba
+    steps:
+      - name: Récupérer et vérifier les ressources publiques
+        run: |
+          set -euo pipefail
+          get() {
+            curl -fsSL --retry 3 --retry-all-errors --max-time 60 "$1" -o "$2"
+          }
+          src="https://raw.githubusercontent.com/$GITHUB_REPOSITORY"
+          get "$src/$GITHUB_SHA/assembler4914.py" assembler4914.py
+          get "$src/$VERSION_COMMIT/YODO_4.9.14_Desktop_Windows.zip" YODO_4.9.14_Desktop_Windows.zip
+          get "$src/$VERSION_COMMIT/YODO_Identification_496.xz" YODO_Identification_496.xz
+          get "https://github.com/$GITHUB_REPOSITORY/releases/download/v4.8.8/YODO_Wheels_4.8.8_Public.exe" YODO_Wheels_4.8.8_Public.exe
+          sha256sum -c <<'END'
+          e2a233c1a306d664a2f432da3b4cc9cfd9e9679a744b85a166368f12868126fc  assembler4914.py
+          037bdac7a46ce9ac4b5fb4a9f38e534b1199dea8f0e8059a3bf48450aa78ee3b  YODO_4.9.14_Desktop_Windows.zip
+          55867c31f91f9a03fdebad3eb514fcc1d1f949bbea01d038ec47d36b84a4d1f3  YODO_Identification_496.xz
+          bee52a2ab65fee1bd009873863b0bba701ad48508eee67a8f54b7b76c3eae69f  YODO_Wheels_4.8.8_Public.exe
+          END
+      - name: Assembler et contrôler le programme Windows
+        run: |
+          set -euo pipefail
+          python3 -I assembler4914.py
+          sha256sum YODO_Wheels_4.9.14_Windows_x64.exe
+      - name: Publier la version Windows complète
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create v4.9.14 YODO_Wheels_4.9.14_Windows_x64.exe --repo "$GITHUB_REPOSITORY" --target "$VERSION_COMMIT" --title "YODO Wheels 4.9.14 · Windows 64 bits" --notes "Correction des exports Gamelist pour les noms de ROMs contenant un point avant l’extension. Utilisez ZIP seuls pour refaire le pack sans nouvelle collecte."
+          gh release view v4.9.14 --repo "$GITHUB_REPOSITORY" --json url,assets --jq '[.url, .assets[] | .]'
+
