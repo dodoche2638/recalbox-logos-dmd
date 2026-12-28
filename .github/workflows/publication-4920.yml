@@ -1,0 +1,45 @@
+name: Publier YODO Wheels 4.9.20
+on:
+  push:
+    branches: [yodo-wheels-4.9.20]
+    paths: ['.github/workflows/publication-4920.yml']
+permissions:
+  contents: write
+jobs:
+  publier:
+    if: github.repository == 'dodoche2638/recalbox-logos-dmd'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      VERSION_COMMIT: 26e9f44c58552287a5fea8b2183007d6678fac19
+    steps:
+      - name: Récupérer et vérifier les ressources publiques
+        run: |
+          set -euo pipefail
+          get() {
+            curl -fsSL --retry 3 --retry-all-errors --max-time 60 "$1" -o "$2"
+          }
+          src="https://raw.githubusercontent.com/$GITHUB_REPOSITORY"
+          get "$src/$GITHUB_SHA/assembler4920.py" assembler4920.py
+          get "$src/$VERSION_COMMIT/YODO_4.9.20_Desktop_Windows.zip" YODO_4.9.20_Desktop_Windows.zip
+          get "$src/$VERSION_COMMIT/YODO_Identification_496.xz" YODO_Identification_496.xz
+          get "https://github.com/$GITHUB_REPOSITORY/releases/download/v4.8.8/YODO_Wheels_4.8.8_Public.exe" YODO_Wheels_4.8.8_Public.exe
+          sha256sum -c <<'END'
+          291a661081ea1a26685490f2e516f0ecdb217be0f52f77583db6eb2bafb47350  assembler4920.py
+          cdf16051516aa4416091471f78a1f2231121b867b351a342694d4240056dca03  YODO_4.9.20_Desktop_Windows.zip
+          55867c31f91f9a03fdebad3eb514fcc1d1f949bbea01d038ec47d36b84a4d1f3  YODO_Identification_496.xz
+          bee52a2ab65fee1bd009873863b0bba701ad48508eee67a8f54b7b76c3eae69f  YODO_Wheels_4.8.8_Public.exe
+          END
+      - name: Assembler et contrôler le programme Windows
+        run: |
+          set -euo pipefail
+          python3 -I assembler4920.py
+          sha256sum YODO_Wheels_4.9.20_Windows_x64.exe
+      - name: Publier la version Windows complète
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create v4.9.20 YODO_Wheels_4.9.20_Windows_x64.exe --repo "$GITHUB_REPOSITORY" --target "$VERSION_COMMIT" --title "YODO Wheels 4.9.20 · Windows 64 bits" --notes "Suivi • Compteur, filtre et chemins des sous-gamelists. Détection des dossiers et ZIP en l’absence de gamelist XML."
+          gh release view v4.9.20 --repo "$GITHUB_REPOSITORY" --json url,assets --jq '[.url, .assets[] | .]'
+
