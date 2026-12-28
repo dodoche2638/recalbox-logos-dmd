@@ -1,0 +1,45 @@
+name: Publier YODO Wheels 4.9.18
+on:
+  push:
+    branches: [yodo-wheels-4.9.18]
+    paths: ['.github/workflows/publication-4918.yml']
+permissions:
+  contents: write
+jobs:
+  publier:
+    if: github.repository == 'dodoche2638/recalbox-logos-dmd'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      VERSION_COMMIT: 0c1b4dc87121e6a0f6565d90fe404479a23dbd0e
+    steps:
+      - name: Récupérer et vérifier les ressources publiques
+        run: |
+          set -euo pipefail
+          get() {
+            curl -fsSL --retry 3 --retry-all-errors --max-time 60 "$1" -o "$2"
+          }
+          src="https://raw.githubusercontent.com/$GITHUB_REPOSITORY"
+          get "$src/$GITHUB_SHA/assembler4918.py" assembler4918.py
+          get "$src/$VERSION_COMMIT/YODO_4.9.18_Desktop_Windows.zip" YODO_4.9.18_Desktop_Windows.zip
+          get "$src/$VERSION_COMMIT/YODO_Identification_496.xz" YODO_Identification_496.xz
+          get "https://github.com/$GITHUB_REPOSITORY/releases/download/v4.8.8/YODO_Wheels_4.8.8_Public.exe" YODO_Wheels_4.8.8_Public.exe
+          sha256sum -c <<'END'
+          95f7d39dd3715e3203488d743704e0963d42d4cc1ec4fe805e2cf79288eb62d9  assembler4918.py
+          78d96ff5a38feb83215192d483eb125ea208e9fd069751fe096cf80a9d2625d9  YODO_4.9.18_Desktop_Windows.zip
+          55867c31f91f9a03fdebad3eb514fcc1d1f949bbea01d038ec47d36b84a4d1f3  YODO_Identification_496.xz
+          bee52a2ab65fee1bd009873863b0bba701ad48508eee67a8f54b7b76c3eae69f  YODO_Wheels_4.8.8_Public.exe
+          END
+      - name: Assembler et contrôler le programme Windows
+        run: |
+          set -euo pipefail
+          python3 -I assembler4918.py
+          sha256sum YODO_Wheels_4.9.18_Windows_x64.exe
+      - name: Publier la version Windows complète
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create v4.9.18 YODO_Wheels_4.9.18_Windows_x64.exe --repo "$GITHUB_REPOSITORY" --target "$VERSION_COMMIT" --title "YODO Wheels 4.9.18 · Windows 64 bits" --notes "Atelier de retouche pour les logos fixes depuis Qualité ou par clic droit dans Jeux. Comparez les variantes sur un DMD simulé, personnalisez les effets et sauvegardez après confirmation."
+          gh release view v4.9.18 --repo "$GITHUB_REPOSITORY" --json url,assets --jq '[.url, .assets[] | .]'
+
