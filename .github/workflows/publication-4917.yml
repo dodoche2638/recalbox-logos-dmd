@@ -1,0 +1,45 @@
+name: Publier YODO Wheels 4.9.17
+on:
+  push:
+    branches: [yodo-wheels-4.9.17]
+    paths: ['.github/workflows/publication-4917.yml']
+permissions:
+  contents: write
+jobs:
+  publier:
+    if: github.repository == 'dodoche2638/recalbox-logos-dmd'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      VERSION_COMMIT: d8355a321fc9f8296ceae251f7e850f3a5677638
+    steps:
+      - name: Récupérer et vérifier les ressources publiques
+        run: |
+          set -euo pipefail
+          get() {
+            curl -fsSL --retry 3 --retry-all-errors --max-time 60 "$1" -o "$2"
+          }
+          src="https://raw.githubusercontent.com/$GITHUB_REPOSITORY"
+          get "$src/$GITHUB_SHA/assembler4917.py" assembler4917.py
+          get "$src/$VERSION_COMMIT/YODO_4.9.17_Desktop_Windows.zip" YODO_4.9.17_Desktop_Windows.zip
+          get "$src/$VERSION_COMMIT/YODO_Identification_496.xz" YODO_Identification_496.xz
+          get "https://github.com/$GITHUB_REPOSITORY/releases/download/v4.8.8/YODO_Wheels_4.8.8_Public.exe" YODO_Wheels_4.8.8_Public.exe
+          sha256sum -c <<'END'
+          d8fbeb5704b978e07d09a2cf13d92224ab4c655b8942ac571a1f9cdce694b8ea  assembler4917.py
+          2cf65967792df29694d75593874ffec2e84f7872d6a7a5aa14d1b86372ab3392  YODO_4.9.17_Desktop_Windows.zip
+          55867c31f91f9a03fdebad3eb514fcc1d1f949bbea01d038ec47d36b84a4d1f3  YODO_Identification_496.xz
+          bee52a2ab65fee1bd009873863b0bba701ad48508eee67a8f54b7b76c3eae69f  YODO_Wheels_4.8.8_Public.exe
+          END
+      - name: Assembler et contrôler le programme Windows
+        run: |
+          set -euo pipefail
+          python3 -I assembler4917.py
+          sha256sum YODO_Wheels_4.9.17_Windows_x64.exe
+      - name: Publier la version Windows complète
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create v4.9.17 YODO_Wheels_4.9.17_Windows_x64.exe --repo "$GITHUB_REPOSITORY" --target "$VERSION_COMMIT" --title "YODO Wheels 4.9.17 · Windows 64 bits" --notes "Dans Recherche dans d’autres systèmes, un fond bleu-vert et un cadre cyan signalent les propositions cochées, y compris les présélections."
+          gh release view v4.9.17 --repo "$GITHUB_REPOSITORY" --json url,assets --jq '[.url, .assets[] | .]'
+
