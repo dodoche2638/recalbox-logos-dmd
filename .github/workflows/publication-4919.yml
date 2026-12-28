@@ -1,0 +1,45 @@
+name: Publier YODO Wheels 4.9.19
+on:
+  push:
+    branches: [yodo-wheels-4.9.19]
+    paths: ['.github/workflows/publication-4919.yml']
+permissions:
+  contents: write
+jobs:
+  publier:
+    if: github.repository == 'dodoche2638/recalbox-logos-dmd'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      VERSION_COMMIT: 3050d81ecd8b4c259ed03b05f5a319063f458252
+    steps:
+      - name: Récupérer et vérifier les ressources publiques
+        run: |
+          set -euo pipefail
+          get() {
+            curl -fsSL --retry 3 --retry-all-errors --max-time 60 "$1" -o "$2"
+          }
+          src="https://raw.githubusercontent.com/$GITHUB_REPOSITORY"
+          get "$src/$GITHUB_SHA/assembler4919.py" assembler4919.py
+          get "$src/$VERSION_COMMIT/YODO_4.9.19_Desktop_Windows.zip" YODO_4.9.19_Desktop_Windows.zip
+          get "$src/$VERSION_COMMIT/YODO_Identification_496.xz" YODO_Identification_496.xz
+          get "https://github.com/$GITHUB_REPOSITORY/releases/download/v4.8.8/YODO_Wheels_4.8.8_Public.exe" YODO_Wheels_4.8.8_Public.exe
+          sha256sum -c <<'END'
+          ae6a57885364c0a4879ac28c6580c965ce840eba0539aa1a70cf1b991ab7480d  assembler4919.py
+          5e91580603b45b6def2f324058974498dd495c002ffe1442b9946370ddee5eaa  YODO_4.9.19_Desktop_Windows.zip
+          55867c31f91f9a03fdebad3eb514fcc1d1f949bbea01d038ec47d36b84a4d1f3  YODO_Identification_496.xz
+          bee52a2ab65fee1bd009873863b0bba701ad48508eee67a8f54b7b76c3eae69f  YODO_Wheels_4.8.8_Public.exe
+          END
+      - name: Assembler et contrôler le programme Windows
+        run: |
+          set -euo pipefail
+          python3 -I assembler4919.py
+          sha256sum YODO_Wheels_4.9.19_Windows_x64.exe
+      - name: Publier la version Windows complète
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create v4.9.19 YODO_Wheels_4.9.19_Windows_x64.exe --repo "$GITHUB_REPOSITORY" --target "$VERSION_COMMIT" --title "YODO Wheels 4.9.19 · Windows 64 bits" --notes "Dans Qualité, les propositions cochées sont mises en évidence par un cadre cyan et un fond bleu-vert dans la grille et la comparaison."
+          gh release view v4.9.19 --repo "$GITHUB_REPOSITORY" --json url,assets --jq '[.url, .assets[] | .]'
+
