@@ -1,0 +1,45 @@
+name: Publier YODO Wheels 4.9.16
+on:
+  push:
+    branches: [yodo-wheels-4.9.16]
+    paths: ['.github/workflows/publication-4916.yml']
+permissions:
+  contents: write
+jobs:
+  publier:
+    if: github.repository == 'dodoche2638/recalbox-logos-dmd'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      VERSION_COMMIT: d0cb9fbecc4dda431dbc80ed2c02222ef337bdb9
+    steps:
+      - name: Récupérer et vérifier les ressources publiques
+        run: |
+          set -euo pipefail
+          get() {
+            curl -fsSL --retry 3 --retry-all-errors --max-time 60 "$1" -o "$2"
+          }
+          src="https://raw.githubusercontent.com/$GITHUB_REPOSITORY"
+          get "$src/$GITHUB_SHA/assembler4916.py" assembler4916.py
+          get "$src/$VERSION_COMMIT/YODO_4.9.16_Desktop_Windows.zip" YODO_4.9.16_Desktop_Windows.zip
+          get "$src/$VERSION_COMMIT/YODO_Identification_496.xz" YODO_Identification_496.xz
+          get "https://github.com/$GITHUB_REPOSITORY/releases/download/v4.8.8/YODO_Wheels_4.8.8_Public.exe" YODO_Wheels_4.8.8_Public.exe
+          sha256sum -c <<'END'
+          76b35ceacabb31946ce2a931272a712f01c1f70457f1ebe65b8368fac61ee106  assembler4916.py
+          4ed4b7b4fd0a1b0d9e8adc47a1c502a635a5333aa55c1c5faa818d434fbc846c  YODO_4.9.16_Desktop_Windows.zip
+          55867c31f91f9a03fdebad3eb514fcc1d1f949bbea01d038ec47d36b84a4d1f3  YODO_Identification_496.xz
+          bee52a2ab65fee1bd009873863b0bba701ad48508eee67a8f54b7b76c3eae69f  YODO_Wheels_4.8.8_Public.exe
+          END
+      - name: Assembler et contrôler le programme Windows
+        run: |
+          set -euo pipefail
+          python3 -I assembler4916.py
+          sha256sum YODO_Wheels_4.9.16_Windows_x64.exe
+      - name: Publier la version Windows complète
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create v4.9.16 YODO_Wheels_4.9.16_Windows_x64.exe --repo "$GITHUB_REPOSITORY" --target "$VERSION_COMMIT" --title "YODO Wheels 4.9.16 · Windows 64 bits" --notes "Choisissez Ma gamelist ou Catalogue au démarrage. Dans Qualité, comparez la proposition Texte seul pour éclaircir les lettres noires séparées du dessin en couleur."
+          gh release view v4.9.16 --repo "$GITHUB_REPOSITORY" --json url,assets --jq '[.url, .assets[] | .]'
+
