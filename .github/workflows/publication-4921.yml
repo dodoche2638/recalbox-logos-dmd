@@ -1,0 +1,45 @@
+name: Publier YODO Wheels 4.9.21
+on:
+  push:
+    branches: [yodo-wheels-4.9.21]
+    paths: ['.github/workflows/publication-4921.yml']
+permissions:
+  contents: write
+jobs:
+  publier:
+    if: github.repository == 'dodoche2638/recalbox-logos-dmd'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      VERSION_COMMIT: d54b235ab2fd82351943a6be477b51db705e6537
+    steps:
+      - name: Récupérer et vérifier les ressources publiques
+        run: |
+          set -euo pipefail
+          get() {
+            curl -fsSL --retry 3 --retry-all-errors --max-time 60 "$1" -o "$2"
+          }
+          src="https://raw.githubusercontent.com/$GITHUB_REPOSITORY"
+          get "$src/$GITHUB_SHA/assembler4921.py" assembler4921.py
+          get "$src/$VERSION_COMMIT/YODO_4.9.21_Desktop_Windows.zip" YODO_4.9.21_Desktop_Windows.zip
+          get "$src/$VERSION_COMMIT/YODO_Identification_496.xz" YODO_Identification_496.xz
+          get "https://github.com/$GITHUB_REPOSITORY/releases/download/v4.8.8/YODO_Wheels_4.8.8_Public.exe" YODO_Wheels_4.8.8_Public.exe
+          sha256sum -c <<'END'
+          02e98a5225918a65b497d5be6fefdc42989572556c6afc4bb52d6502a28f47b5  assembler4921.py
+          bc00f30a0d5d4ca62e6995df6e4939e3bb1ebf2bac315b1b28cbea484da9cadc  YODO_4.9.21_Desktop_Windows.zip
+          55867c31f91f9a03fdebad3eb514fcc1d1f949bbea01d038ec47d36b84a4d1f3  YODO_Identification_496.xz
+          bee52a2ab65fee1bd009873863b0bba701ad48508eee67a8f54b7b76c3eae69f  YODO_Wheels_4.8.8_Public.exe
+          END
+      - name: Assembler et contrôler le programme Windows
+        run: |
+          set -euo pipefail
+          python3 -I assembler4921.py
+          sha256sum YODO_Wheels_4.9.21_Windows_x64.exe
+      - name: Publier la version Windows complète
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create v4.9.21 YODO_Wheels_4.9.21_Windows_x64.exe --repo "$GITHUB_REPOSITORY" --target "$VERSION_COMMIT" --title "YODO Wheels 4.9.21 · Windows 64 bits" --notes "Ma gamelist • Détection de Sega Chihiro et des nouveaux systèmes avec XML. Contrôle incrémental des gamelists et extraction des nouvelles wheels depuis Recalbox."
+          gh release view v4.9.21 --repo "$GITHUB_REPOSITORY" --json url,assets --jq '[.url, .assets[] | .]'
+
